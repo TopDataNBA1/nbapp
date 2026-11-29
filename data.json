@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "00:00:33",
+    "ultima_actualizacion": "00:01:44",
     "jornada_inici": 1795985450,
     "tablas": {
         "pts": [
@@ -481,14 +481,14 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 191,
+                "Rank": 190,
                 "Nombre": "Victor Wembanyama",
                 "Team": "SAS",
-                "Hoy": 6,
-                "Total": 704,
-                "Diff": "",
-                "Antece": "Mason Plumlee",
-                "Nota": "Mismo total",
+                "Hoy": 7,
+                "Total": 705,
+                "Diff": "1",
+                "Antece": "Billy Paultz",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
             {
@@ -498,7 +498,7 @@
                 "Hoy": 0,
                 "Total": 701,
                 "Diff": "3",
-                "Antece": "Victor Wembanyama",
+                "Antece": "Mason Plumlee",
                 "Nota": "",
                 "game_status": "inactive"
             },
@@ -1126,9 +1126,9 @@
                 "Rank": 128,
                 "Nombre": "Devin Booker",
                 "Team": "PHX",
-                "Hoy": 1,
-                "Total": 4006,
-                "Diff": "6",
+                "Hoy": 2,
+                "Total": 4007,
+                "Diff": "5",
                 "Antece": "Alvan Adams",
                 "Nota": "",
                 "game_status": "playing"
@@ -2730,9 +2730,9 @@
                 "Rank": 4,
                 "Nombre": "Devin Booker",
                 "Stat": "AST",
-                "Hoy": 1,
-                "Total": 4006,
-                "Diff": "6",
+                "Hoy": 2,
+                "Total": 4007,
+                "Diff": "5",
                 "Antece": "Alvan Adams",
                 "game_status": "playing"
             },
@@ -2984,9 +2984,9 @@
                 "Rank": 5,
                 "Nombre": "Victor Wembanyama",
                 "Stat": "BLK",
-                "Hoy": 6,
-                "Total": 704,
-                "Diff": "92",
+                "Hoy": 7,
+                "Total": 705,
+                "Diff": "91",
                 "Antece": "Billy Paultz",
                 "game_status": "playing"
             },
@@ -3453,13 +3453,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Landry Shamet (1 three-pointer today) has passed Eric Piatkowski and is now ranked 248th all-time with 866.",
-            "foto": [
-                "collages/1795653783855530_collage_1795653783759562.png"
-            ],
-            "timestamp": 1795653783
-        },
         {
             "texto": "📢🔝💯 📢HOF🏛️ James Harden today surpasses Hakeem Olajuwon and now ranked 41st all time with 1,239 games",
             "foto": [
@@ -4152,6 +4145,13 @@
                 "collages/1795992848158479_collage_1795992847975539.png"
             ],
             "timestamp": 1795992848
+        },
+        {
+            "texto": "Victor Wembanyama (7 blocks today) has passed Mason Plumlee and is now ranked 190th all-time with 705.",
+            "foto": [
+                "collages/1795993304269991_collage_1795993304143031.png"
+            ],
+            "timestamp": 1795993304
         }
     ],
     "notificaciones_franchise": [
@@ -5056,7 +5056,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3232,
+    "total_notificaciones_historicas": 3233,
     "total_franchise_historicas": 899,
-    "cache_buster": 1795993233
+    "cache_buster": 1795993304
 }
