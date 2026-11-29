@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "22:44:06",
+    "ultima_actualizacion": "22:45:25",
     "jornada_inici": 1795985450,
     "tablas": {
         "pts": [
@@ -273,25 +273,25 @@
             },
             {
                 "Rank": 191,
+                "Nombre": "Victor Wembanyama",
+                "Team": "SAS",
+                "Hoy": 4,
+                "Total": 702,
+                "Diff": "2",
+                "Antece": "Mason Plumlee",
+                "Nota": "",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 192,
                 "Nombre": "Mitchell Robinson",
                 "Team": "BOS",
                 "Hoy": 0,
                 "Total": 701,
-                "Diff": "3",
-                "Antece": "Mason Plumlee",
-                "Nota": "",
+                "Diff": "1",
+                "Antece": "Victor Wembanyama",
+                "Nota": "A tiro de 1",
                 "game_status": "inactive"
-            },
-            {
-                "Rank": 192,
-                "Nombre": "Victor Wembanyama",
-                "Team": "SAS",
-                "Hoy": 3,
-                "Total": 701,
-                "Diff": "",
-                "Antece": "Mitchell Robinson",
-                "Nota": "Mismo total",
-                "game_status": "playing"
             },
             {
                 "Rank": 195,
@@ -316,13 +316,13 @@
                 "game_status": "not_started"
             },
             {
-                "Rank": 235,
+                "Rank": 234,
                 "Nombre": "Andrew Wiggins",
                 "Team": "MIA",
-                "Hoy": 1,
-                "Total": 602,
+                "Hoy": 2,
+                "Total": 603,
                 "Diff": "1",
-                "Antece": "Jamaal Magloire",
+                "Antece": "Nikola Jokić",
                 "Nota": "A tiro de 1",
                 "game_status": "playing"
             }
@@ -631,9 +631,9 @@
                 "Rank": 172,
                 "Nombre": "Paul George",
                 "Team": "BOS",
-                "Hoy": 1,
-                "Total": 3566,
-                "Diff": "25",
+                "Hoy": 2,
+                "Total": 3567,
+                "Diff": "24",
                 "Antece": "Paul Westphal",
                 "Nota": "",
                 "game_status": "playing"
@@ -1239,9 +1239,9 @@
                 "Rank": 5,
                 "Nombre": "Victor Wembanyama",
                 "Stat": "BLK",
-                "Hoy": 3,
-                "Total": 701,
-                "Diff": "95",
+                "Hoy": 4,
+                "Total": 702,
+                "Diff": "94",
                 "Antece": "Billy Paultz",
                 "game_status": "playing"
             },
@@ -1444,13 +1444,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Klay Thompson today surpasses David Wesley and now ranked 217th all time with 950 games",
-            "foto": [
-                "collages/1795645049942419_collage_1795645049840453.png"
-            ],
-            "timestamp": 1795645049
-        },
         {
             "texto": "Bam Adebayo (1 rebound today) has passed George Johnson and is now ranked 203rd all-time with 5,888.",
             "foto": [
@@ -2143,6 +2136,13 @@
                 "collages/1795988261115228_collage_1795988260971277.png"
             ],
             "timestamp": 1795988261
+        },
+        {
+            "texto": "Victor Wembanyama (4 blocks today) has passed Mitchell Robinson and is now ranked 191st all-time with 702.",
+            "foto": [
+                "collages/1795988725259445_collage_1795988725128487.png"
+            ],
+            "timestamp": 1795988725
         }
     ],
     "notificaciones_franchise": [
@@ -3047,7 +3047,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3225,
+    "total_notificaciones_historicas": 3226,
     "total_franchise_historicas": 896,
-    "cache_buster": 1795988646
+    "cache_buster": 1795988725
 }
