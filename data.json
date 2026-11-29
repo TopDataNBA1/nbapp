@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:32:15",
+    "ultima_actualizacion": "02:38:17",
     "jornada_inici": 1795842072,
     "tablas": {
         "pts": [
@@ -686,9 +686,9 @@
                 "Rank": 145,
                 "Nombre": "T.J. McConnell",
                 "Team": "IND",
-                "Hoy": 0,
-                "Total": 3859,
-                "Diff": "7",
+                "Hoy": 1,
+                "Total": 3860,
+                "Diff": "6",
                 "Antece": "Johnny Moore",
                 "Nota": "",
                 "game_status": "playing"
@@ -817,14 +817,14 @@
                 "game_status": "finished"
             },
             {
-                "Rank": 239,
+                "Rank": 236,
                 "Nombre": "T.J. McConnell",
                 "Team": "IND",
-                "Hoy": 0,
-                "Total": 912,
-                "Diff": "",
-                "Antece": "P.J. Brown",
-                "Nota": "Mismo total",
+                "Hoy": 1,
+                "Total": 913,
+                "Diff": "4",
+                "Antece": "James Posey",
+                "Nota": "",
                 "game_status": "playing"
             }
         ],
@@ -1704,9 +1704,9 @@
                 "Rank": 6,
                 "Nombre": "T.J. McConnell",
                 "Stat": "AST",
-                "Hoy": 0,
-                "Total": 2397,
-                "Diff": "103",
+                "Hoy": 1,
+                "Total": 2398,
+                "Diff": "102",
                 "Antece": "2500",
                 "game_status": "playing"
             },
@@ -1716,7 +1716,7 @@
                 "Stat": "AST",
                 "Hoy": 0,
                 "Total": 2297,
-                "Diff": "100",
+                "Diff": "101",
                 "Antece": "T.J. McConnell",
                 "game_status": "inactive"
             },
@@ -1731,13 +1731,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 10,
+                "Rank": 9,
                 "Nombre": "T.J. McConnell",
                 "Stat": "STL",
-                "Hoy": 0,
-                "Total": 512,
-                "Diff": "0",
-                "Antece": "Derrick McKey",
+                "Hoy": 1,
+                "Total": 513,
+                "Diff": "32",
+                "Antece": "Danny Granger",
                 "game_status": "playing"
             },
             {
@@ -1869,13 +1869,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "📢HOF🏛️ Paul George today surpasses Bob Lanier and now ranked 205th all time with 960 games",
-            "foto": [
-                "collages/1795569306722884_collage_1795569306622507.png"
-            ],
-            "timestamp": 1795569306
-        },
         {
             "texto": "Paul George (1 assist today) has passed Walt Hazzard and is now ranked 173rd all-time with 3,556.",
             "foto": [
@@ -2568,18 +2561,16 @@
                 "collages/1795915666022753_collage_1795915665906789.png"
             ],
             "timestamp": 1795915666
+        },
+        {
+            "texto": "T.J. McConnell (1 steal today) has passed Aaron McKie, John Long and P.J. Brown and is now ranked 236th all-time with 913.",
+            "foto": [
+                "collages/1795916296768098_collage_1795916296702119.png"
+            ],
+            "timestamp": 1795916296
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Devin Vassell (1 steal today) has passed Mark Olberding and is now ranked 20th in Spurs history with 397.",
-            "foto": [
-                "collages/1794969092068693_collage_1794969091983101.png"
-            ],
-            "timestamp": 1794969092,
-            "team": "SAS",
-            "type": "franchise"
-        },
         {
             "texto": "Immanuel Quickley (2 three-pointers today) becomes the 13th player to reach 400 three-pointers with Raptors.",
             "foto": [
@@ -3470,9 +3461,18 @@
             "timestamp": 1795915862,
             "team": "MIL",
             "type": "franchise"
+        },
+        {
+            "texto": "📢🔝🔟 T.J. McConnell (1 steal today) has passed Derrick McKey and is now ranked 9th in Pacers history with 513.",
+            "foto": [
+                "collages/1795916297049098_collage_1795916296952105.png"
+            ],
+            "timestamp": 1795916297,
+            "team": "IND",
+            "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3205,
-    "total_franchise_historicas": 887,
-    "cache_buster": 1795915935
+    "total_notificaciones_historicas": 3206,
+    "total_franchise_historicas": 888,
+    "cache_buster": 1795916297
 }
