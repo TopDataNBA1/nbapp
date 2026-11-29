@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "03:56:44",
+    "ultima_actualizacion": "03:59:59",
     "jornada_inici": 1795842072,
     "tablas": {
         "pts": [
@@ -103,14 +103,14 @@
                 "game_status": "finished"
             },
             {
-                "Rank": 231,
+                "Rank": 230,
                 "Nombre": "Pascal Siakam",
                 "Team": "IND",
-                "Hoy": 9,
-                "Total": 13220,
-                "Diff": "",
-                "Antece": "Jalen Rose",
-                "Nota": "Mismo total",
+                "Hoy": 12,
+                "Total": 13223,
+                "Diff": "14",
+                "Antece": "Al Harrington",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -1724,10 +1724,10 @@
                 "Rank": 16,
                 "Nombre": "Andrew Nembhard",
                 "Stat": "AST",
-                "Hoy": 6,
-                "Total": 1499,
-                "Diff": "1",
-                "Antece": "1500",
+                "Hoy": 7,
+                "Total": 1500,
+                "Diff": "17",
+                "Antece": "Darren Collison",
                 "game_status": "playing"
             },
             {
@@ -1774,9 +1774,9 @@
                 "Rank": 21,
                 "Nombre": "Pascal Siakam",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 300,
-                "Diff": "19",
+                "Hoy": 1,
+                "Total": 301,
+                "Diff": "18",
                 "Antece": "Bojan Bogdanović",
                 "game_status": "playing"
             },
@@ -1869,13 +1869,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Jayson Tatum (26 points today) has passed Allan Houston and is now ranked 179th all-time with 14,554.",
-            "foto": [
-                "collages/1795572531103102_collage_1795572530999508.png"
-            ],
-            "timestamp": 1795572531
-        },
         {
             "texto": "Desmond Bane (4 three-pointers today) has passed Michael Redd and is now ranked 173rd all-time with 1,046.",
             "foto": [
@@ -2568,18 +2561,16 @@
                 "collages/1795920625427782_collage_1795920625341823.png"
             ],
             "timestamp": 1795920625
+        },
+        {
+            "texto": "Pascal Siakam (12 points today) has passed Jalen Rose and is now ranked 230th all-time with 13,223.",
+            "foto": [
+                "collages/1795921199051705_collage_1795921198947738.png"
+            ],
+            "timestamp": 1795921199
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "📢🔝🔟 Devin Vassell (2 three-pointers today) becomes the 4th player to reach 800 three-pointers with Spurs.",
-            "foto": [
-                "collages/1794972100327085_collage_1794972100248969.png"
-            ],
-            "timestamp": 1794972100,
-            "team": "SAS",
-            "type": "franchise_milestone"
-        },
         {
             "texto": "Keyonte George (1 three-pointer today) has passed Mike Conley and is now ranked 12th in Jazz history with 481.",
             "foto": [
@@ -3470,9 +3461,18 @@
             "timestamp": 1795919262,
             "team": "IND",
             "type": "franchise"
+        },
+        {
+            "texto": "Andrew Nembhard (7 assists today) becomes the 16th player to reach 1,500 assists with Pacers.",
+            "foto": [
+                "collages/1795921199260702_collage_1795921199196735.png"
+            ],
+            "timestamp": 1795921199,
+            "team": "IND",
+            "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3212,
-    "total_franchise_historicas": 889,
-    "cache_buster": 1795921004
+    "total_notificaciones_historicas": 3213,
+    "total_franchise_historicas": 890,
+    "cache_buster": 1795921199
 }
