@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "22:31:19",
+    "ultima_actualizacion": "22:32:43",
     "jornada_inici": 1795985450,
     "tablas": {
         "pts": [
@@ -18,9 +18,9 @@
                 "Rank": 39,
                 "Nombre": "Giannis Antetokounmpo",
                 "Team": "MIA",
-                "Hoy": 13,
-                "Total": 22021,
-                "Diff": "174",
+                "Hoy": 15,
+                "Total": 22023,
+                "Diff": "172",
                 "Antece": "Clyde Drexler",
                 "Nota": "",
                 "game_status": "playing"
@@ -253,11 +253,11 @@
                 "Rank": 192,
                 "Nombre": "Victor Wembanyama",
                 "Team": "SAS",
-                "Hoy": 1,
-                "Total": 699,
+                "Hoy": 2,
+                "Total": 700,
                 "Diff": "1",
-                "Antece": "700",
-                "Nota": "",
+                "Antece": "Mitchell Robinson",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
             {
@@ -488,9 +488,9 @@
                 "Rank": 103,
                 "Nombre": "Luka Dončić",
                 "Team": "LAL",
-                "Hoy": 2,
-                "Total": 4363,
-                "Diff": "39",
+                "Hoy": 3,
+                "Total": 4364,
+                "Diff": "38",
                 "Antece": "Calvin Murphy",
                 "Nota": "",
                 "game_status": "playing"
@@ -924,9 +924,9 @@
                 "Rank": 22,
                 "Nombre": "Davion Mitchell",
                 "Stat": "AST",
-                "Hoy": 1,
-                "Total": 771,
-                "Diff": "6",
+                "Hoy": 2,
+                "Total": 772,
+                "Diff": "5",
                 "Antece": "Duncan Robinson",
                 "game_status": "playing"
             },
@@ -996,9 +996,9 @@
                 "Rank": 21,
                 "Nombre": "Victor Wembanyama",
                 "Stat": "REB",
-                "Hoy": 0,
-                "Total": 2238,
-                "Diff": "144",
+                "Hoy": 1,
+                "Total": 2239,
+                "Diff": "143",
                 "Antece": "Jakob Poeltl",
                 "game_status": "playing"
             },
@@ -1036,9 +1036,9 @@
                 "Rank": 6,
                 "Nombre": "Victor Wembanyama",
                 "Stat": "BLK",
-                "Hoy": 1,
-                "Total": 699,
-                "Diff": "1",
+                "Hoy": 2,
+                "Total": 700,
+                "Diff": "0",
                 "Antece": "Artis Gilmore",
                 "game_status": "playing"
             },
@@ -1179,13 +1179,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "📢🔝💯 📢HOF🏛️ Nikola Jokić (11 points today) has passed Rick Barry and is now ranked 78th all-time with 18,396.",
-            "foto": [
-                "collages/1795581078494763_collage_1795581078396986.png"
-            ],
-            "timestamp": 1795581078
-        },
         {
             "texto": "Cameron Johnson (4 three-pointers today) has passed Raymond Felton and is now ranked 220th all-time with 926.",
             "foto": [
@@ -1878,18 +1871,16 @@
                 "collages/1795987726066484_collage_1795987725926534.png"
             ],
             "timestamp": 1795987726
+        },
+        {
+            "texto": "Victor Wembanyama (2 blocks today) becomes the 192nd player to reach 700",
+            "foto": [
+                "collages/1795987962842082_collage_1795987962747115.png"
+            ],
+            "timestamp": 1795987962
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Jalen Suggs (1 assist today) has passed Dennis Scott and is now ranked 17th in Magic history with 1,035.",
-            "foto": [
-                "collages/1795047487667527_collage_1795047487558163.png"
-            ],
-            "timestamp": 1795047487,
-            "team": "ORL",
-            "type": "franchise"
-        },
         {
             "texto": "Donovan Mitchell (1 steal today) has passed Campy Russell and Austin Carr and is now ranked 14th in Cavaliers history with 419.",
             "foto": [
@@ -2780,9 +2771,18 @@
             "timestamp": 1795922786,
             "team": "HOU",
             "type": "franchise"
+        },
+        {
+            "texto": "📢🔝🔟 Victor Wembanyama (2 blocks today) becomes the 6th player to reach 700 blocks with Spurs.",
+            "foto": [
+                "collages/1795987963057224_collage_1795987962969253.png"
+            ],
+            "timestamp": 1795987963,
+            "team": "SAS",
+            "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3223,
-    "total_franchise_historicas": 892,
-    "cache_buster": 1795987879
+    "total_notificaciones_historicas": 3224,
+    "total_franchise_historicas": 893,
+    "cache_buster": 1795987963
 }
