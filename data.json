@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "22:37:41",
+    "ultima_actualizacion": "22:38:54",
     "jornada_inici": 1795985450,
     "tablas": {
         "pts": [
@@ -84,9 +84,9 @@
                 "Rank": 139,
                 "Nombre": "Donovan Mitchell",
                 "Team": "CLE",
-                "Hoy": 11,
-                "Total": 15733,
-                "Diff": "28",
+                "Hoy": 13,
+                "Total": 15735,
+                "Diff": "26",
                 "Antece": "Detlef Schrempf",
                 "Nota": "",
                 "game_status": "playing"
@@ -286,11 +286,11 @@
                 "Rank": 192,
                 "Nombre": "Victor Wembanyama",
                 "Team": "SAS",
-                "Hoy": 2,
-                "Total": 700,
-                "Diff": "1",
+                "Hoy": 3,
+                "Total": 701,
+                "Diff": "",
                 "Antece": "Mitchell Robinson",
-                "Nota": "A tiro de 1",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -893,10 +893,10 @@
                 "Rank": 11,
                 "Nombre": "Donovan Mitchell",
                 "Stat": "PTS",
-                "Hoy": 11,
-                "Total": 7499,
-                "Diff": "1",
-                "Antece": "7500",
+                "Hoy": 13,
+                "Total": 7501,
+                "Diff": "162",
+                "Antece": "Kevin Love",
                 "game_status": "playing"
             },
             {
@@ -1169,9 +1169,9 @@
                 "Rank": 11,
                 "Nombre": "Keldon Johnson",
                 "Stat": "PTS",
-                "Hoy": 3,
-                "Total": 7012,
-                "Diff": "313",
+                "Hoy": 4,
+                "Total": 7013,
+                "Diff": "312",
                 "Antece": "LaMarcus Aldridge",
                 "game_status": "playing"
             },
@@ -1236,13 +1236,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 6,
+                "Rank": 5,
                 "Nombre": "Victor Wembanyama",
                 "Stat": "BLK",
-                "Hoy": 2,
-                "Total": 700,
-                "Diff": "0",
-                "Antece": "Artis Gilmore",
+                "Hoy": 3,
+                "Total": 701,
+                "Diff": "95",
+                "Antece": "Billy Paultz",
                 "game_status": "playing"
             },
             {
@@ -2147,24 +2147,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "📢HOF🏛️ Alperen Şengün (1 assist today) has passed Tracy McGrady and is now ranked 12th in Rockets history with 1,700.",
-            "foto": [
-                "collages/1795049069216515_collage_1795049069122790.png"
-            ],
-            "timestamp": 1795049069,
-            "team": "HOU",
-            "type": "franchise"
-        },
-        {
-            "texto": "Jalen Suggs (12 points today) has passed Terry Catledge and is now ranked 24th in Magic history with 3,435.",
-            "foto": [
-                "collages/1795053150421944_collage_1795053150312581.png"
-            ],
-            "timestamp": 1795053150,
-            "team": "ORL",
-            "type": "franchise"
-        },
-        {
             "texto": "Nickeil Alexander-Walker (2 three-pointers today) has passed Paul Millsap and is now ranked 18th in Hawks history with 303.",
             "foto": [
                 "collages/1795053701500057_collage_1795053701406316.png"
@@ -3045,9 +3027,27 @@
             "timestamp": 1795988188,
             "team": "CLE",
             "type": "franchise"
+        },
+        {
+            "texto": "Donovan Mitchell (13 points today) becomes the 11th player to reach 7,500 points with Cavaliers.",
+            "foto": [
+                "collages/1795988333936355_collage_1795988333822393.png"
+            ],
+            "timestamp": 1795988333,
+            "team": "CLE",
+            "type": "franchise_milestone"
+        },
+        {
+            "texto": "📢🔝🔟 📢HOF🏛️ Victor Wembanyama (3 blocks today) has passed Artis Gilmore and is now ranked 5th in Spurs history with 701.",
+            "foto": [
+                "collages/1795988334194268_collage_1795988334048317.png"
+            ],
+            "timestamp": 1795988334,
+            "team": "SAS",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3225,
-    "total_franchise_historicas": 894,
-    "cache_buster": 1795988261
+    "total_franchise_historicas": 896,
+    "cache_buster": 1795988334
 }
