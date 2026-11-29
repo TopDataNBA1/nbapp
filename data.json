@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:02:20",
+    "ultima_actualizacion": "01:03:23",
     "jornada_inici": 1795842072,
     "tablas": {
         "pts": [
@@ -401,13 +401,13 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 18,
+                "Rank": 17,
                 "Nombre": "Wendell Carter Jr.",
                 "Stat": "PTS",
-                "Hoy": 13,
-                "Total": 4426,
-                "Diff": "1",
-                "Antece": "Terrence Ross",
+                "Hoy": 15,
+                "Total": 4428,
+                "Diff": "72",
+                "Antece": "4500",
                 "game_status": "playing"
             },
             {
@@ -434,9 +434,9 @@
                 "Rank": 6,
                 "Nombre": "Wendell Carter Jr.",
                 "Stat": "REB",
-                "Hoy": 4,
-                "Total": 2942,
-                "Diff": "58",
+                "Hoy": 5,
+                "Total": 2943,
+                "Diff": "57",
                 "Antece": "3000",
                 "game_status": "playing"
             },
@@ -504,9 +504,9 @@
                 "Rank": 17,
                 "Nombre": "Jalen Suggs",
                 "Stat": "AST",
-                "Hoy": 8,
-                "Total": 1055,
-                "Diff": "6",
+                "Hoy": 9,
+                "Total": 1056,
+                "Diff": "5",
                 "Antece": "Brian Shaw",
                 "game_status": "playing"
             },
@@ -524,10 +524,10 @@
                 "Rank": 13,
                 "Nombre": "Jalen Suggs",
                 "Stat": "STL",
-                "Hoy": 0,
-                "Total": 399,
+                "Hoy": 1,
+                "Total": 400,
                 "Diff": "1",
-                "Antece": "400",
+                "Antece": "Bo Outlaw",
                 "game_status": "playing"
             },
             {
@@ -1470,20 +1470,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "Collin Gillespie (2 three-pointers today) becomes the 21st player to reach 300 three-pointers with Suns.",
-            "foto": [],
-            "timestamp": 1794898067,
-            "team": "PHO",
-            "type": "franchise_milestone"
-        },
-        {
-            "texto": "Scottie Barnes (1 three-pointer today) has passed Damon Stoudamire and is now ranked 14th in Raptors history with 375.",
-            "foto": [],
-            "timestamp": 1794962746,
-            "team": "TOR",
-            "type": "franchise"
-        },
-        {
             "texto": "Jalen Brunson (5 assists today) becomes the 15th player to reach 2,000 assists with Knicks.",
             "foto": [
                 "collages/1794968166414438_collage_1794968166351943.png"
@@ -2364,9 +2350,27 @@
             "timestamp": 1795840199,
             "team": "DEN",
             "type": "franchise"
+        },
+        {
+            "texto": "Wendell Carter Jr. (15 points today) has passed Terrence Ross and is now ranked 17th in Magic history with 4,428.",
+            "foto": [
+                "collages/1795910603383087_collage_1795910603288121.png"
+            ],
+            "timestamp": 1795910603,
+            "team": "ORL",
+            "type": "franchise"
+        },
+        {
+            "texto": "Jalen Suggs (1 steal today) becomes the 13th player to reach 400 steals with Magic.",
+            "foto": [
+                "collages/1795910603490053_collage_1795910603429072.png"
+            ],
+            "timestamp": 1795910603,
+            "team": "ORL",
+            "type": "franchise_milestone"
         }
     ],
     "total_notificaciones_historicas": 3201,
-    "total_franchise_historicas": 884,
-    "cache_buster": 1795910540
+    "total_franchise_historicas": 886,
+    "cache_buster": 1795910603
 }
