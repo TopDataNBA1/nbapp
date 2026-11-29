@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "03:10:51",
+    "ultima_actualizacion": "03:12:03",
     "jornada_inici": 1795842072,
     "tablas": {
         "pts": [
@@ -450,7 +450,18 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 125,
+                "Rank": 124,
+                "Nombre": "Anfernee Simons",
+                "Team": "PHI",
+                "Hoy": 2,
+                "Total": 1163,
+                "Diff": "4",
+                "Antece": "Quentin Richardson",
+                "Nota": "",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 126,
                 "Nombre": "Kyle Kuzma",
                 "Team": "MIL",
                 "Hoy": 0,
@@ -461,25 +472,14 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 126,
-                "Nombre": "Anfernee Simons",
-                "Team": "PHI",
-                "Hoy": 1,
-                "Total": 1162,
-                "Diff": "1",
-                "Antece": "Kyle Kuzma",
-                "Nota": "A tiro de 1",
-                "game_status": "playing"
-            },
-            {
                 "Rank": 127,
                 "Nombre": "Royce O'Neale",
                 "Team": "CHA",
                 "Hoy": 0,
                 "Total": 1162,
-                "Diff": "",
-                "Antece": "Anfernee Simons",
-                "Nota": "Mismo total",
+                "Diff": "1",
+                "Antece": "Kyle Kuzma",
+                "Nota": "A tiro de 1",
                 "game_status": "finished"
             },
             {
@@ -1870,13 +1870,6 @@
     },
     "notificaciones": [
         {
-            "texto": "Payton Pritchard (2 three-pointers today) has passed Rasual Butler and is now ranked 227th all-time with 912.",
-            "foto": [
-                "collages/1795571449096321_collage_1795571448995713.png"
-            ],
-            "timestamp": 1795571449
-        },
-        {
             "texto": "Anthony Davis (2 steals today) has passed Nicolas Batum and is now ranked 152nd all-time with 1,076.",
             "foto": [
                 "collages/1795571820736101_collage_1795571820635816.png"
@@ -2568,6 +2561,13 @@
                 "collages/1795918046558760_collage_1795918046453056.png"
             ],
             "timestamp": 1795918046
+        },
+        {
+            "texto": "Anfernee Simons (2 three-pointers today) has passed Royce O'Neale and is now ranked 124th all-time with 1,163.",
+            "foto": [
+                "collages/1795918323016746_collage_1795918322925775.png"
+            ],
+            "timestamp": 1795918323
         }
     ],
     "notificaciones_franchise": [
@@ -3472,7 +3472,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3210,
+    "total_notificaciones_historicas": 3211,
     "total_franchise_historicas": 888,
-    "cache_buster": 1795918251
+    "cache_buster": 1795918323
 }
