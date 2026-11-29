@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "03:02:42",
+    "ultima_actualizacion": "03:03:54",
     "jornada_inici": 1795842072,
     "tablas": {
         "pts": [
@@ -18,9 +18,9 @@
                 "Rank": 5,
                 "Nombre": "Kevin Durant",
                 "Team": "HOU",
-                "Hoy": 10,
-                "Total": 33016,
-                "Diff": "627",
+                "Hoy": 12,
+                "Total": 33018,
+                "Diff": "625",
                 "Antece": "Kobe Bryant",
                 "Nota": "",
                 "game_status": "playing"
@@ -174,9 +174,9 @@
                 "Rank": 102,
                 "Nombre": "Clint Capela",
                 "Team": "HOU",
-                "Hoy": 1,
-                "Total": 7362,
-                "Diff": "17",
+                "Hoy": 2,
+                "Total": 7363,
+                "Diff": "16",
                 "Antece": "Gus Johnson",
                 "Nota": "",
                 "game_status": "playing"
@@ -462,25 +462,25 @@
             },
             {
                 "Rank": 126,
-                "Nombre": "Royce O'Neale",
-                "Team": "CHA",
-                "Hoy": 0,
+                "Nombre": "Anfernee Simons",
+                "Team": "PHI",
+                "Hoy": 1,
                 "Total": 1162,
                 "Diff": "1",
                 "Antece": "Kyle Kuzma",
                 "Nota": "A tiro de 1",
-                "game_status": "finished"
+                "game_status": "playing"
             },
             {
                 "Rank": 127,
-                "Nombre": "Anfernee Simons",
-                "Team": "PHI",
+                "Nombre": "Royce O'Neale",
+                "Team": "CHA",
                 "Hoy": 0,
-                "Total": 1161,
-                "Diff": "1",
-                "Antece": "Royce O'Neale",
-                "Nota": "A tiro de 1",
-                "game_status": "playing"
+                "Total": 1162,
+                "Diff": "",
+                "Antece": "Anfernee Simons",
+                "Nota": "Mismo total",
+                "game_status": "finished"
             },
             {
                 "Rank": 136,
@@ -730,11 +730,11 @@
                 "Rank": 229,
                 "Nombre": "Marcus Smart",
                 "Team": "HOU",
-                "Hoy": 0,
-                "Total": 3110,
-                "Diff": "1",
+                "Hoy": 1,
+                "Total": 3111,
+                "Diff": "",
                 "Antece": "Foots Walker",
-                "Nota": "A tiro de 1",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -934,9 +934,9 @@
                 "Rank": 9,
                 "Nombre": "Clint Capela",
                 "Stat": "REB",
-                "Hoy": 1,
-                "Total": 3620,
-                "Diff": "86",
+                "Hoy": 2,
+                "Total": 3621,
+                "Diff": "85",
                 "Antece": "Robert Reid",
                 "game_status": "playing"
             },
@@ -1580,9 +1580,9 @@
                 "Rank": 13,
                 "Nombre": "Tyrese Maxey",
                 "Stat": "AST",
-                "Hoy": 2,
-                "Total": 1974,
-                "Diff": "26",
+                "Hoy": 3,
+                "Total": 1975,
+                "Diff": "25",
                 "Antece": "2000",
                 "game_status": "playing"
             },
@@ -1869,13 +1869,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Kevin Huerter (1 three-pointer today) has passed Gary Trent Jr. and is now ranked 134th all-time with 1,148.",
-            "foto": [
-                "collages/1795570515999076_collage_1795570515911419.png"
-            ],
-            "timestamp": 1795570516
-        },
         {
             "texto": "Desmond Bane (3 three-pointers today) has passed Isaiah Thomas and is now ranked 174th all-time with 1,045.",
             "foto": [
@@ -2568,6 +2561,13 @@
                 "collages/1795916606603929_collage_1795916606516934.png"
             ],
             "timestamp": 1795916606
+        },
+        {
+            "texto": "Anfernee Simons (1 three-pointer today) has passed Donte DiVincenzo and is now ranked 126th all-time with 1,162.",
+            "foto": [
+                "collages/1795917834325114_collage_1795917834231122.png"
+            ],
+            "timestamp": 1795917834
         }
     ],
     "notificaciones_franchise": [
@@ -3472,7 +3472,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3208,
+    "total_notificaciones_historicas": 3209,
     "total_franchise_historicas": 888,
-    "cache_buster": 1795917762
+    "cache_buster": 1795917834
 }
