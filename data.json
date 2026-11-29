@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:42:13",
+    "ultima_actualizacion": "02:43:26",
     "jornada_inici": 1795842072,
     "tablas": {
         "pts": [
@@ -604,14 +604,14 @@
                 "game_status": "finished"
             },
             {
-                "Rank": 207,
+                "Rank": 205,
                 "Nombre": "Tyrese Maxey",
                 "Team": "PHI",
-                "Hoy": 0,
-                "Total": 962,
-                "Diff": "",
-                "Antece": "Tim Thomas",
-                "Nota": "Mismo total",
+                "Hoy": 1,
+                "Total": 963,
+                "Diff": "4",
+                "Antece": "Spencer Dinwiddie",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -1560,9 +1560,9 @@
                 "Rank": 12,
                 "Nombre": "Tyrese Maxey",
                 "Stat": "PTS",
-                "Hoy": 0,
-                "Total": 8663,
-                "Diff": "337",
+                "Hoy": 3,
+                "Total": 8666,
+                "Diff": "334",
                 "Antece": "9000",
                 "game_status": "playing"
             },
@@ -1630,9 +1630,9 @@
                 "Rank": 1,
                 "Nombre": "Tyrese Maxey",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 962,
-                "Diff": "38",
+                "Hoy": 1,
+                "Total": 963,
+                "Diff": "37",
                 "Antece": "1000",
                 "game_status": "playing"
             },
@@ -1692,9 +1692,9 @@
                 "Rank": 21,
                 "Nombre": "Matas Buzelis",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 307,
-                "Diff": "11",
+                "Hoy": 1,
+                "Total": 308,
+                "Diff": "10",
                 "Antece": "Jamal Crawford",
                 "game_status": "playing"
             }
@@ -1869,13 +1869,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Jayson Tatum (9 points today) has passed Paul Millsap and is now ranked 180th all-time with 14,537.",
-            "foto": [
-                "collages/1795570444195679_collage_1795570444097108.png"
-            ],
-            "timestamp": 1795570444
-        },
         {
             "texto": "Kevin Huerter (1 three-pointer today) has passed Gary Trent Jr. and is now ranked 134th all-time with 1,148.",
             "foto": [
@@ -2568,6 +2561,13 @@
                 "collages/1795916533584715_collage_1795916533479745.png"
             ],
             "timestamp": 1795916533
+        },
+        {
+            "texto": "Tyrese Maxey (1 three-pointer today) has passed Gerald Green and Tim Thomas and is now ranked 205th all-time with 963.",
+            "foto": [
+                "collages/1795916606603929_collage_1795916606516934.png"
+            ],
+            "timestamp": 1795916606
         }
     ],
     "notificaciones_franchise": [
@@ -3472,7 +3472,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3207,
+    "total_notificaciones_historicas": 3208,
     "total_franchise_historicas": 888,
-    "cache_buster": 1795916533
+    "cache_buster": 1795916606
 }
