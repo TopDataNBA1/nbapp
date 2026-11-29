@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "00:38:13",
+    "ultima_actualizacion": "00:39:30",
     "jornada_inici": 1795985450,
     "tablas": {
         "pts": [
@@ -73,9 +73,9 @@
                 "Rank": 78,
                 "Nombre": "Nikola Jokić",
                 "Team": "DEN",
-                "Hoy": 6,
-                "Total": 18426,
-                "Diff": "12",
+                "Hoy": 9,
+                "Total": 18429,
+                "Diff": "9",
                 "Antece": "Dolph Schayes",
                 "Nota": "",
                 "game_status": "playing"
@@ -924,24 +924,24 @@
             },
             {
                 "Rank": 212,
+                "Nombre": "Nikola Jokić",
+                "Team": "DEN",
+                "Hoy": 1,
+                "Total": 949,
+                "Diff": "",
+                "Antece": "Michael Adams",
+                "Nota": "Mismo total",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 213,
                 "Nombre": "Dorian Finney-Smith",
                 "Team": "ATL",
                 "Hoy": 0,
                 "Total": 948,
                 "Diff": "1",
-                "Antece": "Michael Adams",
+                "Antece": "Nikola Jokić",
                 "Nota": "A tiro de 1",
-                "game_status": "playing"
-            },
-            {
-                "Rank": 213,
-                "Nombre": "Nikola Jokić",
-                "Team": "DEN",
-                "Hoy": 0,
-                "Total": 948,
-                "Diff": "",
-                "Antece": "Dorian Finney-Smith",
-                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -1093,9 +1093,9 @@
                 "Rank": 66,
                 "Nombre": "DeMar DeRozan",
                 "Team": "DEN",
-                "Hoy": 1,
-                "Total": 5222,
-                "Diff": "26",
+                "Hoy": 2,
+                "Total": 5223,
+                "Diff": "25",
                 "Antece": "Karl Malone",
                 "Nota": "",
                 "game_status": "playing"
@@ -1708,9 +1708,9 @@
                 "Rank": 2,
                 "Nombre": "Nikola Jokić",
                 "Stat": "PTS",
-                "Hoy": 6,
-                "Total": 18426,
-                "Diff": "74",
+                "Hoy": 9,
+                "Total": 18429,
+                "Diff": "71",
                 "Antece": "18500",
                 "game_status": "playing"
             },
@@ -1818,9 +1818,9 @@
                 "Rank": 2,
                 "Nombre": "Nikola Jokić",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 948,
-                "Diff": "52",
+                "Hoy": 1,
+                "Total": 949,
+                "Diff": "51",
                 "Antece": "1000",
                 "game_status": "playing"
             },
@@ -3454,13 +3454,6 @@
     },
     "notificaciones": [
         {
-            "texto": "Jalen Brunson (3 assists today) has passed Blake Griffin and is now ranked 237th all-time with 3,056.",
-            "foto": [
-                "collages/1795659201926509_collage_1795659201827431.png"
-            ],
-            "timestamp": 1795659201
-        },
-        {
             "texto": "📢🔝💯 Devin Booker (2 three-pointers today) has passed Danny Green and is now ranked 51st all-time with 1,578.",
             "foto": [
                 "collages/1795659202134537_collage_1795659202037474.png"
@@ -4152,6 +4145,13 @@
                 "collages/1795995339132672_collage_1795995339012710.png"
             ],
             "timestamp": 1795995339
+        },
+        {
+            "texto": "Nikola Jokić (1 three-pointer today) has passed Dorian Finney-Smith and is now ranked 212th all-time with 949.",
+            "foto": [
+                "collages/1795995570024295_collage_1795995569926327.png"
+            ],
+            "timestamp": 1795995570
         }
     ],
     "notificaciones_franchise": [
@@ -5056,7 +5056,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3246,
+    "total_notificaciones_historicas": 3247,
     "total_franchise_historicas": 906,
-    "cache_buster": 1795995493
+    "cache_buster": 1795995570
 }
