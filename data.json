@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "23:55:22",
+    "ultima_actualizacion": "23:56:42",
     "jornada_inici": 1795985450,
     "tablas": {
         "pts": [
@@ -95,11 +95,11 @@
                 "Rank": 97,
                 "Nombre": "Klay Thompson",
                 "Team": "MIA",
-                "Hoy": 12,
-                "Total": 17594,
-                "Diff": "6",
+                "Hoy": 15,
+                "Total": 17597,
+                "Diff": "3",
                 "Antece": "Otis Thorpe",
-                "Nota": "",
+                "Nota": "A tiro de 3",
                 "game_status": "playing"
             },
             {
@@ -108,7 +108,7 @@
                 "Team": "POR",
                 "Hoy": 0,
                 "Total": 17549,
-                "Diff": "45",
+                "Diff": "48",
                 "Antece": "Klay Thompson",
                 "Nota": "",
                 "game_status": "not_started"
@@ -563,9 +563,9 @@
                 "Rank": 4,
                 "Nombre": "Klay Thompson",
                 "Team": "MIA",
-                "Hoy": 2,
-                "Total": 2964,
-                "Diff": "9",
+                "Hoy": 3,
+                "Total": 2965,
+                "Diff": "8",
                 "Antece": "Ray Allen",
                 "Nota": "",
                 "game_status": "playing"
@@ -959,11 +959,11 @@
                 "Rank": 226,
                 "Nombre": "Payton Pritchard",
                 "Team": "BOS",
-                "Hoy": 2,
-                "Total": 918,
-                "Diff": "2",
+                "Hoy": 3,
+                "Total": 919,
+                "Diff": "1",
                 "Antece": "José Calderón",
-                "Nota": "",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
             {
@@ -1214,9 +1214,9 @@
                 "Rank": 242,
                 "Nombre": "Donovan Mitchell",
                 "Team": "CLE",
-                "Hoy": 8,
-                "Total": 3028,
-                "Diff": "6",
+                "Hoy": 9,
+                "Total": 3029,
+                "Diff": "5",
                 "Antece": "Elfrid Payton",
                 "Nota": "",
                 "game_status": "playing"
@@ -1544,9 +1544,9 @@
                 "Rank": 5,
                 "Nombre": "Payton Pritchard",
                 "Stat": "3PM",
-                "Hoy": 2,
-                "Total": 918,
-                "Diff": "19",
+                "Hoy": 3,
+                "Total": 919,
+                "Diff": "18",
                 "Antece": "Antoine Walker",
                 "game_status": "playing"
             },
@@ -1596,9 +1596,9 @@
                 "Rank": 16,
                 "Nombre": "Jarrett Allen",
                 "Stat": "PTS",
-                "Hoy": 19,
-                "Total": 6000,
-                "Diff": "69",
+                "Hoy": 21,
+                "Total": 6002,
+                "Diff": "67",
                 "Antece": "Tristan Thompson",
                 "game_status": "playing"
             },
@@ -1609,7 +1609,7 @@
                 "Hoy": 0,
                 "Total": 5795,
                 "Diff": "205",
-                "Antece": "Jarrett Allen",
+                "Antece": "6000",
                 "game_status": "inactive"
             },
             {
@@ -1636,9 +1636,9 @@
                 "Rank": 15,
                 "Nombre": "Donovan Mitchell",
                 "Stat": "AST",
-                "Hoy": 8,
-                "Total": 1486,
-                "Diff": "14",
+                "Hoy": 9,
+                "Total": 1487,
+                "Diff": "13",
                 "Antece": "1500",
                 "game_status": "playing"
             },
@@ -1979,13 +1979,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 22,
+                "Rank": 21,
                 "Nombre": "Davion Mitchell",
                 "Stat": "AST",
-                "Hoy": 7,
-                "Total": 777,
-                "Diff": "0",
-                "Antece": "Duncan Robinson",
+                "Hoy": 8,
+                "Total": 778,
+                "Diff": "3",
+                "Antece": "Brian Shaw",
                 "game_status": "playing"
             },
             {
@@ -4156,15 +4156,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "Josh Giddey (6 assists today) has passed Dave Corzine and is now ranked 24th in Bulls history with 1,113.",
-            "foto": [
-                "collages/1795054753094387_collage_1795054752985022.png"
-            ],
-            "timestamp": 1795054753,
-            "team": "CHI",
-            "type": "franchise"
-        },
-        {
             "texto": "Matas Buzelis (5 three-pointers today) has passed B.J. Armstrong and is now ranked 21st in Bulls history with 298.",
             "foto": [
                 "collages/1795055878047417_collage_1795055877984924.png"
@@ -5054,9 +5045,18 @@
             "timestamp": 1795991860,
             "team": "CLE",
             "type": "franchise_milestone"
+        },
+        {
+            "texto": "Davion Mitchell (8 assists today) has passed Duncan Robinson and is now ranked 21st in Heat history with 778.",
+            "foto": [
+                "collages/1795993002581629_collage_1795993002439674.png"
+            ],
+            "timestamp": 1795993002,
+            "team": "MIA",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3232,
-    "total_franchise_historicas": 898,
-    "cache_buster": 1795992922
+    "total_franchise_historicas": 899,
+    "cache_buster": 1795993002
 }
