@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:26:25",
+    "ultima_actualizacion": "01:27:42",
     "jornada_inici": 1795985450,
     "tablas": {
         "pts": [
@@ -128,9 +128,9 @@
                 "Rank": 115,
                 "Nombre": "Karl-Anthony Towns",
                 "Team": "NYK",
-                "Hoy": 8,
-                "Total": 16772,
-                "Diff": "12",
+                "Hoy": 10,
+                "Total": 16774,
+                "Diff": "10",
                 "Antece": "Buck Williams",
                 "Nota": "",
                 "game_status": "playing"
@@ -141,7 +141,7 @@
                 "Team": "BOS",
                 "Hoy": 6,
                 "Total": 16758,
-                "Diff": "14",
+                "Diff": "16",
                 "Antece": "Karl-Anthony Towns",
                 "Nota": "",
                 "game_status": "finished"
@@ -1003,11 +1003,11 @@
                 "Rank": 243,
                 "Nombre": "Nickeil Alexander-Walker",
                 "Team": "ATL",
-                "Hoy": 1,
-                "Total": 875,
-                "Diff": "1",
+                "Hoy": 2,
+                "Total": 876,
+                "Diff": "",
                 "Antece": "Courtney Lee",
-                "Nota": "A tiro de 1",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -1016,9 +1016,9 @@
                 "Team": "PHX",
                 "Hoy": 2,
                 "Total": 874,
-                "Diff": "1",
+                "Diff": "2",
                 "Antece": "Nickeil Alexander-Walker",
-                "Nota": "A tiro de 1",
+                "Nota": "",
                 "game_status": "finished"
             },
             {
@@ -1718,9 +1718,9 @@
                 "Rank": 6,
                 "Nombre": "Jamal Murray",
                 "Stat": "PTS",
-                "Hoy": 12,
-                "Total": 11989,
-                "Diff": "3",
+                "Hoy": 14,
+                "Total": 11991,
+                "Diff": "1",
                 "Antece": "David Thompson",
                 "game_status": "playing"
             },
@@ -3056,9 +3056,9 @@
                 "Rank": 7,
                 "Nombre": "Scottie Barnes",
                 "Stat": "PTS",
-                "Hoy": 16,
-                "Total": 6552,
-                "Diff": "29",
+                "Hoy": 18,
+                "Total": 6554,
+                "Diff": "27",
                 "Antece": "Andrea Bargnani",
                 "game_status": "playing"
             },
@@ -3146,9 +3146,9 @@
                 "Rank": 24,
                 "Nombre": "Jakob Poeltl",
                 "Stat": "AST",
-                "Hoy": 2,
-                "Total": 534,
-                "Diff": "10",
+                "Hoy": 3,
+                "Total": 535,
+                "Diff": "9",
                 "Antece": "Andrea Bargnani",
                 "game_status": "playing"
             },
@@ -3310,9 +3310,9 @@
                 "Rank": 23,
                 "Nombre": "Onyeka Okongwu",
                 "Stat": "REB",
-                "Hoy": 2,
-                "Total": 2770,
-                "Diff": "135",
+                "Hoy": 3,
+                "Total": 2771,
+                "Diff": "134",
                 "Antece": "John Collins",
                 "game_status": "playing"
             },
@@ -3347,13 +3347,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 18,
+                "Rank": 17,
                 "Nombre": "Nickeil Alexander-Walker",
                 "Stat": "3PM",
-                "Hoy": 1,
-                "Total": 315,
-                "Diff": "0",
-                "Antece": "Dennis Schröder",
+                "Hoy": 2,
+                "Total": 316,
+                "Diff": "16",
+                "Antece": "Taurean Prince",
                 "game_status": "playing"
             },
             {
@@ -4155,15 +4155,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Devin Vassell (3 steals today) becomes the 20th player to reach 400 steals with Spurs.",
-            "foto": [
-                "collages/1795142510665655_collage_1795142510595915.png"
-            ],
-            "timestamp": 1795142510,
-            "team": "SAS",
-            "type": "franchise_milestone"
-        },
         {
             "texto": "Franz Wagner (1 assist today) has passed Evan Fournier and is now ranked 11th in Magic history with 1,300.",
             "foto": [
@@ -5054,9 +5045,18 @@
             "timestamp": 1795994812,
             "team": "UTA",
             "type": "franchise_milestone"
+        },
+        {
+            "texto": "Nickeil Alexander-Walker (2 three-pointers today) has passed Dennis Schröder and is now ranked 17th in Hawks history with 316.",
+            "foto": [
+                "collages/1795998462374391_collage_1795998462276418.png"
+            ],
+            "timestamp": 1795998462,
+            "team": "ATL",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3249,
-    "total_franchise_historicas": 906,
-    "cache_buster": 1795998385
+    "total_franchise_historicas": 907,
+    "cache_buster": 1795998462
 }
