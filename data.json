@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:50:38",
+    "ultima_actualizacion": "01:51:56",
     "jornada_inici": 1795985450,
     "tablas": {
         "pts": [
@@ -847,25 +847,25 @@
             },
             {
                 "Rank": 169,
-                "Nombre": "Luke Kennard",
-                "Team": "PHX",
-                "Hoy": 0,
+                "Nombre": "Desmond Bane",
+                "Team": "ORL",
+                "Hoy": 4,
                 "Total": 1051,
                 "Diff": "4",
                 "Antece": "Nick Anderson",
                 "Nota": "",
-                "game_status": "finished"
+                "game_status": "playing"
             },
             {
                 "Rank": 170,
-                "Nombre": "Desmond Bane",
-                "Team": "ORL",
-                "Hoy": 3,
-                "Total": 1050,
-                "Diff": "1",
-                "Antece": "Luke Kennard",
-                "Nota": "A tiro de 1",
-                "game_status": "playing"
+                "Nombre": "Luke Kennard",
+                "Team": "PHX",
+                "Hoy": 0,
+                "Total": 1051,
+                "Diff": "",
+                "Antece": "Desmond Bane",
+                "Nota": "Mismo total",
+                "game_status": "finished"
             },
             {
                 "Rank": 171,
@@ -873,9 +873,9 @@
                 "Team": "NYK",
                 "Hoy": 0,
                 "Total": 1050,
-                "Diff": "",
-                "Antece": "Desmond Bane",
-                "Nota": "Mismo total",
+                "Diff": "1",
+                "Antece": "Luke Kennard",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
             {
@@ -2478,9 +2478,9 @@
                 "Rank": 10,
                 "Nombre": "Franz Wagner",
                 "Stat": "AST",
-                "Hoy": 5,
-                "Total": 1329,
-                "Diff": "171",
+                "Hoy": 6,
+                "Total": 1330,
+                "Diff": "170",
                 "Antece": "1500",
                 "game_status": "playing"
             },
@@ -2490,7 +2490,7 @@
                 "Stat": "AST",
                 "Hoy": 0,
                 "Total": 1307,
-                "Diff": "22",
+                "Diff": "23",
                 "Antece": "Franz Wagner",
                 "game_status": "inactive"
             },
@@ -3330,9 +3330,9 @@
                 "Rank": 20,
                 "Nombre": "Dyson Daniels",
                 "Stat": "STL",
-                "Hoy": 1,
-                "Total": 434,
-                "Diff": "15",
+                "Hoy": 2,
+                "Total": 435,
+                "Diff": "14",
                 "Antece": "Dan Roundfield",
                 "game_status": "playing"
             },
@@ -3453,13 +3453,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "📢HOF🏛️ Harrison Barnes (2 points today) has passed Dan Issel and is now ranked 173rd all-time with 14,661.",
-            "foto": [
-                "collages/1795663233750791_collage_1795663233630850.png"
-            ],
-            "timestamp": 1795663233
-        },
         {
             "texto": "📢🔝💯 📢HOF🏛️ Harrison Barnes today surpasses Clyde Drexler and now ranked 99th all time with 1,087 games",
             "foto": [
@@ -4152,6 +4145,13 @@
                 "collages/1795999838070438_collage_1795999837973468.png"
             ],
             "timestamp": 1795999838
+        },
+        {
+            "texto": "Desmond Bane (4 three-pointers today) has passed OG Anunoby and Taurean Prince and is now ranked 169th all-time with 1,051.",
+            "foto": [
+                "collages/1795999916343814_collage_1795999916262835.png"
+            ],
+            "timestamp": 1795999916
         }
     ],
     "notificaciones_franchise": [
@@ -5056,7 +5056,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3254,
+    "total_notificaciones_historicas": 3255,
     "total_franchise_historicas": 913,
-    "cache_buster": 1795999838
+    "cache_buster": 1795999916
 }
