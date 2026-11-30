@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:17:09",
+    "ultima_actualizacion": "02:18:25",
     "jornada_inici": 1795985450,
     "tablas": {
         "pts": [
@@ -81,14 +81,14 @@
                 "game_status": "finished"
             },
             {
-                "Rank": 78,
+                "Rank": 77,
                 "Nombre": "Nikola Jokić",
                 "Team": "DEN",
-                "Hoy": 18,
-                "Total": 18438,
-                "Diff": "",
-                "Antece": "Dolph Schayes",
-                "Nota": "Mismo total",
+                "Hoy": 20,
+                "Total": 18440,
+                "Diff": "18",
+                "Antece": "Mark Aguirre",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -98,7 +98,7 @@
                 "Hoy": 0,
                 "Total": 18413,
                 "Diff": "25",
-                "Antece": "Nikola Jokić",
+                "Antece": "Dolph Schayes",
                 "Nota": "",
                 "game_status": "not_started"
             },
@@ -2038,9 +2038,9 @@
                 "Rank": 2,
                 "Nombre": "Nikola Jokić",
                 "Stat": "PTS",
-                "Hoy": 18,
-                "Total": 18438,
-                "Diff": "62",
+                "Hoy": 20,
+                "Total": 18440,
+                "Diff": "60",
                 "Antece": "18500",
                 "game_status": "playing"
             },
@@ -2870,9 +2870,9 @@
                 "Rank": 10,
                 "Nombre": "Franz Wagner",
                 "Stat": "PTS",
-                "Hoy": 25,
-                "Total": 6711,
-                "Diff": "289",
+                "Hoy": 27,
+                "Total": 6713,
+                "Diff": "287",
                 "Antece": "7000",
                 "game_status": "playing"
             },
@@ -3598,9 +3598,9 @@
                 "Rank": 5,
                 "Nombre": "Scottie Barnes",
                 "Stat": "AST",
-                "Hoy": 3,
-                "Total": 1910,
-                "Diff": "90",
+                "Hoy": 4,
+                "Total": 1911,
+                "Diff": "89",
                 "Antece": "2000",
                 "game_status": "playing"
             },
@@ -3945,13 +3945,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "📢🔝💯 Draymond Green (4 assists today) has passed Jason Terry and is now ranked 58th all-time with 5,416.",
-            "foto": [
-                "collages/1795665340023808_collage_1795665339899850.png"
-            ],
-            "timestamp": 1795665340
-        },
         {
             "texto": "Harrison Barnes (5 points today) has passed Zach LaVine and is now ranked 172nd all-time with 14,664.",
             "foto": [
@@ -4644,6 +4637,13 @@
                 "collages/1796001356840289_collage_1796001356739304.png"
             ],
             "timestamp": 1796001356
+        },
+        {
+            "texto": "📢🔝💯 📢HOF🏛️ Nikola Jokić (20 points today) has passed Dolph Schayes and is now ranked 77th all-time with 18,440.",
+            "foto": [
+                "collages/1796001505703657_collage_1796001505608684.png"
+            ],
+            "timestamp": 1796001505
         }
     ],
     "notificaciones_franchise": [
@@ -5548,7 +5548,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3258,
+    "total_notificaciones_historicas": 3259,
     "total_franchise_historicas": 913,
-    "cache_buster": 1796001429
+    "cache_buster": 1796001505
 }
