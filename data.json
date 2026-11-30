@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:55:19",
+    "ultima_actualizacion": "02:57:50",
     "jornada_inici": 1795985450,
     "tablas": {
         "pts": [
@@ -339,9 +339,9 @@
                 "Rank": 55,
                 "Nombre": "Al Horford",
                 "Team": "GSW",
-                "Hoy": 0,
-                "Total": 9223,
-                "Diff": "103",
+                "Hoy": 1,
+                "Total": 9224,
+                "Diff": "102",
                 "Antece": "Vlade Divac",
                 "Nota": "",
                 "game_status": "playing"
@@ -352,7 +352,7 @@
                 "Team": "DEN",
                 "Hoy": 8,
                 "Total": 9169,
-                "Diff": "54",
+                "Diff": "55",
                 "Antece": "Al Horford",
                 "Nota": "",
                 "game_status": "finished"
@@ -1790,10 +1790,10 @@
                 "Rank": 53,
                 "Nombre": "Al Horford",
                 "Team": "GSW",
-                "Hoy": 0,
-                "Total": 1199,
-                "Diff": "1",
-                "Antece": "1200",
+                "Hoy": 1,
+                "Total": 1200,
+                "Diff": "5",
+                "Antece": "Nicolas Batum",
                 "Nota": "",
                 "game_status": "playing"
             },
@@ -1803,9 +1803,9 @@
                 "Team": "LAC",
                 "Hoy": 1,
                 "Total": 1199,
-                "Diff": "",
+                "Diff": "1",
                 "Antece": "Al Horford",
-                "Nota": "Mismo total",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
             {
@@ -4353,20 +4353,6 @@
     },
     "notificaciones": [
         {
-            "texto": "Landry Shamet (1 three-pointer today) has passed Ben McLemore and is now ranked 247th all-time with 869.",
-            "foto": [
-                "collages/1795824937828769_collage_1795824937719390.png"
-            ],
-            "timestamp": 1795824937
-        },
-        {
-            "texto": "📢HOF🏛️ Klay Thompson today surpasses Bailey Howell and now ranked 215th all time with 951 games",
-            "foto": [
-                "collages/1795824938047501_collage_1795824937953766.png"
-            ],
-            "timestamp": 1795824938
-        },
-        {
             "texto": "📢HOF🏛️ Jalen Brunson (1 assist today) has passed Hakeem Olajuwon and is now ranked 236th all-time with 3,059.",
             "foto": [
                 "collages/1795825527349333_collage_1795825527242380.png"
@@ -5051,6 +5037,20 @@
                 "collages/1796003349052647_collage_1796003348969673.png"
             ],
             "timestamp": 1796003349
+        },
+        {
+            "texto": "📢🔝💯 Al Horford today becomes the 53rd player to reach 1,200",
+            "foto": [
+                "collages/1796003869988611_collage_1796003869913636.png"
+            ],
+            "timestamp": 1796003869
+        },
+        {
+            "texto": "📢🔝💯 Al Horford today surpasses Derek Harper and Eddie Johnson and now ranked 53rd all time with 1,200 games",
+            "foto": [
+                "collages/1796003870167569_collage_1796003870085591.png"
+            ],
+            "timestamp": 1796003870
         }
     ],
     "notificaciones_franchise": [
@@ -5955,7 +5955,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3263,
+    "total_notificaciones_historicas": 3265,
     "total_franchise_historicas": 913,
-    "cache_buster": 1796003719
+    "cache_buster": 1796003870
 }
