@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:47:42",
+    "ultima_actualizacion": "01:49:00",
     "jornada_inici": 1796083891,
     "tablas": {
         "pts": [
@@ -7,9 +7,9 @@
                 "Rank": 5,
                 "Nombre": "Kevin Durant",
                 "Team": "HOU",
-                "Hoy": 3,
-                "Total": 33025,
-                "Diff": "618",
+                "Hoy": 5,
+                "Total": 33027,
+                "Diff": "616",
                 "Antece": "Kobe Bryant",
                 "Nota": "",
                 "game_status": "playing"
@@ -106,9 +106,9 @@
                 "Rank": 147,
                 "Nombre": "Julius Randle",
                 "Team": "BKN",
-                "Hoy": 3,
-                "Total": 15609,
-                "Diff": "26",
+                "Hoy": 5,
+                "Total": 15611,
+                "Diff": "24",
                 "Antece": "Sam Cassell",
                 "Nota": "",
                 "game_status": "playing"
@@ -818,9 +818,9 @@
                 "Rank": 103,
                 "Nombre": "Luka Dončić",
                 "Team": "LAL",
-                "Hoy": 2,
-                "Total": 4369,
-                "Diff": "33",
+                "Hoy": 3,
+                "Total": 4370,
+                "Diff": "32",
                 "Antece": "Calvin Murphy",
                 "Nota": "",
                 "game_status": "playing"
@@ -1568,13 +1568,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 20,
+                "Rank": 19,
                 "Nombre": "Jabari Smith Jr.",
                 "Stat": "REB",
-                "Hoy": 0,
-                "Total": 2235,
-                "Diff": "0",
-                "Antece": "Charles Barkley",
+                "Hoy": 2,
+                "Total": 2237,
+                "Diff": "81",
+                "Antece": "Steve Francis",
                 "game_status": "playing"
             },
             {
@@ -1703,9 +1703,9 @@
                 "Rank": 7,
                 "Nombre": "Shai Gilgeous-Alexander",
                 "Stat": "AST",
-                "Hoy": 0,
-                "Total": 2632,
-                "Diff": "145",
+                "Hoy": 1,
+                "Total": 2633,
+                "Diff": "144",
                 "Antece": "Lenny Wilkens",
                 "game_status": "playing"
             },
@@ -2785,15 +2785,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "📢🔝🔟 Scottie Barnes (1 rebound today) has passed DeMar DeRozan and is now ranked 7th in Raptors history with 2,740.",
-            "foto": [
-                "collages/1795224526035233_collage_1795224525926489.png"
-            ],
-            "timestamp": 1795224526,
-            "team": "TOR",
-            "type": "franchise"
-        },
-        {
             "texto": "📢🔝🔟 Franz Wagner (13 points today) has passed Dennis Scott and is now ranked 10th in Magic history with 6,605.",
             "foto": [
                 "collages/1795224815546901_collage_1795224815404100.png"
@@ -3683,9 +3674,18 @@
             "timestamp": 1795999537,
             "team": "ORL",
             "type": "franchise_milestone"
+        },
+        {
+            "texto": "📢HOF🏛️ Jabari Smith Jr. (2 rebounds today) has passed Charles Barkley and is now ranked 19th in Rockets history with 2,237.",
+            "foto": [
+                "collages/1796086140716626_collage_1796086140602663.png"
+            ],
+            "timestamp": 1796086140,
+            "team": "HOU",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3272,
-    "total_franchise_historicas": 913,
-    "cache_buster": 1796086062
+    "total_franchise_historicas": 914,
+    "cache_buster": 1796086140
 }
