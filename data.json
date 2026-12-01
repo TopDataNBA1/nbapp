@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "05:40:46",
+    "ultima_actualizacion": "05:41:52",
     "jornada_inici": 1796083891,
     "tablas": {
         "pts": [
@@ -947,14 +947,14 @@
                 "game_status": "finished"
             },
             {
-                "Rank": 196,
+                "Rank": 197,
                 "Nombre": "Domantas Sabonis",
                 "Team": "SAC",
-                "Hoy": 3,
-                "Total": 3340,
-                "Diff": "12",
-                "Antece": "CJ McCollum",
-                "Nota": "",
+                "Hoy": 2,
+                "Total": 3339,
+                "Diff": "",
+                "Antece": "Allen Leavell",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -1804,10 +1804,10 @@
                 "Rank": 6,
                 "Nombre": "Zion Williamson",
                 "Stat": "PTS",
-                "Hoy": 21,
-                "Total": 6999,
-                "Diff": "1",
-                "Antece": "7000",
+                "Hoy": 23,
+                "Total": 7001,
+                "Diff": "16",
+                "Antece": "Brandon Ingram",
                 "game_status": "playing"
             },
             {
@@ -2350,9 +2350,9 @@
                 "Rank": 12,
                 "Nombre": "Domantas Sabonis",
                 "Stat": "AST",
-                "Hoy": 3,
-                "Total": 1934,
-                "Diff": "66",
+                "Hoy": 2,
+                "Total": 1933,
+                "Diff": "67",
                 "Antece": "2000",
                 "game_status": "playing"
             },
@@ -3209,15 +3209,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Jaden McDaniels (1 rebound today) has passed Wally Szczerbiak and is now ranked 12th in Timberwolves history with 1,933.",
-            "foto": [
-                "collages/1795310846902001_collage_1795310846801999.png"
-            ],
-            "timestamp": 1795310846,
-            "team": "MIN",
-            "type": "franchise"
-        },
         {
             "texto": "📢🔝3️⃣ Rudy Gobert (1 block today) becomes the 3rd player to reach 500 blocks with Timberwolves.",
             "foto": [
@@ -4108,9 +4099,18 @@
             "timestamp": 1796094884,
             "team": "SAC",
             "type": "franchise"
+        },
+        {
+            "texto": "📢🔝🔟 Zion Williamson (23 points today) becomes the 6th player to reach 7,000 points with Pelicans.",
+            "foto": [
+                "collages/1796100111850943_collage_1796100111783158.png"
+            ],
+            "timestamp": 1796100111,
+            "team": "NOH",
+            "type": "franchise_milestone"
         }
     ],
     "total_notificaciones_historicas": 3294,
-    "total_franchise_historicas": 918,
-    "cache_buster": 1796100046
+    "total_franchise_historicas": 919,
+    "cache_buster": 1796100112
 }
