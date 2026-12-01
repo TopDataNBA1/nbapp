@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:13:31",
+    "ultima_actualizacion": "04:14:44",
     "jornada_inici": 1796083891,
     "tablas": {
         "pts": [
@@ -251,9 +251,9 @@
                 "Rank": 104,
                 "Nombre": "Domantas Sabonis",
                 "Team": "SAC",
-                "Hoy": 1,
-                "Total": 7342,
-                "Diff": "10",
+                "Hoy": 2,
+                "Total": 7343,
+                "Diff": "9",
                 "Antece": "Larry Nance",
                 "Nota": "",
                 "game_status": "playing"
@@ -1232,9 +1232,9 @@
                 "Rank": 12,
                 "Nombre": "Jayson Tatum",
                 "Stat": "REB",
-                "Hoy": 6,
-                "Total": 4584,
-                "Diff": "197",
+                "Hoy": 7,
+                "Total": 4585,
+                "Diff": "196",
                 "Antece": "Bob Cousy",
                 "game_status": "playing"
             },
@@ -1804,9 +1804,9 @@
                 "Rank": 6,
                 "Nombre": "Zion Williamson",
                 "Stat": "PTS",
-                "Hoy": 0,
-                "Total": 6978,
-                "Diff": "22",
+                "Hoy": 4,
+                "Total": 6982,
+                "Diff": "18",
                 "Antece": "7000",
                 "game_status": "playing"
             },
@@ -2034,9 +2034,9 @@
                 "Rank": 9,
                 "Nombre": "Zion Williamson",
                 "Stat": "G",
-                "Hoy": 0,
-                "Total": 294,
-                "Diff": "6",
+                "Hoy": 1,
+                "Total": 295,
+                "Diff": "5",
                 "Antece": "300",
                 "game_status": "playing"
             }
@@ -2337,13 +2337,13 @@
         ],
         "SAC": [
             {
-                "Rank": 12,
+                "Rank": 11,
                 "Nombre": "Domantas Sabonis",
                 "Stat": "REB",
-                "Hoy": 1,
-                "Total": 3712,
-                "Diff": "0",
-                "Antece": "Jack Coleman",
+                "Hoy": 2,
+                "Total": 3713,
+                "Diff": "33",
+                "Antece": "Jason Thompson",
                 "game_status": "playing"
             },
             {
@@ -3209,15 +3209,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "📢HOF🏛️ Victor Wembanyama (3 rebounds today) has passed Dennis Rodman and is now ranked 21st in Spurs history with 2,191.",
-            "foto": [
-                "collages/1795310369716342_collage_1795310369620453.png"
-            ],
-            "timestamp": 1795310369,
-            "team": "SAS",
-            "type": "franchise"
-        },
         {
             "texto": "Jaden McDaniels (1 rebound today) has passed Wally Szczerbiak and is now ranked 12th in Timberwolves history with 1,933.",
             "foto": [
@@ -4108,9 +4099,18 @@
             "timestamp": 1796091655,
             "team": "MIL",
             "type": "franchise"
+        },
+        {
+            "texto": "Domantas Sabonis (2 rebounds today) has passed Jack Coleman and is now ranked 11th in Kings history with 3,713.",
+            "foto": [
+                "collages/1796094884057134_collage_1796094883955596.png"
+            ],
+            "timestamp": 1796094884,
+            "team": "SAC",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3291,
-    "total_franchise_historicas": 917,
-    "cache_buster": 1796094811
+    "total_franchise_historicas": 918,
+    "cache_buster": 1796094884
 }
