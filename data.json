@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:17:14",
+    "ultima_actualizacion": "04:18:27",
     "jornada_inici": 1796083891,
     "tablas": {
         "pts": [
@@ -824,14 +824,14 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 226,
+                "Rank": 224,
                 "Nombre": "Payton Pritchard",
                 "Team": "BOS",
-                "Hoy": 1,
-                "Total": 920,
-                "Diff": "",
-                "Antece": "José Calderón",
-                "Nota": "Mismo total",
+                "Hoy": 2,
+                "Total": 921,
+                "Diff": "2",
+                "Antece": "Darrell Armstrong",
+                "Nota": "",
                 "game_status": "playing"
             }
         ],
@@ -1242,9 +1242,9 @@
                 "Rank": 13,
                 "Nombre": "Jayson Tatum",
                 "Stat": "AST",
-                "Hoy": 9,
-                "Total": 2458,
-                "Diff": "42",
+                "Hoy": 10,
+                "Total": 2459,
+                "Diff": "41",
                 "Antece": "2500",
                 "game_status": "playing"
             },
@@ -1302,9 +1302,9 @@
                 "Rank": 5,
                 "Nombre": "Payton Pritchard",
                 "Stat": "3PM",
-                "Hoy": 1,
-                "Total": 920,
-                "Diff": "17",
+                "Hoy": 2,
+                "Total": 921,
+                "Diff": "16",
                 "Antece": "Antoine Walker",
                 "game_status": "playing"
             },
@@ -1804,9 +1804,9 @@
                 "Rank": 6,
                 "Nombre": "Zion Williamson",
                 "Stat": "PTS",
-                "Hoy": 4,
-                "Total": 6982,
-                "Diff": "18",
+                "Hoy": 6,
+                "Total": 6984,
+                "Diff": "16",
                 "Antece": "7000",
                 "game_status": "playing"
             },
@@ -2508,13 +2508,6 @@
     },
     "notificaciones": [
         {
-            "texto": "📢HOF🏛️ Draymond Green (6 rebounds today) has passed Alex English and is now ranked 157th all-time with 6,539.",
-            "foto": [
-                "collages/1795841105730820_collage_1795841105595864.png"
-            ],
-            "timestamp": 1795841105
-        },
-        {
             "texto": "Victor Wembanyama (2 blocks today) has passed Michael Olowokandi and is now ranked 192nd all-time with 698.",
             "foto": [
                 "collages/1795841106027836_collage_1795841105898773.png"
@@ -3206,6 +3199,13 @@
                 "collages/1796092359708865_collage_1796092359618291.png"
             ],
             "timestamp": 1796092359
+        },
+        {
+            "texto": "Payton Pritchard (2 three-pointers today) has passed George McCloud and José Calderón and is now ranked 224th all-time with 921.",
+            "foto": [
+                "collages/1796095107427961_collage_1796095107346319.png"
+            ],
+            "timestamp": 1796095107
         }
     ],
     "notificaciones_franchise": [
@@ -4110,7 +4110,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3291,
+    "total_notificaciones_historicas": 3292,
     "total_franchise_historicas": 918,
-    "cache_buster": 1796095034
+    "cache_buster": 1796095107
 }
