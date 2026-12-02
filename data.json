@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:06:09",
+    "ultima_actualizacion": "04:07:24",
     "jornada_inici": 1796101235,
     "tablas": {
         "pts": [
@@ -84,9 +84,9 @@
                 "Rank": 95,
                 "Nombre": "Klay Thompson",
                 "Team": "MIA",
-                "Hoy": 25,
-                "Total": 17624,
-                "Diff": "18",
+                "Hoy": 27,
+                "Total": 17626,
+                "Diff": "16",
                 "Antece": "Rudy Gay",
                 "Nota": "",
                 "game_status": "playing"
@@ -871,9 +871,9 @@
                 "Rank": 129,
                 "Nombre": "Mikal Bridges",
                 "Team": "NYK",
-                "Hoy": 0,
-                "Total": 1155,
-                "Diff": "6",
+                "Hoy": 1,
+                "Total": 1156,
+                "Diff": "5",
                 "Antece": "Donte DiVincenzo",
                 "Nota": "",
                 "game_status": "playing"
@@ -2108,9 +2108,9 @@
                 "Rank": 19,
                 "Nombre": "Mikal Bridges",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 342,
-                "Diff": "7",
+                "Hoy": 1,
+                "Total": 343,
+                "Diff": "6",
                 "Antece": "Stephon Marbury",
                 "game_status": "playing"
             },
@@ -2657,13 +2657,13 @@
         ],
         "CHI": [
             {
-                "Rank": 24,
+                "Rank": 23,
                 "Nombre": "Josh Giddey",
                 "Stat": "AST",
-                "Hoy": 9,
-                "Total": 1172,
-                "Diff": "0",
-                "Antece": "DeMar DeRozan",
+                "Hoy": 10,
+                "Total": 1173,
+                "Diff": "13",
+                "Antece": "Artis Gilmore",
                 "game_status": "playing"
             },
             {
@@ -3535,15 +3535,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Matas Buzelis (1 three-pointer today) becomes the 21st player to reach 300 three-pointers with Bulls.",
-            "foto": [
-                "collages/1795393082360911_collage_1795393082299871.png"
-            ],
-            "timestamp": 1795393082,
-            "team": "CHI",
-            "type": "franchise_milestone"
-        },
         {
             "texto": "Bilal Coulibaly (2 three-pointers today) becomes the 25th player to reach 200 three-pointers with Wizards.",
             "foto": [
@@ -4434,9 +4425,18 @@
             "timestamp": 1796177456,
             "team": "NYK",
             "type": "franchise_milestone"
+        },
+        {
+            "texto": "Josh Giddey (10 assists today) has passed DeMar DeRozan and is now ranked 23rd in Bulls history with 1,173.",
+            "foto": [
+                "collages/1796180844368997_collage_1796180844262044.png"
+            ],
+            "timestamp": 1796180844,
+            "team": "CHI",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3315,
-    "total_franchise_historicas": 923,
-    "cache_buster": 1796180769
+    "total_franchise_historicas": 924,
+    "cache_buster": 1796180844
 }
