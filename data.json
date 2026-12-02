@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:12:13",
+    "ultima_actualizacion": "04:13:20",
     "jornada_inici": 1796101235,
     "tablas": {
         "pts": [
@@ -251,9 +251,9 @@
                 "Rank": 74,
                 "Nombre": "Kevin Durant",
                 "Team": "HOU",
-                "Hoy": 3,
-                "Total": 8370,
-                "Diff": "39",
+                "Hoy": 4,
+                "Total": 8371,
+                "Diff": "38",
                 "Antece": "P.J. Brown",
                 "Nota": "",
                 "game_status": "playing"
@@ -264,7 +264,7 @@
                 "Team": "NYK",
                 "Hoy": 12,
                 "Total": 8290,
-                "Diff": "80",
+                "Diff": "81",
                 "Antece": "Kevin Durant",
                 "Nota": "",
                 "game_status": "playing"
@@ -1782,9 +1782,9 @@
                 "Rank": 13,
                 "Nombre": "Brandin Podziemski",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 407,
-                "Diff": "20",
+                "Hoy": 1,
+                "Total": 408,
+                "Diff": "22",
                 "Antece": "Kevin Durant",
                 "game_status": "playing"
             },
@@ -2038,10 +2038,10 @@
                 "Rank": 15,
                 "Nombre": "Jalen Brunson",
                 "Stat": "PTS",
-                "Hoy": 19,
-                "Total": 7998,
-                "Diff": "2",
-                "Antece": "8000",
+                "Hoy": 21,
+                "Total": 8000,
+                "Diff": "258",
+                "Antece": "Gerald Wilkins",
                 "game_status": "playing"
             },
             {
@@ -3536,15 +3536,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "Kyrie Irving (5 assists today) has passed Jamal Mashburn and is now ranked 21st in Mavericks history with 708.",
-            "foto": [
-                "collages/1795394833532575_collage_1795394833430668.png"
-            ],
-            "timestamp": 1795394833,
-            "team": "DAL",
-            "type": "franchise"
-        },
-        {
             "texto": "Jamal Murray (1 block today) has passed Will Barton and is now ranked 23rd in Nuggets history with 240.",
             "foto": [
                 "collages/1795394981891417_collage_1795394981781766.png"
@@ -4434,9 +4425,18 @@
             "timestamp": 1796180924,
             "team": "TOR",
             "type": "franchise"
+        },
+        {
+            "texto": "Jalen Brunson (21 points today) becomes the 15th player to reach 8,000 points with Knicks.",
+            "foto": [
+                "collages/1796181200056362_collage_1796181199989369.png"
+            ],
+            "timestamp": 1796181200,
+            "team": "NYK",
+            "type": "franchise_milestone"
         }
     ],
     "total_notificaciones_historicas": 3315,
-    "total_franchise_historicas": 925,
-    "cache_buster": 1796181133
+    "total_franchise_historicas": 926,
+    "cache_buster": 1796181200
 }
