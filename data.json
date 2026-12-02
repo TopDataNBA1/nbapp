@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:47:26",
+    "ultima_actualizacion": "04:48:33",
     "jornada_inici": 1796101235,
     "tablas": {
         "pts": [
@@ -1288,14 +1288,14 @@
                 "game_status": "finished"
             },
             {
-                "Rank": 128,
+                "Rank": 127,
                 "Nombre": "Devin Booker",
                 "Team": "PHX",
-                "Hoy": 5,
-                "Total": 4012,
-                "Diff": "",
-                "Antece": "Alvan Adams",
-                "Nota": "Mismo total",
+                "Hoy": 6,
+                "Total": 4013,
+                "Diff": "4",
+                "Antece": "Rick Barry",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -2636,13 +2636,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 4,
+                "Rank": 3,
                 "Nombre": "Devin Booker",
                 "Stat": "AST",
-                "Hoy": 5,
-                "Total": 4012,
-                "Diff": "0",
-                "Antece": "Alvan Adams",
+                "Hoy": 6,
+                "Total": 4013,
+                "Diff": "487",
+                "Antece": "4500",
                 "game_status": "playing"
             },
             {
@@ -2679,9 +2679,9 @@
                 "Rank": 20,
                 "Nombre": "Collin Gillespie",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 312,
-                "Diff": "9",
+                "Hoy": 1,
+                "Total": 313,
+                "Diff": "8",
                 "Antece": "Jason Richardson",
                 "game_status": "playing"
             },
@@ -2823,9 +2823,9 @@
                 "Rank": 6,
                 "Nombre": "Scottie Barnes",
                 "Stat": "PTS",
-                "Hoy": 31,
-                "Total": 6608,
-                "Diff": "392",
+                "Hoy": 33,
+                "Total": 6610,
+                "Diff": "390",
                 "Antece": "7000",
                 "game_status": "playing"
             },
@@ -3322,13 +3322,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Paul George today surpasses Brad Davis and Lamar Odom and now ranked 203rd all time with 962 games",
-            "foto": [
-                "collages/1795986876274297_collage_1795986876162334.png"
-            ],
-            "timestamp": 1795986876
-        },
         {
             "texto": "📢🔝💯 📢HOF🏛️ Paul George (5 points today) has passed Bernard King and is now ranked 55th all-time with 19,657.",
             "foto": [
@@ -4021,18 +4014,16 @@
                 "collages/1796183018736014_collage_1796183018644041.png"
             ],
             "timestamp": 1796183018
+        },
+        {
+            "texto": "Devin Booker (6 assists today) has passed Alvan Adams and is now ranked 127th all-time with 4,013.",
+            "foto": [
+                "collages/1796183313347024_collage_1796183313247055.png"
+            ],
+            "timestamp": 1796183313
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Jamal Murray (1 block today) has passed Will Barton and is now ranked 23rd in Nuggets history with 240.",
-            "foto": [
-                "collages/1795394981891417_collage_1795394981781766.png"
-            ],
-            "timestamp": 1795394981,
-            "team": "DEN",
-            "type": "franchise"
-        },
         {
             "texto": "📢🔝🔟 Franz Wagner (2 assists today) has passed Paolo Banchero and is now ranked 10th in Magic history with 1,308.",
             "foto": [
@@ -4923,9 +4914,18 @@
             "timestamp": 1796181200,
             "team": "NYK",
             "type": "franchise_milestone"
+        },
+        {
+            "texto": "📢🔝3️⃣ Devin Booker (6 assists today) has passed Alvan Adams and is now ranked 3rd in Suns history with 4,013.",
+            "foto": [
+                "collages/1796183313670934_collage_1796183313570953.png"
+            ],
+            "timestamp": 1796183313,
+            "team": "PHO",
+            "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3319,
-    "total_franchise_historicas": 926,
-    "cache_buster": 1796183246
+    "total_notificaciones_historicas": 3320,
+    "total_franchise_historicas": 927,
+    "cache_buster": 1796183313
 }
