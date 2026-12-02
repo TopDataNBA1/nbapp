@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:57:56",
+    "ultima_actualizacion": "01:59:15",
     "jornada_inici": 1796101235,
     "tablas": {
         "pts": [
@@ -272,14 +272,14 @@
                 "game_status": "not_started"
             },
             {
-                "Rank": 160,
+                "Rank": 159,
                 "Nombre": "Joel Embiid",
                 "Team": "PHI",
-                "Hoy": 1,
-                "Total": 799,
-                "Diff": "",
-                "Antece": "Jerome Kersey",
-                "Nota": "Mismo total",
+                "Hoy": 2,
+                "Total": 800,
+                "Diff": "3",
+                "Antece": "Jakob Poeltl",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -1143,9 +1143,9 @@
                 "Rank": 12,
                 "Nombre": "Tyrese Maxey",
                 "Stat": "PTS",
-                "Hoy": 7,
-                "Total": 8687,
-                "Diff": "313",
+                "Hoy": 9,
+                "Total": 8689,
+                "Diff": "311",
                 "Antece": "9000",
                 "game_status": "playing"
             },
@@ -1203,10 +1203,10 @@
                 "Rank": 4,
                 "Nombre": "Joel Embiid",
                 "Stat": "BLK",
-                "Hoy": 1,
-                "Total": 799,
-                "Diff": "1",
-                "Antece": "800",
+                "Hoy": 2,
+                "Total": 800,
+                "Diff": "100",
+                "Antece": "900",
                 "game_status": "playing"
             },
             {
@@ -1245,9 +1245,9 @@
                 "Rank": 23,
                 "Nombre": "Onyeka Okongwu",
                 "Stat": "REB",
-                "Hoy": 1,
-                "Total": 2777,
-                "Diff": "126",
+                "Hoy": 2,
+                "Total": 2778,
+                "Diff": "125",
                 "Antece": "John Collins",
                 "game_status": "playing"
             },
@@ -1255,9 +1255,9 @@
                 "Rank": 25,
                 "Nombre": "Jalen Johnson",
                 "Stat": "AST",
-                "Hoy": 1,
-                "Total": 1144,
-                "Diff": "10",
+                "Hoy": 2,
+                "Total": 1145,
+                "Diff": "9",
                 "Antece": "Jack McMahon",
                 "game_status": "playing"
             },
@@ -1490,20 +1490,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Julius Randle (2 three-pointers today) has passed Jerry Stackhouse and Leandro Barbosa and is now ranked 193rd all-time with 989.",
-            "foto": [
-                "collages/1795909420732242_collage_1795909420647269.png"
-            ],
-            "timestamp": 1795909420
-        },
-        {
-            "texto": "Desmond Bane (1 three-pointer today) has passed Marvin Williams and is now ranked 173rd all-time with 1,047.",
-            "foto": [
-                "collages/1795910669958634_collage_1795910669858626.png"
-            ],
-            "timestamp": 1795910669
-        },
         {
             "texto": "Julius Randle (18 points today) has passed Lou Williams and is now ranked 147th all-time with 15,596.",
             "foto": [
@@ -2189,18 +2175,23 @@
                 "collages/1796172260373874_collage_1796172260277921.png"
             ],
             "timestamp": 1796172260
+        },
+        {
+            "texto": "Joel Embiid (2 blocks today) becomes the 159th player to reach 800",
+            "foto": [
+                "collages/1796173154787990_collage_1796173154716012.png"
+            ],
+            "timestamp": 1796173154
+        },
+        {
+            "texto": "Joel Embiid (2 blocks today) has passed Jerome Kersey and is now ranked 159th all-time with 800.",
+            "foto": [
+                "collages/1796173154954918_collage_1796173154842967.png"
+            ],
+            "timestamp": 1796173154
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "📢🔝3️⃣ Rudy Gobert (1 block today) becomes the 3rd player to reach 500 blocks with Timberwolves.",
-            "foto": [
-                "collages/1795312004309078_collage_1795312004245413.png"
-            ],
-            "timestamp": 1795312004,
-            "team": "MIN",
-            "type": "franchise_milestone"
-        },
         {
             "texto": "Yves Missi (11 rebounds today) has passed Alexis Ajinça and is now ranked 18th in Pelicans history with 1,039.",
             "foto": [
@@ -3091,9 +3082,18 @@
             "timestamp": 1796100111,
             "team": "NOH",
             "type": "franchise_milestone"
+        },
+        {
+            "texto": "📢🔝🔟 Joel Embiid (2 blocks today) becomes the 4th player to reach 800 blocks with 76ers.",
+            "foto": [
+                "collages/1796173155130862_collage_1796173155042891.png"
+            ],
+            "timestamp": 1796173155,
+            "team": "PHI",
+            "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3300,
-    "total_franchise_historicas": 919,
-    "cache_buster": 1796173076
+    "total_notificaciones_historicas": 3302,
+    "total_franchise_historicas": 920,
+    "cache_buster": 1796173155
 }
