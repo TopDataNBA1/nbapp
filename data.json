@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:10:53",
+    "ultima_actualizacion": "04:12:14",
     "jornada_inici": 1796187635,
     "tablas": {
         "pts": [
@@ -161,9 +161,9 @@
                 "Rank": 140,
                 "Nombre": "Luka Dončić",
                 "Team": "LAL",
-                "Hoy": 37,
-                "Total": 15739,
-                "Diff": "10",
+                "Hoy": 40,
+                "Total": 15742,
+                "Diff": "7",
                 "Antece": "Donovan Mitchell",
                 "Nota": "",
                 "game_status": "playing"
@@ -216,9 +216,9 @@
                 "Rank": 199,
                 "Nombre": "Shai Gilgeous-Alexander",
                 "Team": "OKC",
-                "Hoy": 29,
-                "Total": 14079,
-                "Diff": "14",
+                "Hoy": 31,
+                "Total": 14081,
+                "Diff": "12",
                 "Antece": "Gus Williams",
                 "Nota": "",
                 "game_status": "playing"
@@ -693,25 +693,25 @@
             },
             {
                 "Rank": 38,
+                "Nombre": "Luka Dončić",
+                "Team": "LAL",
+                "Hoy": 7,
+                "Total": 1725,
+                "Diff": "2",
+                "Antece": "Kevin Love",
+                "Nota": "",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 39,
                 "Nombre": "Bradley Beal",
                 "Team": "LAC",
                 "Hoy": 0,
                 "Total": 1724,
-                "Diff": "3",
-                "Antece": "Kevin Love",
-                "Nota": "",
+                "Diff": "1",
+                "Antece": "Luka Dončić",
+                "Nota": "A tiro de 1",
                 "game_status": "inactive"
-            },
-            {
-                "Rank": 39,
-                "Nombre": "Luka Dončić",
-                "Team": "LAL",
-                "Hoy": 6,
-                "Total": 1724,
-                "Diff": "",
-                "Antece": "Bradley Beal",
-                "Nota": "Mismo total",
-                "game_status": "playing"
             },
             {
                 "Rank": 42,
@@ -2791,9 +2791,9 @@
                 "Rank": 5,
                 "Nombre": "Shai Gilgeous-Alexander",
                 "Stat": "PTS",
-                "Hoy": 29,
-                "Total": 13190,
-                "Diff": "310",
+                "Hoy": 31,
+                "Total": 13192,
+                "Diff": "308",
                 "Antece": "13500",
                 "game_status": "playing"
             },
@@ -3479,9 +3479,9 @@
                 "Rank": 21,
                 "Nombre": "Devin Vassell",
                 "Stat": "PTS",
-                "Hoy": 14,
-                "Total": 5459,
-                "Diff": "41",
+                "Hoy": 17,
+                "Total": 5462,
+                "Diff": "38",
                 "Antece": "5500",
                 "game_status": "playing"
             },
@@ -4049,9 +4049,9 @@
                 "Rank": 18,
                 "Nombre": "Austin Reaves",
                 "Stat": "AST",
-                "Hoy": 3,
-                "Total": 1546,
-                "Diff": "47",
+                "Hoy": 4,
+                "Total": 1547,
+                "Diff": "46",
                 "Antece": "Shaquille O'Neal",
                 "game_status": "playing"
             },
@@ -4069,9 +4069,9 @@
                 "Rank": 13,
                 "Nombre": "Luka Dončić",
                 "Stat": "3PM",
-                "Hoy": 6,
-                "Total": 448,
-                "Diff": "17",
+                "Hoy": 7,
+                "Total": 449,
+                "Diff": "16",
                 "Antece": "Nick Young",
                 "game_status": "playing"
             }
@@ -4164,13 +4164,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Karl-Anthony Towns (23 points today) has passed Buck Williams and is now ranked 114th all-time with 16,787.",
-            "foto": [
-                "collages/1796000269023458_collage_1796000268901516.png"
-            ],
-            "timestamp": 1796000269
-        },
         {
             "texto": "DeMar DeRozan (2 rebounds today) has passed Luol Deng and is now ranked 241st all-time with 5,469.",
             "foto": [
@@ -4863,6 +4856,13 @@
                 "collages/1796267452993328_collage_1796267452890371.png"
             ],
             "timestamp": 1796267453
+        },
+        {
+            "texto": "📢🔝💯 Luka Dončić (7 three-pointers today) has passed Bradley Beal and is now ranked 38th all-time with 1,725.",
+            "foto": [
+                "collages/1796267534680130_collage_1796267534580280.png"
+            ],
+            "timestamp": 1796267534
         }
     ],
     "notificaciones_franchise": [
@@ -5767,7 +5767,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3356,
+    "total_notificaciones_historicas": 3357,
     "total_franchise_historicas": 938,
-    "cache_buster": 1796267453
+    "cache_buster": 1796267534
 }
