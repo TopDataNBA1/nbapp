@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:50:21",
+    "ultima_actualizacion": "02:51:30",
     "jornada_inici": 1796187635,
     "tablas": {
         "pts": [
@@ -150,9 +150,9 @@
                 "Rank": 147,
                 "Nombre": "Julius Randle",
                 "Team": "BKN",
-                "Hoy": 0,
-                "Total": 15626,
-                "Diff": "9",
+                "Hoy": 2,
+                "Total": 15628,
+                "Diff": "7",
                 "Antece": "Sam Cassell",
                 "Nota": "",
                 "game_status": "playing"
@@ -328,9 +328,9 @@
                 "Rank": 115,
                 "Nombre": "Julius Randle",
                 "Team": "BKN",
-                "Hoy": 1,
-                "Total": 7143,
-                "Diff": "11",
+                "Hoy": 2,
+                "Total": 7144,
+                "Diff": "10",
                 "Antece": "Ray Scott",
                 "Nota": "",
                 "game_status": "playing"
@@ -847,25 +847,25 @@
             },
             {
                 "Rank": 137,
+                "Nombre": "Jordan Poole",
+                "Team": "NOP",
+                "Hoy": 1,
+                "Total": 1143,
+                "Diff": "4",
+                "Antece": "Gary Trent Jr.",
+                "Nota": "",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 138,
                 "Nombre": "Dennis Schröder",
                 "Team": "CHA",
                 "Hoy": 0,
                 "Total": 1142,
-                "Diff": "5",
-                "Antece": "Gary Trent Jr.",
-                "Nota": "",
+                "Diff": "1",
+                "Antece": "Jordan Poole",
+                "Nota": "A tiro de 1",
                 "game_status": "inactive"
-            },
-            {
-                "Rank": 138,
-                "Nombre": "Jordan Poole",
-                "Team": "NOP",
-                "Hoy": 0,
-                "Total": 1142,
-                "Diff": "",
-                "Antece": "Dennis Schröder",
-                "Nota": "Mismo total",
-                "game_status": "playing"
             },
             {
                 "Rank": 141,
@@ -2099,9 +2099,9 @@
                 "Rank": 7,
                 "Nombre": "Zion Williamson",
                 "Stat": "REB",
-                "Hoy": 3,
-                "Total": 1881,
-                "Diff": "70",
+                "Hoy": 4,
+                "Total": 1882,
+                "Diff": "69",
                 "Antece": "Chris Paul",
                 "game_status": "playing"
             },
@@ -2139,9 +2139,9 @@
                 "Rank": 4,
                 "Nombre": "Zion Williamson",
                 "Stat": "AST",
-                "Hoy": 3,
-                "Total": 1177,
-                "Diff": "323",
+                "Hoy": 4,
+                "Total": 1178,
+                "Diff": "322",
                 "Antece": "1500",
                 "game_status": "playing"
             },
@@ -2219,9 +2219,9 @@
                 "Rank": 10,
                 "Nombre": "Zion Williamson",
                 "Stat": "BLK",
-                "Hoy": 3,
-                "Total": 185,
-                "Diff": "15",
+                "Hoy": 4,
+                "Total": 186,
+                "Diff": "14",
                 "Antece": "200",
                 "game_status": "playing"
             },
@@ -2765,9 +2765,9 @@
                 "Rank": 11,
                 "Nombre": "Goga Bitadze",
                 "Stat": "BLK",
-                "Hoy": 1,
-                "Total": 263,
-                "Diff": "14",
+                "Hoy": 2,
+                "Total": 264,
+                "Diff": "13",
                 "Antece": "Aaron Gordon",
                 "game_status": "playing"
             },
@@ -2777,7 +2777,7 @@
                 "Stat": "BLK",
                 "Hoy": 0,
                 "Total": 227,
-                "Diff": "36",
+                "Diff": "37",
                 "Antece": "Goga Bitadze",
                 "game_status": "playing"
             },
@@ -3787,13 +3787,6 @@
     },
     "notificaciones": [
         {
-            "texto": "Nikola Vučević today surpasses Shawn Kemp and now ranked 124th all time with 1,052 games",
-            "foto": [
-                "collages/1795994571070933_collage_1795994570915983.png"
-            ],
-            "timestamp": 1795994571
-        },
-        {
             "texto": "Jalen Green (2 three-pointers today) has passed Josh Richardson and is now ranked 243rd all-time with 874.",
             "foto": [
                 "collages/1795994655275723_collage_1795994655135769.png"
@@ -4485,6 +4478,13 @@
                 "collages/1796262541750056_collage_1796262541631112.png"
             ],
             "timestamp": 1796262541
+        },
+        {
+            "texto": "Jordan Poole (1 three-pointer today) has passed Dennis Schröder and is now ranked 137th all-time with 1,143.",
+            "foto": [
+                "collages/1796262689855318_collage_1796262689748366.png"
+            ],
+            "timestamp": 1796262689
         }
     ],
     "notificaciones_franchise": [
@@ -5389,7 +5389,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3338,
+    "total_notificaciones_historicas": 3339,
     "total_franchise_historicas": 937,
-    "cache_buster": 1796262621
+    "cache_buster": 1796262690
 }
