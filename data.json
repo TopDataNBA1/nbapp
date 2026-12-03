@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:43:42",
+    "ultima_actualizacion": "01:48:23",
     "jornada_inici": 1796187635,
     "tablas": {
         "pts": [
@@ -695,9 +695,9 @@
                 "Rank": 117,
                 "Nombre": "Derrick White",
                 "Team": "BOS",
-                "Hoy": 0,
-                "Total": 1189,
-                "Diff": "11",
+                "Hoy": 1,
+                "Total": 1190,
+                "Diff": "10",
                 "Antece": "1200",
                 "Nota": "",
                 "game_status": "playing"
@@ -1495,9 +1495,9 @@
                 "Rank": 13,
                 "Nombre": "Jayson Tatum",
                 "Stat": "AST",
-                "Hoy": 0,
-                "Total": 2459,
-                "Diff": "41",
+                "Hoy": 1,
+                "Total": 2460,
+                "Diff": "40",
                 "Antece": "2500",
                 "game_status": "playing"
             },
@@ -1565,9 +1565,9 @@
                 "Rank": 7,
                 "Nombre": "Derrick White",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 889,
-                "Diff": "11",
+                "Hoy": 1,
+                "Total": 890,
+                "Diff": "10",
                 "Antece": "900",
                 "game_status": "playing"
             },
@@ -1585,9 +1585,9 @@
                 "Rank": 19,
                 "Nombre": "Jayson Tatum",
                 "Stat": "G",
-                "Hoy": 0,
-                "Total": 620,
-                "Diff": "3",
+                "Hoy": 1,
+                "Total": 621,
+                "Diff": "2",
                 "Antece": "Frank Ramsey",
                 "game_status": "playing"
             }
@@ -1597,10 +1597,10 @@
                 "Rank": 23,
                 "Nombre": "Brandon Miller",
                 "Stat": "PTS",
-                "Hoy": 0,
-                "Total": 3499,
-                "Diff": "1",
-                "Antece": "3500",
+                "Hoy": 2,
+                "Total": 3501,
+                "Diff": "72",
+                "Antece": "Elden Campbell",
                 "game_status": "playing"
             },
             {
@@ -4191,15 +4191,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "📢🔝🔟 Jayson Tatum (1 steal today) has passed Danny Ainge and is now ranked 9th in Celtics history with 672.",
-            "foto": [
-                "collages/1795402893114675_collage_1795402893013657.png"
-            ],
-            "timestamp": 1795402893,
-            "team": "BOS",
-            "type": "franchise"
-        },
-        {
             "texto": "Jaylen Wells (1 three-pointer today) has passed Marc Gasol and is now ranked 12th in Grizzlies history with 302.",
             "foto": [
                 "collages/1795479294291712_collage_1795479294190684.png"
@@ -5089,9 +5080,18 @@
             "timestamp": 1796257910,
             "team": "DEN",
             "type": "franchise_milestone"
+        },
+        {
+            "texto": "Brandon Miller (2 points today) becomes the 23rd player to reach 3,500 points with Hornets.",
+            "foto": [
+                "collages/1796258902831450_collage_1796258902765472.png"
+            ],
+            "timestamp": 1796258902,
+            "team": "CHA",
+            "type": "franchise_milestone"
         }
     ],
     "total_notificaciones_historicas": 3328,
-    "total_franchise_historicas": 932,
-    "cache_buster": 1796258622
+    "total_franchise_historicas": 933,
+    "cache_buster": 1796258903
 }
