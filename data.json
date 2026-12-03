@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:04:24",
+    "ultima_actualizacion": "04:05:33",
     "jornada_inici": 1796187635,
     "tablas": {
         "pts": [
@@ -880,25 +880,25 @@
             },
             {
                 "Rank": 123,
+                "Nombre": "Kyle Kuzma",
+                "Team": "MIL",
+                "Hoy": 3,
+                "Total": 1168,
+                "Diff": "3",
+                "Antece": "Reggie Jackson",
+                "Nota": "",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 124,
                 "Nombre": "Anfernee Simons",
                 "Team": "PHI",
                 "Hoy": 3,
                 "Total": 1167,
-                "Diff": "4",
-                "Antece": "Reggie Jackson",
-                "Nota": "",
+                "Diff": "1",
+                "Antece": "Kyle Kuzma",
+                "Nota": "A tiro de 1",
                 "game_status": "finished"
-            },
-            {
-                "Rank": 124,
-                "Nombre": "Kyle Kuzma",
-                "Team": "MIL",
-                "Hoy": 2,
-                "Total": 1167,
-                "Diff": "",
-                "Antece": "Anfernee Simons",
-                "Nota": "Mismo total",
-                "game_status": "playing"
             },
             {
                 "Rank": 127,
@@ -1467,9 +1467,9 @@
                 "Rank": 196,
                 "Nombre": "Domantas Sabonis",
                 "Team": "SAC",
-                "Hoy": 1,
-                "Total": 3340,
-                "Diff": "12",
+                "Hoy": 2,
+                "Total": 3341,
+                "Diff": "11",
                 "Antece": "CJ McCollum",
                 "Nota": "",
                 "game_status": "playing"
@@ -3489,9 +3489,9 @@
                 "Rank": 25,
                 "Nombre": "Victor Wembanyama",
                 "Stat": "PTS",
-                "Hoy": 31,
-                "Total": 4886,
-                "Diff": "4",
+                "Hoy": 32,
+                "Total": 4887,
+                "Diff": "3",
                 "Antece": "Johnny Moore",
                 "game_status": "playing"
             },
@@ -3905,9 +3905,9 @@
                 "Rank": 12,
                 "Nombre": "Domantas Sabonis",
                 "Stat": "AST",
-                "Hoy": 1,
-                "Total": 1934,
-                "Diff": "66",
+                "Hoy": 2,
+                "Total": 1935,
+                "Diff": "65",
                 "Antece": "2000",
                 "game_status": "playing"
             },
@@ -3977,9 +3977,9 @@
                 "Rank": 16,
                 "Nombre": "Andrew Nembhard",
                 "Stat": "AST",
-                "Hoy": 10,
-                "Total": 1512,
-                "Diff": "5",
+                "Hoy": 11,
+                "Total": 1513,
+                "Diff": "4",
                 "Antece": "Darren Collison",
                 "game_status": "playing"
             },
@@ -4164,13 +4164,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Desmond Bane (4 three-pointers today) has passed OG Anunoby and Taurean Prince and is now ranked 169th all-time with 1,051.",
-            "foto": [
-                "collages/1795999916343814_collage_1795999916262835.png"
-            ],
-            "timestamp": 1795999916
-        },
         {
             "texto": "Luguentz Dort (3 three-pointers today) has passed Will Barton and is now ranked 234th all-time with 894.",
             "foto": [
@@ -4863,6 +4856,13 @@
                 "collages/1796266983404166_collage_1796266983312923.png"
             ],
             "timestamp": 1796266983
+        },
+        {
+            "texto": "Kyle Kuzma (3 three-pointers today) has passed Quentin Richardson and is now ranked 123rd all-time with 1,168.",
+            "foto": [
+                "collages/1796267133352967_collage_1796267133247873.png"
+            ],
+            "timestamp": 1796267133
         }
     ],
     "notificaciones_franchise": [
@@ -5767,7 +5767,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3354,
+    "total_notificaciones_historicas": 3355,
     "total_franchise_historicas": 938,
-    "cache_buster": 1796267064
+    "cache_buster": 1796267133
 }
