@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "03:04:31",
+    "ultima_actualizacion": "03:05:42",
     "jornada_inici": 1796274059,
     "tablas": {
         "pts": [
@@ -40,9 +40,9 @@
                 "Rank": 95,
                 "Nombre": "Klay Thompson",
                 "Team": "MIA",
-                "Hoy": 5,
-                "Total": 17631,
-                "Diff": "11",
+                "Hoy": 8,
+                "Total": 17634,
+                "Diff": "8",
                 "Antece": "Rudy Gay",
                 "Nota": "",
                 "game_status": "playing"
@@ -51,9 +51,9 @@
                 "Rank": 138,
                 "Nombre": "Donovan Mitchell",
                 "Team": "CLE",
-                "Hoy": 7,
-                "Total": 15783,
-                "Diff": "19",
+                "Hoy": 9,
+                "Total": 15785,
+                "Diff": "17",
                 "Antece": "Chauncey Billups",
                 "Nota": "",
                 "game_status": "playing"
@@ -138,14 +138,14 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 206,
+                "Rank": 205,
                 "Nombre": "Jarrett Allen",
                 "Team": "CLE",
-                "Hoy": 7,
-                "Total": 5876,
-                "Diff": "",
-                "Antece": "Gar Heard",
-                "Nota": "Mismo total",
+                "Hoy": 8,
+                "Total": 5877,
+                "Diff": "10",
+                "Antece": "George Johnson",
+                "Nota": "",
                 "game_status": "playing"
             }
         ],
@@ -233,9 +233,9 @@
                 "Rank": 3,
                 "Nombre": "Klay Thompson",
                 "Team": "MIA",
-                "Hoy": 1,
-                "Total": 2973,
-                "Diff": "27",
+                "Hoy": 2,
+                "Total": 2974,
+                "Diff": "26",
                 "Antece": "3000",
                 "Nota": "",
                 "game_status": "playing"
@@ -452,9 +452,9 @@
                 "Rank": 11,
                 "Nombre": "Donovan Mitchell",
                 "Stat": "PTS",
-                "Hoy": 7,
-                "Total": 7549,
-                "Diff": "114",
+                "Hoy": 9,
+                "Total": 7551,
+                "Diff": "112",
                 "Antece": "Kevin Love",
                 "game_status": "playing"
             },
@@ -482,9 +482,9 @@
                 "Rank": 8,
                 "Nombre": "Jarrett Allen",
                 "Stat": "REB",
-                "Hoy": 7,
-                "Total": 4020,
-                "Diff": "434",
+                "Hoy": 8,
+                "Total": 4021,
+                "Diff": "433",
                 "Antece": "Anderson Varejão",
                 "game_status": "playing"
             },
@@ -594,9 +594,9 @@
                 "Rank": 3,
                 "Nombre": "Bam Adebayo",
                 "Stat": "AST",
-                "Hoy": 2,
-                "Total": 2348,
-                "Diff": "152",
+                "Hoy": 3,
+                "Total": 2349,
+                "Diff": "151",
                 "Antece": "2500",
                 "game_status": "playing"
             },
@@ -727,20 +727,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Draymond Green today surpasses Joe Kleine and Nenê and now ranked 194th all time with 966 games",
-            "foto": [
-                "collages/1796003349052647_collage_1796003348969673.png"
-            ],
-            "timestamp": 1796003349
-        },
-        {
-            "texto": "📢🔝💯 Al Horford today becomes the 53rd player to reach 1,200",
-            "foto": [
-                "collages/1796003869988611_collage_1796003869913636.png"
-            ],
-            "timestamp": 1796003869
-        },
         {
             "texto": "📢🔝💯 Al Horford today surpasses Derek Harper and Eddie Johnson and now ranked 53rd all time with 1,200 games",
             "foto": [
@@ -1426,6 +1412,20 @@
                 "collages/1796345031217840_collage_1796345031111899.png"
             ],
             "timestamp": 1796345031
+        },
+        {
+            "texto": "Jarrett Allen (8 rebounds today) has passed Gar Heard and is now ranked 205th all-time with 5,877.",
+            "foto": [
+                "collages/1796349942113754_collage_1796349942007480.png"
+            ],
+            "timestamp": 1796349942
+        },
+        {
+            "texto": "📢🔝2️⃣5️⃣ 📢HOF🏛️ Klay Thompson (2 three-pointers today) has passed Ray Allen and is now ranked 3rd all-time with 2,974.",
+            "foto": [
+                "collages/1796349942339455_collage_1796349942218241.png"
+            ],
+            "timestamp": 1796349942
         }
     ],
     "notificaciones_franchise": [
@@ -2330,7 +2330,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3362,
+    "total_notificaciones_historicas": 3364,
     "total_franchise_historicas": 939,
-    "cache_buster": 1796349871
+    "cache_buster": 1796349942
 }
