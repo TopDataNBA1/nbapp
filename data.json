@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:42:40",
+    "ultima_actualizacion": "01:43:51",
     "jornada_inici": 1796274059,
     "tablas": {
         "pts": [
@@ -162,14 +162,14 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 83,
+                "Rank": 82,
                 "Nombre": "Giannis Antetokounmpo",
                 "Team": "MIA",
-                "Hoy": 0,
-                "Total": 1109,
-                "Diff": "",
-                "Antece": "Brendan Haywood",
-                "Nota": "Mismo total",
+                "Hoy": 1,
+                "Total": 1110,
+                "Diff": "1",
+                "Antece": "Rik Smits",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
             {
@@ -434,13 +434,13 @@
                 "game_status": "not_started"
             },
             {
-                "Rank": 215,
+                "Rank": 214,
                 "Nombre": "Klay Thompson",
                 "Team": "MIA",
-                "Hoy": 0,
-                "Total": 953,
+                "Hoy": 1,
+                "Total": 954,
                 "Diff": "",
-                "Antece": "Alton Lister",
+                "Antece": "Eddie Jones",
                 "Nota": "Mismo total",
                 "game_status": "playing"
             }
@@ -574,9 +574,9 @@
                 "Rank": 2,
                 "Nombre": "Bam Adebayo",
                 "Stat": "PTS",
-                "Hoy": 0,
-                "Total": 10767,
-                "Diff": "233",
+                "Hoy": 2,
+                "Total": 10769,
+                "Diff": "231",
                 "Antece": "11000",
                 "game_status": "playing"
             },
@@ -727,20 +727,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Brook Lopez (1 three-pointer today) has passed Chuck Person and is now ranked 111th all-time with 1,221.",
-            "foto": [
-                "collages/1796003119157743_collage_1796003119049744.png"
-            ],
-            "timestamp": 1796003119
-        },
-        {
-            "texto": "📢HOF🏛️ Draymond Green (1 rebound today) has passed Alex English and is now ranked 157th all-time with 6,539.",
-            "foto": [
-                "collages/1796003348743732_collage_1796003348639675.png"
-            ],
-            "timestamp": 1796003348
-        },
         {
             "texto": "Draymond Green today surpasses Joe Kleine and Nenê and now ranked 194th all time with 966 games",
             "foto": [
@@ -1426,6 +1412,20 @@
                 "collages/1796270139799147_collage_1796270139704562.png"
             ],
             "timestamp": 1796270139
+        },
+        {
+            "texto": "📢🔝💯 Giannis Antetokounmpo (1 block today) has passed Brendan Haywood and is now ranked 82nd all-time with 1,110.",
+            "foto": [
+                "collages/1796345030959952_collage_1796345030832994.png"
+            ],
+            "timestamp": 1796345031
+        },
+        {
+            "texto": "Klay Thompson today surpasses Alton Lister and now ranked 214th all time with 954 games",
+            "foto": [
+                "collages/1796345031217840_collage_1796345031111899.png"
+            ],
+            "timestamp": 1796345031
         }
     ],
     "notificaciones_franchise": [
@@ -2330,7 +2330,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3360,
+    "total_notificaciones_historicas": 3362,
     "total_franchise_historicas": 938,
-    "cache_buster": 1796344960
+    "cache_buster": 1796345031
 }
