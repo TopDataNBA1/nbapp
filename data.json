@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:27:45",
+    "ultima_actualizacion": "01:28:55",
     "jornada_inici": 1796360421,
     "tablas": {
         "pts": [
@@ -29,9 +29,9 @@
                 "Rank": 211,
                 "Nombre": "Joel Embiid",
                 "Team": "PHI",
-                "Hoy": 2,
-                "Total": 13860,
-                "Diff": "32",
+                "Hoy": 3,
+                "Total": 13861,
+                "Diff": "31",
                 "Antece": "Marques Johnson",
                 "Nota": "",
                 "game_status": "playing"
@@ -276,9 +276,9 @@
                 "Rank": 6,
                 "Nombre": "Joel Embiid",
                 "Stat": "PTS",
-                "Hoy": 2,
-                "Total": 13860,
-                "Diff": "140",
+                "Hoy": 3,
+                "Total": 13861,
+                "Diff": "139",
                 "Antece": "14000",
                 "game_status": "playing"
             },
@@ -415,13 +415,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 11,
+                "Rank": 10,
                 "Nombre": "Onyeka Okongwu",
                 "Stat": "BLK",
-                "Hoy": 0,
-                "Total": 425,
-                "Diff": "0",
-                "Antece": "Kevin Willis",
+                "Hoy": 1,
+                "Total": 426,
+                "Diff": "10",
+                "Antece": "Theo Ratliff",
                 "game_status": "playing"
             },
             {
@@ -1159,15 +1159,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "📢🔝3️⃣ Devin Booker (11 points today) becomes the 1st player to reach 18,500 points with Suns.",
-            "foto": [
-                "collages/1795487641461430_collage_1795487641400138.png"
-            ],
-            "timestamp": 1795487641,
-            "team": "PHO",
-            "type": "franchise_milestone"
-        },
         {
             "texto": "Andrew Nembhard (1 three-pointer today) has passed Doug McDermott and is now ranked 16th in Pacers history with 342.",
             "foto": [
@@ -2058,9 +2049,18 @@
             "timestamp": 1796430048,
             "team": "ATL",
             "type": "franchise"
+        },
+        {
+            "texto": "📢🔝🔟 Onyeka Okongwu (1 block today) has passed Kevin Willis and is now ranked 10th in Hawks history with 426.",
+            "foto": [
+                "collages/1796430534814195_collage_1796430534703615.png"
+            ],
+            "timestamp": 1796430534,
+            "team": "ATL",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3371,
-    "total_franchise_historicas": 944,
-    "cache_buster": 1796430465
+    "total_franchise_historicas": 945,
+    "cache_buster": 1796430535
 }
