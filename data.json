@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:44:44",
+    "ultima_actualizacion": "04:45:53",
     "jornada_inici": 1796360421,
     "tablas": {
         "pts": [
@@ -81,13 +81,13 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 238,
+                "Rank": 236,
                 "Nombre": "De'Aaron Fox",
                 "Team": "SAS",
-                "Hoy": 9,
-                "Total": 12992,
+                "Hoy": 13,
+                "Total": 12996,
                 "Diff": "4",
-                "Antece": "Josh Smith",
+                "Antece": "13000",
                 "Nota": "",
                 "game_status": "playing"
             }
@@ -334,9 +334,9 @@
                 "Rank": 99,
                 "Nombre": "Kyrie Irving",
                 "Team": "DAL",
-                "Hoy": 4,
-                "Total": 4449,
-                "Diff": "32",
+                "Hoy": 5,
+                "Total": 4450,
+                "Diff": "31",
                 "Antece": "Brevin Knight",
                 "Nota": "",
                 "game_status": "playing"
@@ -459,13 +459,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 20,
+                "Rank": 19,
                 "Nombre": "Kyrie Irving",
                 "Stat": "AST",
-                "Hoy": 4,
-                "Total": 735,
-                "Diff": "0",
-                "Antece": "Josh Howard",
+                "Hoy": 5,
+                "Total": 736,
+                "Diff": "64",
+                "Antece": "Dwight Powell",
                 "game_status": "playing"
             },
             {
@@ -626,9 +626,9 @@
                 "Rank": 24,
                 "Nombre": "Victor Wembanyama",
                 "Stat": "PTS",
-                "Hoy": 13,
-                "Total": 4902,
-                "Diff": "98",
+                "Hoy": 15,
+                "Total": 4904,
+                "Diff": "96",
                 "Antece": "5000",
                 "game_status": "playing"
             },
@@ -1540,15 +1540,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "Kenrich Williams (4 three-pointers today) has passed Detlef Schrempf and is now ranked 16th in Thunder history with 341.",
-            "foto": [
-                "collages/1795488384206599_collage_1795488384090792.png"
-            ],
-            "timestamp": 1795488384,
-            "team": "OKC",
-            "type": "franchise"
-        },
-        {
             "texto": "📢🔝🔟 Scottie Barnes (29 points today) has passed Morris Peterson and is now ranked 7th in Raptors history with 6,500.",
             "foto": [
                 "collages/1795488453716477_collage_1795488453608509.png"
@@ -2438,9 +2429,18 @@
             "timestamp": 1796440149,
             "team": "SAS",
             "type": "franchise"
+        },
+        {
+            "texto": "Kyrie Irving (5 assists today) has passed Josh Howard and is now ranked 19th in Mavericks history with 736.",
+            "foto": [
+                "collages/1796442353720456_collage_1796442353614227.png"
+            ],
+            "timestamp": 1796442353,
+            "team": "DAL",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3377,
-    "total_franchise_historicas": 947,
-    "cache_buster": 1796442284
+    "total_franchise_historicas": 948,
+    "cache_buster": 1796442353
 }
