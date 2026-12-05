@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:14:45",
+    "ultima_actualizacion": "01:15:46",
     "jornada_inici": 1796360421,
     "tablas": {
         "pts": [
@@ -186,13 +186,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 241,
+                "Rank": 240,
                 "Nombre": "Nickeil Alexander-Walker",
                 "Team": "ATL",
-                "Hoy": 0,
-                "Total": 879,
+                "Hoy": 1,
+                "Total": 880,
                 "Diff": "1",
-                "Antece": "P.J. Tucker",
+                "Antece": "Jim Jackson",
                 "Nota": "A tiro de 1",
                 "game_status": "playing"
             }
@@ -313,13 +313,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 16,
+                "Rank": 15,
                 "Nombre": "Joel Embiid",
                 "Stat": "AST",
-                "Hoy": 0,
-                "Total": 1878,
-                "Diff": "1",
-                "Antece": "Wilt Chamberlain",
+                "Hoy": 2,
+                "Total": 1880,
+                "Diff": "85",
+                "Antece": "Andrew Toney",
                 "game_status": "playing"
             },
             {
@@ -376,9 +376,9 @@
                 "Rank": 20,
                 "Nombre": "Joel Embiid",
                 "Stat": "G",
-                "Hoy": 0,
-                "Total": 506,
-                "Diff": "10",
+                "Hoy": 1,
+                "Total": 507,
+                "Diff": "9",
                 "Antece": "Thaddeus Young",
                 "game_status": "playing"
             }
@@ -428,9 +428,9 @@
                 "Rank": 17,
                 "Nombre": "Nickeil Alexander-Walker",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 319,
-                "Diff": "13",
+                "Hoy": 1,
+                "Total": 320,
+                "Diff": "12",
                 "Antece": "Taurean Prince",
                 "game_status": "playing"
             },
@@ -457,13 +457,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Nikola Jokić (1 three-pointer today) has passed Michael Adams and is now ranked 211th all-time with 950.",
-            "foto": [
-                "collages/1796084630420570_collage_1796084630263621.png"
-            ],
-            "timestamp": 1796084630
-        },
         {
             "texto": "Coby White (2 three-pointers today) has passed Marcus Smart and is now ranked 143rd all-time with 1,120.",
             "foto": [
@@ -1156,18 +1149,16 @@
                 "collages/1796359541419610_collage_1796359541303603.png"
             ],
             "timestamp": 1796359541
+        },
+        {
+            "texto": "Nickeil Alexander-Walker (1 three-pointer today) has passed Reggie Bullock and is now ranked 240th all-time with 880.",
+            "foto": [
+                "collages/1796429746186575_collage_1796429746084340.png"
+            ],
+            "timestamp": 1796429746
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "📢🔝🔟 Jaden McDaniels (2 steals today) has passed Andrew Wiggins and is now ranked 7th in Timberwolves history with 437.",
-            "foto": [
-                "collages/1795485775717432_collage_1795485775603638.png"
-            ],
-            "timestamp": 1795485775,
-            "team": "MIN",
-            "type": "franchise"
-        },
         {
             "texto": "Zach Edey (2 blocks today) has passed JaMychal Green and is now ranked 23rd in Grizzlies history with 122.",
             "foto": [
@@ -2058,9 +2049,18 @@
             "timestamp": 1796358389,
             "team": "POR",
             "type": "franchise"
+        },
+        {
+            "texto": "📢HOF🏛️ Joel Embiid (2 assists today) has passed Wilt Chamberlain and is now ranked 15th in 76ers history with 1,880.",
+            "foto": [
+                "collages/1796429746384326_collage_1796429746281360.png"
+            ],
+            "timestamp": 1796429746,
+            "team": "PHI",
+            "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3369,
-    "total_franchise_historicas": 941,
-    "cache_buster": 1796429685
+    "total_notificaciones_historicas": 3370,
+    "total_franchise_historicas": 942,
+    "cache_buster": 1796429746
 }
