@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:18:02",
+    "ultima_actualizacion": "01:19:37",
     "jornada_inici": 1796360421,
     "tablas": {
         "pts": [
@@ -26,14 +26,14 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 212,
+                "Rank": 211,
                 "Nombre": "Joel Embiid",
                 "Team": "PHI",
-                "Hoy": 0,
-                "Total": 13858,
-                "Diff": "",
-                "Antece": "Chuck Person",
-                "Nota": "Mismo total",
+                "Hoy": 2,
+                "Total": 13860,
+                "Diff": "32",
+                "Antece": "Marques Johnson",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -43,7 +43,7 @@
                 "Hoy": 0,
                 "Total": 13816,
                 "Diff": "42",
-                "Antece": "Joel Embiid",
+                "Antece": "Chuck Person",
                 "Nota": "",
                 "game_status": "inactive"
             }
@@ -276,9 +276,9 @@
                 "Rank": 6,
                 "Nombre": "Joel Embiid",
                 "Stat": "PTS",
-                "Hoy": 0,
-                "Total": 13858,
-                "Diff": "142",
+                "Hoy": 2,
+                "Total": 13860,
+                "Diff": "140",
                 "Antece": "14000",
                 "game_status": "playing"
             },
@@ -457,13 +457,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Coby White (2 three-pointers today) has passed Marcus Smart and is now ranked 143rd all-time with 1,120.",
-            "foto": [
-                "collages/1796085124238367_collage_1796085124105411.png"
-            ],
-            "timestamp": 1796085124
-        },
         {
             "texto": "📢HOF🏛️ Julius Randle (1 three-pointer today) has passed Joe Dumars and is now ranked 191st all-time with 991.",
             "foto": [
@@ -1156,6 +1149,13 @@
                 "collages/1796429746186575_collage_1796429746084340.png"
             ],
             "timestamp": 1796429746
+        },
+        {
+            "texto": "Joel Embiid (2 points today) has passed Chuck Person and is now ranked 211th all-time with 13,860.",
+            "foto": [
+                "collages/1796429977543603_collage_1796429977424641.png"
+            ],
+            "timestamp": 1796429977
         }
     ],
     "notificaciones_franchise": [
@@ -2060,7 +2060,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3370,
+    "total_notificaciones_historicas": 3371,
     "total_franchise_historicas": 943,
-    "cache_buster": 1796429882
+    "cache_buster": 1796429977
 }
