@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "00:45:46",
+    "ultima_actualizacion": "00:49:15",
     "jornada_inici": 1796533213,
     "tablas": {
         "pts": [
@@ -136,14 +136,14 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 245,
+                "Rank": 244,
                 "Nombre": "Trae Young",
                 "Team": "WAS",
-                "Hoy": 0,
-                "Total": 12870,
-                "Diff": "1",
-                "Antece": "Rik Smits",
-                "Nota": "A tiro de 1",
+                "Hoy": 3,
+                "Total": 12873,
+                "Diff": "5",
+                "Antece": "Wayman Tisdale",
+                "Nota": "",
                 "game_status": "playing"
             }
         ],
@@ -541,11 +541,11 @@
                 "Rank": 78,
                 "Nombre": "Trae Young",
                 "Team": "WAS",
-                "Hoy": 0,
-                "Total": 1355,
-                "Diff": "1",
+                "Hoy": 1,
+                "Total": 1356,
+                "Diff": "",
                 "Antece": "Terry Rozier",
-                "Nota": "A tiro de 1",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -554,7 +554,7 @@
                 "Team": "MIN",
                 "Hoy": 0,
                 "Total": 1332,
-                "Diff": "23",
+                "Diff": "24",
                 "Antece": "Trae Young",
                 "Nota": "",
                 "game_status": "inactive"
@@ -2410,13 +2410,6 @@
     },
     "notificaciones": [
         {
-            "texto": "📢🔝💯 Klay Thompson (2 points today) has passed Otis Thorpe and is now ranked 96th all-time with 17,601.",
-            "foto": [
-                "collages/1796172260373874_collage_1796172260277921.png"
-            ],
-            "timestamp": 1796172260
-        },
-        {
             "texto": "Joel Embiid (2 blocks today) becomes the 159th player to reach 800",
             "foto": [
                 "collages/1796173154787990_collage_1796173154716012.png"
@@ -3108,6 +3101,13 @@
                 "collages/1796600670449808_collage_1796600670345663.png"
             ],
             "timestamp": 1796600670
+        },
+        {
+            "texto": "Trae Young (3 points today) has passed Rik Smits and is now ranked 244th all-time with 12,873.",
+            "foto": [
+                "collages/1796600954743812_collage_1796600954637865.png"
+            ],
+            "timestamp": 1796600954
         }
     ],
     "notificaciones_franchise": [
@@ -4012,7 +4012,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3399,
+    "total_notificaciones_historicas": 3400,
     "total_franchise_historicas": 956,
-    "cache_buster": 1796600746
+    "cache_buster": 1796600955
 }
