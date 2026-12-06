@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "23:23:48",
+    "ultima_actualizacion": "23:25:01",
     "jornada_inici": 1796533213,
     "tablas": {
         "pts": [
@@ -132,11 +132,11 @@
                 "Rank": 205,
                 "Nombre": "Jusuf Nurkić",
                 "Team": "UTA",
-                "Hoy": 1,
-                "Total": 670,
-                "Diff": "",
+                "Hoy": 0,
+                "Total": 669,
+                "Diff": "1",
                 "Antece": "George Gervin",
-                "Nota": "Mismo total",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             }
         ],
@@ -678,13 +678,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 22,
+                "Rank": 21,
                 "Nombre": "Ryan Rollins",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 273,
-                "Diff": "0",
-                "Antece": "Mo Williams",
+                "Hoy": 1,
+                "Total": 274,
+                "Diff": "26",
+                "Antece": "300",
                 "game_status": "playing"
             }
         ]
@@ -1392,15 +1392,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Wendell Carter Jr. (1 three-pointer today) has passed Gary Harris and is now ranked 23rd in Magic history with 347.",
-            "foto": [
-                "collages/1795571251491212_collage_1795571251396263.png"
-            ],
-            "timestamp": 1795571251,
-            "team": "ORL",
-            "type": "franchise"
-        },
         {
             "texto": "📢🔝🔟 Payton Pritchard (2 three-pointers today) has passed Marcus Smart and is now ranked 5th in Celtics history with 912.",
             "foto": [
@@ -2291,9 +2282,18 @@
             "timestamp": 1796590403,
             "team": "HOU",
             "type": "franchise_milestone"
+        },
+        {
+            "texto": "Ryan Rollins (1 three-pointer today) has passed Mo Williams and is now ranked 21st in Bucks history with 274.",
+            "foto": [
+                "collages/1796595901610767_collage_1796595901511373.png"
+            ],
+            "timestamp": 1796595901,
+            "team": "MIL",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3394,
-    "total_franchise_historicas": 954,
-    "cache_buster": 1796595828
+    "total_franchise_historicas": 955,
+    "cache_buster": 1796595901
 }
