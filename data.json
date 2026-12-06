@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:05:39",
+    "ultima_actualizacion": "02:06:44",
     "jornada_inici": 1796446808,
     "tablas": {
         "pts": [
@@ -101,9 +101,9 @@
                 "Rank": 64,
                 "Nombre": "Duncan Robinson",
                 "Team": "DET",
-                "Hoy": 0,
-                "Total": 1472,
-                "Diff": "6",
+                "Hoy": 1,
+                "Total": 1473,
+                "Diff": "5",
                 "Antece": "Jordan Clarkson",
                 "Nota": "",
                 "game_status": "playing"
@@ -282,10 +282,10 @@
                 "Rank": 9,
                 "Nombre": "Jayson Tatum",
                 "Stat": "BLK",
-                "Hoy": 0,
-                "Total": 399,
-                "Diff": "1",
-                "Antece": "400",
+                "Hoy": 1,
+                "Total": 400,
+                "Diff": "17",
+                "Antece": "Reggie Lewis",
                 "game_status": "playing"
             },
             {
@@ -424,9 +424,9 @@
                 "Rank": 24,
                 "Nombre": "Duncan Robinson",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 270,
-                "Diff": "19",
+                "Hoy": 1,
+                "Total": 271,
+                "Diff": "18",
                 "Antece": "Reggie Bullock",
                 "game_status": "playing"
             }
@@ -1135,15 +1135,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "📢🔝🔟 Scottie Barnes (29 points today) has passed Morris Peterson and is now ranked 7th in Raptors history with 6,500.",
-            "foto": [
-                "collages/1795488453716477_collage_1795488453608509.png"
-            ],
-            "timestamp": 1795488453,
-            "team": "TOR",
-            "type": "franchise"
-        },
         {
             "texto": "📢🔝🔟 Scottie Barnes (29 points today) becomes the 7th player to reach 6,500 points with Raptors.",
             "foto": [
@@ -2034,9 +2025,18 @@
             "timestamp": 1796442353,
             "team": "DAL",
             "type": "franchise"
+        },
+        {
+            "texto": "📢🔝🔟 Jayson Tatum (1 block today) becomes the 9th player to reach 400 blocks with Celtics.",
+            "foto": [
+                "collages/1796519204312155_collage_1796519204234031.png"
+            ],
+            "timestamp": 1796519204,
+            "team": "BOS",
+            "type": "franchise_milestone"
         }
     ],
     "total_notificaciones_historicas": 3383,
-    "total_franchise_historicas": 948,
-    "cache_buster": 1796519139
+    "total_franchise_historicas": 949,
+    "cache_buster": 1796519204
 }
