@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:20:17",
+    "ultima_actualizacion": "04:21:32",
     "jornada_inici": 1796533213,
     "tablas": {
         "pts": [
@@ -260,25 +260,25 @@
             },
             {
                 "Rank": 102,
+                "Nombre": "Domantas Sabonis",
+                "Team": "SAC",
+                "Hoy": 10,
+                "Total": 7369,
+                "Diff": "10",
+                "Antece": "Gus Johnson",
+                "Nota": "",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 103,
                 "Nombre": "Clint Capela",
                 "Team": "HOU",
                 "Hoy": 0,
                 "Total": 7368,
-                "Diff": "11",
-                "Antece": "Gus Johnson",
-                "Nota": "",
-                "game_status": "finished"
-            },
-            {
-                "Rank": 103,
-                "Nombre": "Domantas Sabonis",
-                "Team": "SAC",
-                "Hoy": 8,
-                "Total": 7367,
                 "Diff": "1",
-                "Antece": "Clint Capela",
+                "Antece": "Domantas Sabonis",
                 "Nota": "A tiro de 1",
-                "game_status": "playing"
+                "game_status": "finished"
             },
             {
                 "Rank": 117,
@@ -2720,9 +2720,9 @@
                 "Rank": 11,
                 "Nombre": "Domantas Sabonis",
                 "Stat": "REB",
-                "Hoy": 8,
-                "Total": 3737,
-                "Diff": "9",
+                "Hoy": 10,
+                "Total": 3739,
+                "Diff": "7",
                 "Antece": "Jason Thompson",
                 "game_status": "playing"
             },
@@ -2875,13 +2875,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Devin Booker (6 assists today) has passed Alvan Adams and is now ranked 127th all-time with 4,013.",
-            "foto": [
-                "collages/1796183313347024_collage_1796183313247055.png"
-            ],
-            "timestamp": 1796183313
-        },
         {
             "texto": "Miles Bridges (2 three-pointers today) has passed Rasual Butler and is now ranked 228th all-time with 912.",
             "foto": [
@@ -3574,6 +3567,13 @@
                 "collages/1796612129851693_collage_1796612129723732.png"
             ],
             "timestamp": 1796612129
+        },
+        {
+            "texto": "Domantas Sabonis (10 rebounds today) has passed Clint Capela and is now ranked 102nd all-time with 7,369.",
+            "foto": [
+                "collages/1796613692290626_collage_1796613692165665.png"
+            ],
+            "timestamp": 1796613692
         }
     ],
     "notificaciones_franchise": [
@@ -4478,7 +4478,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3419,
+    "total_notificaciones_historicas": 3420,
     "total_franchise_historicas": 962,
-    "cache_buster": 1796613617
+    "cache_buster": 1796613692
 }
