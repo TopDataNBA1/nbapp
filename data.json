@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:42:46",
+    "ultima_actualizacion": "01:44:01",
     "jornada_inici": 1796533213,
     "tablas": {
         "pts": [
@@ -917,9 +917,9 @@
                 "Rank": 241,
                 "Nombre": "Donovan Mitchell",
                 "Team": "CLE",
-                "Hoy": 5,
-                "Total": 3041,
-                "Diff": "3",
+                "Hoy": 6,
+                "Total": 3042,
+                "Diff": "2",
                 "Antece": "Ish Smith",
                 "Nota": "",
                 "game_status": "playing"
@@ -1140,10 +1140,10 @@
                 "Rank": 15,
                 "Nombre": "Donovan Mitchell",
                 "Stat": "AST",
-                "Hoy": 5,
-                "Total": 1499,
-                "Diff": "1",
-                "Antece": "1500",
+                "Hoy": 6,
+                "Total": 1500,
+                "Diff": "49",
+                "Antece": "Jim Cleamons",
                 "game_status": "playing"
             },
             {
@@ -1768,9 +1768,9 @@
                 "Rank": 16,
                 "Nombre": "Kenrich Williams",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 350,
-                "Diff": "28",
+                "Hoy": 1,
+                "Total": 351,
+                "Diff": "27",
                 "Antece": "Aaron Wiggins",
                 "game_status": "playing"
             },
@@ -3112,15 +3112,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "Kyrie Irving (4 assists today) has passed Spencer Dinwiddie and is now ranked 20th in Mavericks history with 719.",
-            "foto": [
-                "collages/1795582991016444_collage_1795582990921035.png"
-            ],
-            "timestamp": 1795582991,
-            "team": "DAL",
-            "type": "franchise"
-        },
-        {
             "texto": "Tyrese Maxey (6 assists today) has passed Andrew Toney and is now ranked 13th in 76ers history with 1,966.",
             "foto": [
                 "collages/1795650800746610_collage_1795650800528448.png"
@@ -4010,9 +4001,18 @@
             "timestamp": 1796603077,
             "team": "ORL",
             "type": "franchise_milestone"
+        },
+        {
+            "texto": "Donovan Mitchell (6 assists today) becomes the 15th player to reach 1,500 assists with Cavaliers.",
+            "foto": [
+                "collages/1796604241728432_collage_1796604241659150.png"
+            ],
+            "timestamp": 1796604241,
+            "team": "CLE",
+            "type": "franchise_milestone"
         }
     ],
     "total_notificaciones_historicas": 3408,
-    "total_franchise_historicas": 957,
-    "cache_buster": 1796604166
+    "total_franchise_historicas": 958,
+    "cache_buster": 1796604241
 }
