@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:23:22",
+    "ultima_actualizacion": "01:24:37",
     "jornada_inici": 1796533213,
     "tablas": {
         "pts": [
@@ -917,9 +917,9 @@
                 "Rank": 241,
                 "Nombre": "Donovan Mitchell",
                 "Team": "CLE",
-                "Hoy": 4,
-                "Total": 3040,
-                "Diff": "4",
+                "Hoy": 5,
+                "Total": 3041,
+                "Diff": "3",
                 "Antece": "Ish Smith",
                 "Nota": "",
                 "game_status": "playing"
@@ -1140,9 +1140,9 @@
                 "Rank": 15,
                 "Nombre": "Donovan Mitchell",
                 "Stat": "AST",
-                "Hoy": 4,
-                "Total": 1498,
-                "Diff": "2",
+                "Hoy": 5,
+                "Total": 1499,
+                "Diff": "1",
                 "Antece": "1500",
                 "game_status": "playing"
             },
@@ -1870,10 +1870,10 @@
                 "Rank": 24,
                 "Nombre": "Jalen Suggs",
                 "Stat": "PTS",
-                "Hoy": 8,
-                "Total": 3496,
-                "Diff": "4",
-                "Antece": "3500",
+                "Hoy": 13,
+                "Total": 3501,
+                "Diff": "50",
+                "Antece": "Victor Oladipo",
                 "game_status": "playing"
             },
             {
@@ -2090,9 +2090,9 @@
                 "Rank": 14,
                 "Nombre": "Jalen Suggs",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 476,
-                "Diff": "7",
+                "Hoy": 1,
+                "Total": 477,
+                "Diff": "6",
                 "Antece": "Aaron Gordon",
                 "game_status": "playing"
             },
@@ -3112,15 +3112,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "Daniel Gafford (2 blocks today) has passed Josh Howard and is now ranked 15th in Mavericks history with 257.",
-            "foto": [
-                "collages/1795578932751990_collage_1795578932659933.png"
-            ],
-            "timestamp": 1795578932,
-            "team": "DAL",
-            "type": "franchise"
-        },
-        {
             "texto": "Kyrie Irving (4 assists today) has passed Spencer Dinwiddie and is now ranked 20th in Mavericks history with 719.",
             "foto": [
                 "collages/1795582991016444_collage_1795582990921035.png"
@@ -4010,9 +4001,18 @@
             "timestamp": 1796599436,
             "team": "UTA",
             "type": "franchise_milestone"
+        },
+        {
+            "texto": "Jalen Suggs (13 points today) becomes the 24th player to reach 3,500 points with Magic.",
+            "foto": [
+                "collages/1796603077207745_collage_1796603077147764.png"
+            ],
+            "timestamp": 1796603077,
+            "team": "ORL",
+            "type": "franchise_milestone"
         }
     ],
     "total_notificaciones_historicas": 3406,
-    "total_franchise_historicas": 956,
-    "cache_buster": 1796603002
+    "total_franchise_historicas": 957,
+    "cache_buster": 1796603077
 }
