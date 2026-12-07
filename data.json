@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:41:32",
+    "ultima_actualizacion": "01:42:46",
     "jornada_inici": 1796533213,
     "tablas": {
         "pts": [
@@ -615,7 +615,18 @@
                 "game_status": "finished"
             },
             {
-                "Rank": 128,
+                "Rank": 127,
+                "Nombre": "Mikal Bridges",
+                "Team": "NYK",
+                "Hoy": 1,
+                "Total": 1162,
+                "Diff": "1",
+                "Antece": "Antawn Jamison",
+                "Nota": "A tiro de 1",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 129,
                 "Nombre": "Donte DiVincenzo",
                 "Team": "MIN",
                 "Hoy": 0,
@@ -624,17 +635,6 @@
                 "Antece": "Royce O'Neale",
                 "Nota": "A tiro de 1",
                 "game_status": "inactive"
-            },
-            {
-                "Rank": 129,
-                "Nombre": "Mikal Bridges",
-                "Team": "NYK",
-                "Hoy": 0,
-                "Total": 1161,
-                "Diff": "",
-                "Antece": "Donte DiVincenzo",
-                "Nota": "Mismo total",
-                "game_status": "playing"
             },
             {
                 "Rank": 136,
@@ -895,9 +895,9 @@
                 "Rank": 231,
                 "Nombre": "Jalen Brunson",
                 "Team": "NYK",
-                "Hoy": 4,
-                "Total": 3088,
-                "Diff": "6",
+                "Hoy": 5,
+                "Total": 3089,
+                "Diff": "5",
                 "Antece": "Clifford Robinson",
                 "Nota": "",
                 "game_status": "playing"
@@ -1606,9 +1606,9 @@
                 "Rank": 14,
                 "Nombre": "Jalen Brunson",
                 "Stat": "AST",
-                "Hoy": 4,
-                "Total": 2054,
-                "Diff": "33",
+                "Hoy": 5,
+                "Total": 2055,
+                "Diff": "32",
                 "Antece": "Earl Monroe",
                 "game_status": "playing"
             },
@@ -1656,9 +1656,9 @@
                 "Rank": 19,
                 "Nombre": "Mikal Bridges",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 348,
-                "Diff": "1",
+                "Hoy": 1,
+                "Total": 349,
+                "Diff": "0",
                 "Antece": "Stephon Marbury",
                 "game_status": "playing"
             },
@@ -2040,9 +2040,9 @@
                 "Rank": 11,
                 "Nombre": "Goga Bitadze",
                 "Stat": "BLK",
-                "Hoy": 1,
-                "Total": 265,
-                "Diff": "12",
+                "Hoy": 2,
+                "Total": 266,
+                "Diff": "11",
                 "Antece": "Aaron Gordon",
                 "game_status": "playing"
             },
@@ -2052,7 +2052,7 @@
                 "Stat": "BLK",
                 "Hoy": 1,
                 "Total": 229,
-                "Diff": "36",
+                "Diff": "37",
                 "Antece": "Goga Bitadze",
                 "game_status": "playing"
             },
@@ -2409,13 +2409,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "📢🔝💯 Bogdan Bogdanović (1 three-pointer today) has passed Lauri Markkanen and is now ranked 90th all-time with 1,287.",
-            "foto": [
-                "collages/1796177593858413_collage_1796177593761446.png"
-            ],
-            "timestamp": 1796177593
-        },
         {
             "texto": "📢🔝💯 Brook Lopez today becomes the 54th player to reach 1,200",
             "foto": [
@@ -3108,6 +3101,13 @@
                 "collages/1796604015943583_collage_1796604015822988.png"
             ],
             "timestamp": 1796604015
+        },
+        {
+            "texto": "Mikal Bridges (1 three-pointer today) has passed Donte DiVincenzo and is now ranked 127th all-time with 1,162.",
+            "foto": [
+                "collages/1796604166278675_collage_1796604166182473.png"
+            ],
+            "timestamp": 1796604166
         }
     ],
     "notificaciones_franchise": [
@@ -4012,7 +4012,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3407,
+    "total_notificaciones_historicas": 3408,
     "total_franchise_historicas": 957,
-    "cache_buster": 1796604092
+    "cache_buster": 1796604166
 }
