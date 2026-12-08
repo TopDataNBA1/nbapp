@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:03:45",
+    "ultima_actualizacion": "04:04:58",
     "jornada_inici": 1796689270,
     "tablas": {
         "pts": [
@@ -51,11 +51,11 @@
                 "Rank": 144,
                 "Nombre": "Julius Randle",
                 "Team": "BKN",
-                "Hoy": 23,
-                "Total": 15667,
-                "Diff": "2",
+                "Hoy": 24,
+                "Total": 15668,
+                "Diff": "1",
                 "Antece": "Kevin Love",
-                "Nota": "A tiro de 2",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
             {
@@ -231,11 +231,11 @@
                 "Rank": 157,
                 "Nombre": "Jakob Poeltl",
                 "Team": "TOR",
-                "Hoy": 2,
-                "Total": 807,
-                "Diff": "1",
+                "Hoy": 3,
+                "Total": 808,
+                "Diff": "",
                 "Antece": "Alvan Adams",
-                "Nota": "A tiro de 1",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -483,14 +483,14 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 245,
+                "Rank": 244,
                 "Nombre": "Jalen Green",
                 "Team": "NOP",
-                "Hoy": 2,
-                "Total": 876,
-                "Diff": "",
-                "Antece": "Courtney Lee",
-                "Nota": "Mismo total",
+                "Hoy": 3,
+                "Total": 877,
+                "Diff": "1",
+                "Antece": "Landry Shamet",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
             {
@@ -500,7 +500,7 @@
                 "Hoy": 6,
                 "Total": 874,
                 "Diff": "2",
-                "Antece": "Jalen Green",
+                "Antece": "Courtney Lee",
                 "Nota": "",
                 "game_status": "finished"
             }
@@ -727,9 +727,9 @@
                 "Rank": 23,
                 "Nombre": "Brandon Miller",
                 "Stat": "PTS",
-                "Hoy": 16,
-                "Total": 3527,
-                "Diff": "46",
+                "Hoy": 18,
+                "Total": 3529,
+                "Diff": "44",
                 "Antece": "Elden Campbell",
                 "game_status": "playing"
             },
@@ -1275,9 +1275,9 @@
                 "Rank": 7,
                 "Nombre": "Scottie Barnes",
                 "Stat": "REB",
-                "Hoy": 5,
-                "Total": 2769,
-                "Diff": "67",
+                "Hoy": 6,
+                "Total": 2770,
+                "Diff": "66",
                 "Antece": "Amir Johnson",
                 "game_status": "playing"
             },
@@ -1375,9 +1375,9 @@
                 "Rank": 10,
                 "Nombre": "Jakob Poeltl",
                 "Stat": "BLK",
-                "Hoy": 2,
-                "Total": 351,
-                "Diff": "9",
+                "Hoy": 3,
+                "Total": 352,
+                "Diff": "8",
                 "Antece": "Marcus Camby",
                 "game_status": "playing"
             },
@@ -1600,20 +1600,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Michael Porter Jr. (2 three-pointers today) has passed Justin Holiday and is now ranked 156th all-time with 1,081.",
-            "foto": [
-                "collages/1796263140295345_collage_1796263140201258.png"
-            ],
-            "timestamp": 1796263140
-        },
-        {
-            "texto": "Coby White (3 three-pointers today) has passed Tyler Herro and is now ranked 141st all-time with 1,128.",
-            "foto": [
-                "collages/1796263222907988_collage_1796263222803936.png"
-            ],
-            "timestamp": 1796263222
-        },
         {
             "texto": "📢HOF🏛️ Jayson Tatum (12 points today) has passed Jamaal Wilkes and Jason Richardson and is now ranked 175th all-time with 14,646.",
             "foto": [
@@ -2299,6 +2285,20 @@
                 "collages/1796698948991926_collage_1796698948856148.png"
             ],
             "timestamp": 1796698949
+        },
+        {
+            "texto": "📢HOF🏛️ Jakob Poeltl (3 blocks today) has passed Tracy McGrady and is now ranked 157th all-time with 808.",
+            "foto": [
+                "collages/1796699097639393_collage_1796699097539731.png"
+            ],
+            "timestamp": 1796699097
+        },
+        {
+            "texto": "Jalen Green (3 three-pointers today) has passed Courtney Lee and is now ranked 244th all-time with 877.",
+            "foto": [
+                "collages/1796699097837343_collage_1796699097720919.png"
+            ],
+            "timestamp": 1796699097
         }
     ],
     "notificaciones_franchise": [
@@ -3203,7 +3203,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3439,
+    "total_notificaciones_historicas": 3441,
     "total_franchise_historicas": 964,
-    "cache_buster": 1796699025
+    "cache_buster": 1796699098
 }
