@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:35:03",
+    "ultima_actualizacion": "02:37:21",
     "jornada_inici": 1796689270,
     "tablas": {
         "pts": [
@@ -48,14 +48,14 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 146,
+                "Rank": 145,
                 "Nombre": "Julius Randle",
                 "Team": "BKN",
-                "Hoy": 2,
-                "Total": 15646,
-                "Diff": "1",
-                "Antece": "Antoine Walker",
-                "Nota": "A tiro de 1",
+                "Hoy": 4,
+                "Total": 15648,
+                "Diff": "11",
+                "Antece": "Jeff Hornacek",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -1023,9 +1023,9 @@
                 "Rank": 7,
                 "Nombre": "Zion Williamson",
                 "Stat": "REB",
-                "Hoy": 2,
-                "Total": 1885,
-                "Diff": "66",
+                "Hoy": 3,
+                "Total": 1886,
+                "Diff": "65",
                 "Antece": "Chris Paul",
                 "game_status": "playing"
             },
@@ -1173,9 +1173,9 @@
                 "Rank": 25,
                 "Nombre": "Derik Queen",
                 "Stat": "BLK",
-                "Hoy": 0,
-                "Total": 97,
-                "Diff": "3",
+                "Hoy": 1,
+                "Total": 98,
+                "Diff": "2",
                 "Antece": "100",
                 "game_status": "playing"
             },
@@ -1600,13 +1600,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "📢HOF🏛️ Shai Gilgeous-Alexander (5 points today) has passed Dave DeBusschere and Jerry Lucas and is now ranked 199th all-time with 14,055.",
-            "foto": [
-                "collages/1796260975321569_collage_1796260975235820.png"
-            ],
-            "timestamp": 1796260975
-        },
         {
             "texto": "Luka Dončić (9 points today) has passed Richard Hamilton and is now ranked 140th all-time with 15,711.",
             "foto": [
@@ -2299,6 +2292,13 @@
                 "collages/1796693703173055_collage_1796693703073219.png"
             ],
             "timestamp": 1796693703
+        },
+        {
+            "texto": "Julius Randle (4 points today) has passed Antoine Walker and is now ranked 145th all-time with 15,648.",
+            "foto": [
+                "collages/1796693841504269_collage_1796693841400154.png"
+            ],
+            "timestamp": 1796693841
         }
     ],
     "notificaciones_franchise": [
@@ -3203,7 +3203,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3432,
+    "total_notificaciones_historicas": 3433,
     "total_franchise_historicas": 962,
-    "cache_buster": 1796693703
+    "cache_buster": 1796693841
 }
