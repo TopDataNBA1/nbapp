@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:44:29",
+    "ultima_actualizacion": "02:45:42",
     "jornada_inici": 1796689270,
     "tablas": {
         "pts": [
@@ -130,9 +130,9 @@
                 "Rank": 115,
                 "Nombre": "Julius Randle",
                 "Team": "BKN",
-                "Hoy": 1,
-                "Total": 7148,
-                "Diff": "6",
+                "Hoy": 2,
+                "Total": 7149,
+                "Diff": "5",
                 "Antece": "Ray Scott",
                 "Nota": "",
                 "game_status": "playing"
@@ -418,24 +418,24 @@
             },
             {
                 "Rank": 164,
+                "Nombre": "Grayson Allen",
+                "Team": "CHA",
+                "Hoy": 1,
+                "Total": 1066,
+                "Diff": "",
+                "Antece": "George Hill",
+                "Nota": "Mismo total",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 165,
                 "Nombre": "Al Horford",
                 "Team": "GSW",
                 "Hoy": 0,
                 "Total": 1065,
                 "Diff": "1",
-                "Antece": "George Hill",
+                "Antece": "Grayson Allen",
                 "Nota": "A tiro de 1",
-                "game_status": "playing"
-            },
-            {
-                "Rank": 165,
-                "Nombre": "Grayson Allen",
-                "Team": "CHA",
-                "Hoy": 0,
-                "Total": 1065,
-                "Diff": "",
-                "Antece": "Al Horford",
-                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -921,9 +921,9 @@
                 "Rank": 2,
                 "Nombre": "Bam Adebayo",
                 "Stat": "PTS",
-                "Hoy": 19,
-                "Total": 10809,
-                "Diff": "191",
+                "Hoy": 20,
+                "Total": 10810,
+                "Diff": "190",
                 "Antece": "11000",
                 "game_status": "playing"
             },
@@ -1285,9 +1285,9 @@
                 "Rank": 9,
                 "Nombre": "Jakob Poeltl",
                 "Stat": "REB",
-                "Hoy": 3,
-                "Total": 2236,
-                "Diff": "264",
+                "Hoy": 4,
+                "Total": 2237,
+                "Diff": "263",
                 "Antece": "2500",
                 "game_status": "playing"
             },
@@ -1335,9 +1335,9 @@
                 "Rank": 24,
                 "Nombre": "Jakob Poeltl",
                 "Stat": "AST",
-                "Hoy": 0,
-                "Total": 542,
-                "Diff": "2",
+                "Hoy": 1,
+                "Total": 543,
+                "Diff": "1",
                 "Antece": "Andrea Bargnani",
                 "game_status": "playing"
             },
@@ -1477,9 +1477,9 @@
                 "Rank": 21,
                 "Nombre": "Matas Buzelis",
                 "Stat": "3PM",
-                "Hoy": 1,
-                "Total": 314,
-                "Diff": "4",
+                "Hoy": 2,
+                "Total": 315,
+                "Diff": "3",
                 "Antece": "Jamal Crawford",
                 "game_status": "playing"
             }
@@ -1600,13 +1600,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Luka Dončić (9 points today) has passed Richard Hamilton and is now ranked 140th all-time with 15,711.",
-            "foto": [
-                "collages/1796261047474066_collage_1796261047376452.png"
-            ],
-            "timestamp": 1796261047
-        },
         {
             "texto": "📢🔝💯 Luka Dončić (2 three-pointers today) has passed Dale Ellis and is now ranked 39th all-time with 1,720.",
             "foto": [
@@ -2299,6 +2292,13 @@
                 "collages/1796693841504269_collage_1796693841400154.png"
             ],
             "timestamp": 1796693841
+        },
+        {
+            "texto": "Grayson Allen (1 three-pointer today) has passed Al Horford and is now ranked 164th all-time with 1,066.",
+            "foto": [
+                "collages/1796694342173433_collage_1796694342070816.png"
+            ],
+            "timestamp": 1796694342
         }
     ],
     "notificaciones_franchise": [
@@ -3203,7 +3203,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3433,
+    "total_notificaciones_historicas": 3434,
     "total_franchise_historicas": 962,
-    "cache_buster": 1796694269
+    "cache_buster": 1796694342
 }
