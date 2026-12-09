@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "03:27:38",
+    "ultima_actualizacion": "03:28:39",
     "jornada_inici": 1796775693,
     "tablas": {
         "pts": [
@@ -7,11 +7,11 @@
                 "Rank": 55,
                 "Nombre": "Paul George",
                 "Team": "BOS",
-                "Hoy": 7,
-                "Total": 19708,
-                "Diff": "3",
+                "Hoy": 9,
+                "Total": 19710,
+                "Diff": "1",
                 "Antece": "John Stockton",
-                "Nota": "A tiro de 3",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
             {
@@ -277,11 +277,11 @@
                 "Rank": 239,
                 "Nombre": "Nickeil Alexander-Walker",
                 "Team": "ATL",
-                "Hoy": 0,
-                "Total": 882,
-                "Diff": "1",
+                "Hoy": 1,
+                "Total": 883,
+                "Diff": "",
                 "Antece": "Jared Dudley",
-                "Nota": "A tiro de 1",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             }
         ],
@@ -435,13 +435,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 22,
+                "Rank": 21,
                 "Nombre": "Derrick White",
                 "Stat": "AST",
-                "Hoy": 4,
-                "Total": 1679,
-                "Diff": "0",
-                "Antece": "Robert Parish",
+                "Hoy": 5,
+                "Total": 1680,
+                "Diff": "149",
+                "Antece": "Sherman Douglas",
                 "game_status": "playing"
             },
             {
@@ -732,9 +732,9 @@
                 "Rank": 17,
                 "Nombre": "Nickeil Alexander-Walker",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 322,
-                "Diff": "10",
+                "Hoy": 1,
+                "Total": 323,
+                "Diff": "9",
                 "Antece": "Taurean Prince",
                 "game_status": "playing"
             },
@@ -1505,15 +1505,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Cam Spencer (3 assists today) has passed Damon Stoudamire and is now ranked 24th in Grizzlies history with 540.",
-            "foto": [
-                "collages/1795661794331040_collage_1795661794227067.png"
-            ],
-            "timestamp": 1795661794,
-            "team": "MEM",
-            "type": "franchise"
-        },
         {
             "texto": "📢🔝🔟 Devin Booker (5 assists today) becomes the 4th player to reach 4,000 assists with Suns.",
             "foto": [
@@ -2404,9 +2395,18 @@
             "timestamp": 1796780403,
             "team": "BOS",
             "type": "franchise"
+        },
+        {
+            "texto": "📢HOF🏛️ Derrick White (5 assists today) has passed Robert Parish and is now ranked 21st in Celtics history with 1,680.",
+            "foto": [
+                "collages/1796783319221386_collage_1796783319124436.png"
+            ],
+            "timestamp": 1796783319,
+            "team": "BOS",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3448,
-    "total_franchise_historicas": 967,
-    "cache_buster": 1796783258
+    "total_franchise_historicas": 968,
+    "cache_buster": 1796783319
 }
