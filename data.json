@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:09:43",
+    "ultima_actualizacion": "02:10:54",
     "jornada_inici": 1796775693,
     "tablas": {
         "pts": [
@@ -40,9 +40,9 @@
                 "Rank": 171,
                 "Nombre": "Jayson Tatum",
                 "Team": "BOS",
-                "Hoy": 13,
-                "Total": 14691,
-                "Diff": "7",
+                "Hoy": 16,
+                "Total": 14694,
+                "Diff": "4",
                 "Antece": "Mike Bibby",
                 "Nota": "",
                 "game_status": "playing"
@@ -63,14 +63,14 @@
         ],
         "blk": [
             {
-                "Rank": 192,
+                "Rank": 191,
                 "Nombre": "Mitchell Robinson",
                 "Team": "BOS",
-                "Hoy": 0,
-                "Total": 704,
-                "Diff": "",
-                "Antece": "Mason Plumlee",
-                "Nota": "Mismo total",
+                "Hoy": 1,
+                "Total": 705,
+                "Diff": "1",
+                "Antece": "Billy Paultz",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             }
         ],
@@ -265,9 +265,9 @@
                 "Rank": 8,
                 "Nombre": "Jayson Tatum",
                 "Stat": "PTS",
-                "Hoy": 13,
-                "Total": 14691,
-                "Diff": "309",
+                "Hoy": 16,
+                "Total": 14694,
+                "Diff": "306",
                 "Antece": "15000",
                 "game_status": "playing"
             },
@@ -275,9 +275,9 @@
                 "Rank": 12,
                 "Nombre": "Jayson Tatum",
                 "Stat": "REB",
-                "Hoy": 4,
-                "Total": 4606,
-                "Diff": "175",
+                "Hoy": 5,
+                "Total": 4607,
+                "Diff": "174",
                 "Antece": "Bob Cousy",
                 "game_status": "playing"
             },
@@ -456,13 +456,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Payton Pritchard (1 three-pointer today) has passed Darrell Armstrong and is now ranked 223rd all-time with 924.",
-            "foto": [
-                "collages/1796265027545907_collage_1796265027444177.png"
-            ],
-            "timestamp": 1796265027
-        },
         {
             "texto": "OG Anunoby (2 three-pointers today) has passed Luke Kennard and is now ranked 170th all-time with 1,052.",
             "foto": [
@@ -1155,6 +1148,13 @@
                 "collages/1796775396403114_collage_1796775396291629.png"
             ],
             "timestamp": 1796775396
+        },
+        {
+            "texto": "Mitchell Robinson (1 block today) has passed Mason Plumlee and is now ranked 191st all-time with 705.",
+            "foto": [
+                "collages/1796778653865787_collage_1796778653767539.png"
+            ],
+            "timestamp": 1796778653
         }
     ],
     "notificaciones_franchise": [
@@ -2059,7 +2059,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3445,
+    "total_notificaciones_historicas": 3446,
     "total_franchise_historicas": 966,
-    "cache_buster": 1796778583
+    "cache_buster": 1796778654
 }
