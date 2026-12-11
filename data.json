@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:48:27",
+    "ultima_actualizacion": "02:49:47",
     "jornada_inici": 1796947908,
     "tablas": {
         "pts": [
@@ -805,11 +805,11 @@
                 "Rank": 127,
                 "Nombre": "Mikal Bridges",
                 "Team": "NYK",
-                "Hoy": 0,
-                "Total": 1162,
-                "Diff": "1",
+                "Hoy": 1,
+                "Total": 1163,
+                "Diff": "",
                 "Antece": "Antawn Jamison",
-                "Nota": "A tiro de 1",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -818,9 +818,9 @@
                 "Team": "CHA",
                 "Hoy": 0,
                 "Total": 1162,
-                "Diff": "",
+                "Diff": "1",
                 "Antece": "Mikal Bridges",
-                "Nota": "Mismo total",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
             {
@@ -2109,9 +2109,9 @@
                 "Rank": 15,
                 "Nombre": "Jalen Brunson",
                 "Stat": "PTS",
-                "Hoy": 13,
-                "Total": 8069,
-                "Diff": "189",
+                "Hoy": 15,
+                "Total": 8071,
+                "Diff": "187",
                 "Antece": "Gerald Wilkins",
                 "game_status": "playing"
             },
@@ -2189,9 +2189,9 @@
                 "Rank": 18,
                 "Nombre": "Mikal Bridges",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 349,
-                "Diff": "2",
+                "Hoy": 1,
+                "Total": 350,
+                "Diff": "1",
                 "Antece": "Quentin Richardson",
                 "game_status": "playing"
             },
@@ -2715,9 +2715,9 @@
                 "Rank": 12,
                 "Nombre": "Tyrese Maxey",
                 "Stat": "PTS",
-                "Hoy": 15,
-                "Total": 8765,
-                "Diff": "235",
+                "Hoy": 17,
+                "Total": 8767,
+                "Diff": "233",
                 "Antece": "9000",
                 "game_status": "playing"
             },
@@ -3091,9 +3091,9 @@
                 "Rank": 15,
                 "Nombre": "Jamal Shead",
                 "Stat": "AST",
-                "Hoy": 0,
-                "Total": 900,
-                "Diff": "8",
+                "Hoy": 1,
+                "Total": 901,
+                "Diff": "7",
                 "Antece": "T.J. Ford",
                 "game_status": "playing"
             },
@@ -3275,9 +3275,9 @@
                 "Rank": 7,
                 "Nombre": "Tyrese Haliburton",
                 "Stat": "AST",
-                "Hoy": 4,
-                "Total": 2311,
-                "Diff": "103",
+                "Hoy": 5,
+                "Total": 2312,
+                "Diff": "102",
                 "Antece": "T.J. McConnell",
                 "game_status": "playing"
             },
@@ -3440,13 +3440,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Nickeil Alexander-Walker (3 three-pointers today) has passed Jim Jackson and is now ranked 239th all-time with 882.",
-            "foto": [
-                "collages/1796431279410318_collage_1796431279317218.png"
-            ],
-            "timestamp": 1796431279
-        },
         {
             "texto": "Joel Embiid (7 rebounds today) has passed Rashard Lewis and is now ranked 245th all-time with 5,434.",
             "foto": [
@@ -4139,18 +4132,16 @@
                 "collages/1796953237379138_collage_1796953237287711.png"
             ],
             "timestamp": 1796953237
+        },
+        {
+            "texto": "Mikal Bridges (1 three-pointer today) has passed Royce O'Neale and is now ranked 127th all-time with 1,163.",
+            "foto": [
+                "collages/1796953786745125_collage_1796953786658325.png"
+            ],
+            "timestamp": 1796953786
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Collin Gillespie (1 three-pointer today) has passed Danny Ainge and is now ranked 20th in Suns history with 309.",
-            "foto": [
-                "collages/1795832588288459_collage_1795832588173495.png"
-            ],
-            "timestamp": 1795832588,
-            "team": "PHO",
-            "type": "franchise"
-        },
         {
             "texto": "Dyson Daniels (2 steals today) has passed Kent Bazemore and is now ranked 20th in Hawks history with 431.",
             "foto": [
@@ -5041,9 +5032,18 @@
             "timestamp": 1796950572,
             "team": "CLE",
             "type": "franchise"
+        },
+        {
+            "texto": "Mikal Bridges (1 three-pointer today) has passed Stephon Marbury and is now ranked 18th in Knicks history with 350.",
+            "foto": [
+                "collages/1796953786966200_collage_1796953786869781.png"
+            ],
+            "timestamp": 1796953786,
+            "team": "NYK",
+            "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3473,
-    "total_franchise_historicas": 973,
-    "cache_buster": 1796953707
+    "total_notificaciones_historicas": 3474,
+    "total_franchise_historicas": 974,
+    "cache_buster": 1796953787
 }
