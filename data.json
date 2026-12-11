@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:24:02",
+    "ultima_actualizacion": "01:25:12",
     "jornada_inici": 1796947908,
     "tablas": {
         "pts": [
@@ -174,9 +174,9 @@
                 "Rank": 22,
                 "Nombre": "LeBron James",
                 "Team": "PHI",
-                "Hoy": 1,
-                "Total": 12218,
-                "Diff": "139",
+                "Hoy": 2,
+                "Total": 12219,
+                "Diff": "138",
                 "Antece": "Paul Silas",
                 "Nota": "",
                 "game_status": "playing"
@@ -385,9 +385,9 @@
                 "Rank": 153,
                 "Nombre": "Karl-Anthony Towns",
                 "Team": "NYK",
-                "Hoy": 0,
-                "Total": 828,
-                "Diff": "5",
+                "Hoy": 1,
+                "Total": 829,
+                "Diff": "4",
                 "Antece": "Alex English",
                 "Nota": "",
                 "game_status": "playing"
@@ -851,9 +851,9 @@
                 "Rank": 3,
                 "Nombre": "LeBron James",
                 "Team": "PHI",
-                "Hoy": 0,
-                "Total": 12136,
-                "Diff": "416",
+                "Hoy": 1,
+                "Total": 12137,
+                "Diff": "415",
                 "Antece": "Chris Paul",
                 "Nota": "",
                 "game_status": "playing"
@@ -906,9 +906,9 @@
                 "Rank": 142,
                 "Nombre": "T.J. McConnell",
                 "Team": "IND",
-                "Hoy": 0,
-                "Total": 3873,
-                "Diff": "5",
+                "Hoy": 1,
+                "Total": 3874,
+                "Diff": "4",
                 "Antece": "Walter Davis",
                 "Nota": "",
                 "game_status": "playing"
@@ -2230,9 +2230,9 @@
                 "Rank": 17,
                 "Nombre": "Joel Embiid",
                 "Stat": "STL",
-                "Hoy": 0,
-                "Total": 449,
-                "Diff": "15",
+                "Hoy": 1,
+                "Total": 450,
+                "Diff": "14",
                 "Antece": "Ben Simmons",
                 "game_status": "playing"
             },
@@ -2242,7 +2242,7 @@
                 "Stat": "STL",
                 "Hoy": 0,
                 "Total": 449,
-                "Diff": "0",
+                "Diff": "1",
                 "Antece": "Joel Embiid",
                 "game_status": "playing"
             },
@@ -2344,9 +2344,9 @@
                 "Rank": 6,
                 "Nombre": "T.J. McConnell",
                 "Stat": "AST",
-                "Hoy": 0,
-                "Total": 2411,
-                "Diff": "89",
+                "Hoy": 1,
+                "Total": 2412,
+                "Diff": "88",
                 "Antece": "2500",
                 "game_status": "playing"
             },
@@ -2356,7 +2356,7 @@
                 "Stat": "AST",
                 "Hoy": 2,
                 "Total": 2309,
-                "Diff": "102",
+                "Diff": "103",
                 "Antece": "T.J. McConnell",
                 "game_status": "playing"
             },
@@ -2424,9 +2424,9 @@
                 "Rank": 23,
                 "Nombre": "T.J. McConnell",
                 "Stat": "G",
-                "Hoy": 0,
-                "Total": 458,
-                "Diff": "11",
+                "Hoy": 1,
+                "Total": 459,
+                "Diff": "10",
                 "Antece": "Travis Best",
                 "game_status": "playing"
             }
@@ -2497,13 +2497,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "📢HOF🏛️ Harrison Barnes (4 points today) has passed Richie Guerin and is now ranked 171st all-time with 14,678.",
-            "foto": [
-                "collages/1796266600496516_collage_1796266600402762.png"
-            ],
-            "timestamp": 1796266600
-        },
         {
             "texto": "📢HOF🏛️ Kyrie Irving (2 steals today) has passed James Worthy and Nenê and is now ranked 169th all-time with 1,042.",
             "foto": [
@@ -3196,18 +3189,16 @@
                 "collages/1796948263902934_collage_1796948263790870.png"
             ],
             "timestamp": 1796948263
+        },
+        {
+            "texto": "Karl-Anthony Towns (1 block today) has passed Marvin Webster and is now ranked 153rd all-time with 829.",
+            "foto": [
+                "collages/1796948712195822_collage_1796948712110726.png"
+            ],
+            "timestamp": 1796948712
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Ausar Thompson (1 block today) has passed Jerry Stackhouse and is now ranked 24th in Pistons history with 185.",
-            "foto": [
-                "collages/1795826794644944_collage_1795826794537969.png"
-            ],
-            "timestamp": 1795826794,
-            "team": "DET",
-            "type": "franchise"
-        },
         {
             "texto": "📢🔝🔟 Jayson Tatum (3 steals today) has passed Dee Brown and is now ranked 8th in Celtics history with 676.",
             "foto": [
@@ -4098,9 +4089,18 @@
             "timestamp": 1796785307,
             "team": "MEM",
             "type": "franchise"
+        },
+        {
+            "texto": "Joel Embiid (1 steal today) has passed Tyrese Maxey and is now ranked 17th in 76ers history with 450.",
+            "foto": [
+                "collages/1796948712406078_collage_1796948712302461.png"
+            ],
+            "timestamp": 1796948712,
+            "team": "PHI",
+            "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3451,
-    "total_franchise_historicas": 969,
-    "cache_buster": 1796948642
+    "total_notificaciones_historicas": 3452,
+    "total_franchise_historicas": 970,
+    "cache_buster": 1796948712
 }
