@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "05:01:55",
+    "ultima_actualizacion": "05:03:15",
     "jornada_inici": 1796947908,
     "tablas": {
         "pts": [
@@ -457,14 +457,14 @@
                 "game_status": "finished"
             },
             {
-                "Rank": 102,
+                "Rank": 101,
                 "Nombre": "Domantas Sabonis",
                 "Team": "SAC",
-                "Hoy": 6,
-                "Total": 7378,
-                "Diff": "1",
-                "Antece": "Gus Johnson",
-                "Nota": "A tiro de 1",
+                "Hoy": 7,
+                "Total": 7379,
+                "Diff": "25",
+                "Antece": "Rasheed Wallace",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -473,8 +473,8 @@
                 "Team": "HOU",
                 "Hoy": 0,
                 "Total": 7368,
-                "Diff": "10",
-                "Antece": "Domantas Sabonis",
+                "Diff": "11",
+                "Antece": "Gus Johnson",
                 "Nota": "",
                 "game_status": "playing"
             },
@@ -1430,25 +1430,25 @@
             },
             {
                 "Rank": 164,
+                "Nombre": "Dillon Brooks",
+                "Team": "PHX",
+                "Hoy": 4,
+                "Total": 1067,
+                "Diff": "2",
+                "Antece": "Grayson Allen",
+                "Nota": "",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 165,
                 "Nombre": "Desmond Bane",
                 "Team": "ORL",
                 "Hoy": 5,
                 "Total": 1066,
-                "Diff": "3",
-                "Antece": "Grayson Allen",
-                "Nota": "",
+                "Diff": "1",
+                "Antece": "Dillon Brooks",
+                "Nota": "A tiro de 1",
                 "game_status": "finished"
-            },
-            {
-                "Rank": 165,
-                "Nombre": "Dillon Brooks",
-                "Team": "PHX",
-                "Hoy": 3,
-                "Total": 1066,
-                "Diff": "",
-                "Antece": "Desmond Bane",
-                "Nota": "Mismo total",
-                "game_status": "playing"
             },
             {
                 "Rank": 167,
@@ -3132,7 +3132,7 @@
                 "Stat": "3PM",
                 "Hoy": 1,
                 "Total": 320,
-                "Diff": "2",
+                "Diff": "3",
                 "Antece": "Dillon Brooks",
                 "game_status": "playing"
             },
@@ -4854,9 +4854,9 @@
                 "Rank": 10,
                 "Nombre": "Domantas Sabonis",
                 "Stat": "REB",
-                "Hoy": 6,
-                "Total": 3748,
-                "Diff": "64",
+                "Hoy": 7,
+                "Total": 3749,
+                "Diff": "63",
                 "Antece": "Arnie Risen",
                 "game_status": "playing"
             },
@@ -4884,9 +4884,9 @@
                 "Rank": 7,
                 "Nombre": "Keegan Murray",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 592,
-                "Diff": "8",
+                "Hoy": 1,
+                "Total": 593,
+                "Diff": "7",
                 "Antece": "600",
                 "game_status": "playing"
             },
@@ -4896,7 +4896,7 @@
                 "Stat": "3PM",
                 "Hoy": 0,
                 "Total": 575,
-                "Diff": "17",
+                "Diff": "18",
                 "Antece": "Keegan Murray",
                 "game_status": "playing"
             },
@@ -5175,13 +5175,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "📢HOF🏛️ Devin Booker (1 assist today) has passed Rick Barry and is now ranked 126th all-time with 4,018.",
-            "foto": [
-                "collages/1796590972339823_collage_1796590972228737.png"
-            ],
-            "timestamp": 1796590972
-        },
         {
             "texto": "Marcus Smart (1 assist today) has passed Richard Hamilton and is now ranked 225th all-time with 3,126.",
             "foto": [
@@ -5874,6 +5867,13 @@
                 "collages/1796961397466460_collage_1796961397364847.png"
             ],
             "timestamp": 1796961397
+        },
+        {
+            "texto": "Dillon Brooks (4 three-pointers today) has passed George Hill and is now ranked 164th all-time with 1,067.",
+            "foto": [
+                "collages/1796961795244616_collage_1796961795151179.png"
+            ],
+            "timestamp": 1796961795
         }
     ],
     "notificaciones_franchise": [
@@ -6778,7 +6778,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3489,
+    "total_notificaciones_historicas": 3490,
     "total_franchise_historicas": 982,
-    "cache_buster": 1796961715
+    "cache_buster": 1796961795
 }
