@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:03:59",
+    "ultima_actualizacion": "04:05:19",
     "jornada_inici": 1796947908,
     "tablas": {
         "pts": [
@@ -227,9 +227,9 @@
                 "Rank": 142,
                 "Nombre": "Julius Randle",
                 "Team": "BKN",
-                "Hoy": 28,
-                "Total": 15696,
-                "Diff": "12",
+                "Hoy": 30,
+                "Total": 15698,
+                "Diff": "10",
                 "Antece": "Richard Hamilton",
                 "Nota": "",
                 "game_status": "playing"
@@ -1355,11 +1355,11 @@
                 "Rank": 141,
                 "Nombre": "Tyler Herro",
                 "Team": "MIL",
-                "Hoy": 3,
-                "Total": 1135,
-                "Diff": "2",
+                "Hoy": 4,
+                "Total": 1136,
+                "Diff": "1",
                 "Antece": "Coby White",
-                "Nota": "",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
             {
@@ -1440,7 +1440,18 @@
                 "game_status": "finished"
             },
             {
-                "Rank": 166,
+                "Rank": 165,
+                "Nombre": "Dillon Brooks",
+                "Team": "PHX",
+                "Hoy": 3,
+                "Total": 1066,
+                "Diff": "",
+                "Antece": "Desmond Bane",
+                "Nota": "Mismo total",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 167,
                 "Nombre": "Al Horford",
                 "Team": "GSW",
                 "Hoy": 0,
@@ -1449,17 +1460,6 @@
                 "Antece": "George Hill",
                 "Nota": "A tiro de 1",
                 "game_status": "not_started"
-            },
-            {
-                "Rank": 167,
-                "Nombre": "Dillon Brooks",
-                "Team": "PHX",
-                "Hoy": 2,
-                "Total": 1065,
-                "Diff": "",
-                "Antece": "Al Horford",
-                "Nota": "Mismo total",
-                "game_status": "playing"
             },
             {
                 "Rank": 170,
@@ -4610,9 +4610,9 @@
                 "Rank": 22,
                 "Nombre": "RJ Barrett",
                 "Stat": "PTS",
-                "Hoy": 10,
-                "Total": 3319,
-                "Diff": "113",
+                "Hoy": 12,
+                "Total": 3321,
+                "Diff": "111",
                 "Antece": "Terrence Ross",
                 "game_status": "playing"
             },
@@ -5175,13 +5175,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Payton Pritchard (1 three-pointer today) has passed Raymond Felton and is now ranked 222nd all-time with 926.",
-            "foto": [
-                "collages/1796525209099096_collage_1796525208989717.png"
-            ],
-            "timestamp": 1796525209
-        },
         {
             "texto": "📢HOF🏛️ Jayson Tatum (26 points today) has passed Richie Guerin and is now ranked 172nd all-time with 14,677.",
             "foto": [
@@ -5874,6 +5867,13 @@
                 "collages/1796956793463433_collage_1796956793344437.png"
             ],
             "timestamp": 1796956793
+        },
+        {
+            "texto": "Dillon Brooks (3 three-pointers today) has passed Al Horford and is now ranked 165th all-time with 1,066.",
+            "foto": [
+                "collages/1796958318832597_collage_1796958318736774.png"
+            ],
+            "timestamp": 1796958318
         }
     ],
     "notificaciones_franchise": [
@@ -6778,7 +6778,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3485,
+    "total_notificaciones_historicas": 3486,
     "total_franchise_historicas": 976,
-    "cache_buster": 1796958239
+    "cache_buster": 1796958319
 }
