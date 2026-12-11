@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "06:17:02",
+    "ultima_actualizacion": "06:18:14",
     "jornada_inici": 1796965254,
     "tablas": {
         "pts": [
@@ -249,9 +249,9 @@
                 "Rank": 162,
                 "Nombre": "Al Horford",
                 "Team": "GSW",
-                "Hoy": 6,
-                "Total": 15155,
-                "Diff": "136",
+                "Hoy": 9,
+                "Total": 15158,
+                "Diff": "133",
                 "Antece": "John Drew",
                 "Nota": "",
                 "game_status": "playing"
@@ -1430,25 +1430,25 @@
             },
             {
                 "Rank": 164,
-                "Nombre": "Dillon Brooks",
-                "Team": "PHX",
-                "Hoy": 5,
+                "Nombre": "Al Horford",
+                "Team": "GSW",
+                "Hoy": 3,
                 "Total": 1068,
                 "Diff": "1",
                 "Antece": "Grayson Allen",
                 "Nota": "A tiro de 1",
-                "game_status": "finished"
+                "game_status": "playing"
             },
             {
                 "Rank": 165,
-                "Nombre": "Al Horford",
-                "Team": "GSW",
-                "Hoy": 2,
-                "Total": 1067,
-                "Diff": "1",
-                "Antece": "Dillon Brooks",
-                "Nota": "A tiro de 1",
-                "game_status": "playing"
+                "Nombre": "Dillon Brooks",
+                "Team": "PHX",
+                "Hoy": 5,
+                "Total": 1068,
+                "Diff": "",
+                "Antece": "Al Horford",
+                "Nota": "Mismo total",
+                "game_status": "finished"
             },
             {
                 "Rank": 166,
@@ -1456,9 +1456,9 @@
                 "Team": "ORL",
                 "Hoy": 5,
                 "Total": 1066,
-                "Diff": "1",
-                "Antece": "Al Horford",
-                "Nota": "A tiro de 1",
+                "Diff": "2",
+                "Antece": "Dillon Brooks",
+                "Nota": "",
                 "game_status": "finished"
             },
             {
@@ -1739,14 +1739,14 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 62,
+                "Rank": 61,
                 "Nombre": "Kevin Durant",
                 "Team": "HOU",
-                "Hoy": 5,
-                "Total": 5371,
-                "Diff": "",
-                "Antece": "Damon Stoudamire",
-                "Nota": "Mismo total",
+                "Hoy": 6,
+                "Total": 5372,
+                "Diff": "25",
+                "Antece": "Dave Bing",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -2604,9 +2604,9 @@
                 "Rank": 5,
                 "Nombre": "Jamal Murray",
                 "Stat": "PTS",
-                "Hoy": 16,
-                "Total": 12065,
-                "Diff": "435",
+                "Hoy": 17,
+                "Total": 12066,
+                "Diff": "434",
                 "Antece": "12500",
                 "game_status": "playing"
             },
@@ -3130,9 +3130,9 @@
                 "Rank": 25,
                 "Nombre": "Reed Sheppard",
                 "Stat": "3PM",
-                "Hoy": 1,
-                "Total": 320,
-                "Diff": "4",
+                "Hoy": 2,
+                "Total": 321,
+                "Diff": "3",
                 "Antece": "Dillon Brooks",
                 "game_status": "playing"
             },
@@ -4792,9 +4792,9 @@
                 "Rank": 23,
                 "Nombre": "Lauri Markkanen",
                 "Stat": "PTS",
-                "Hoy": 16,
-                "Total": 5144,
-                "Diff": "14",
+                "Hoy": 17,
+                "Total": 5145,
+                "Diff": "13",
                 "Antece": "Jeff Malone",
                 "game_status": "playing"
             },
@@ -5175,13 +5175,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Trae Young (3 points today) has passed Rik Smits and is now ranked 244th all-time with 12,873.",
-            "foto": [
-                "collages/1796600954743812_collage_1796600954637865.png"
-            ],
-            "timestamp": 1796600954
-        },
         {
             "texto": "📢🔝💯 Trae Young (2 three-pointers today) has passed Terry Rozier and is now ranked 77th all-time with 1,357.",
             "foto": [
@@ -5874,6 +5867,13 @@
                 "collages/1796965753398422_collage_1796965753268304.png"
             ],
             "timestamp": 1796965753
+        },
+        {
+            "texto": "📢🔝💯 Kevin Durant (6 assists today) has passed Damon Stoudamire and is now ranked 61st all-time with 5,372.",
+            "foto": [
+                "collages/1796966294081952_collage_1796966293979932.png"
+            ],
+            "timestamp": 1796966294
         }
     ],
     "notificaciones_franchise": [
@@ -6778,7 +6778,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3499,
+    "total_notificaciones_historicas": 3500,
     "total_franchise_historicas": 983,
-    "cache_buster": 1796966222
+    "cache_buster": 1796966294
 }
