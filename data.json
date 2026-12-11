@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:23:09",
+    "ultima_actualizacion": "04:24:32",
     "jornada_inici": 1796947908,
     "tablas": {
         "pts": [
@@ -460,9 +460,9 @@
                 "Rank": 102,
                 "Nombre": "Domantas Sabonis",
                 "Team": "SAC",
-                "Hoy": 4,
-                "Total": 7376,
-                "Diff": "3",
+                "Hoy": 5,
+                "Total": 7377,
+                "Diff": "2",
                 "Antece": "Gus Johnson",
                 "Nota": "",
                 "game_status": "playing"
@@ -473,7 +473,7 @@
                 "Team": "HOU",
                 "Hoy": 0,
                 "Total": 7368,
-                "Diff": "8",
+                "Diff": "9",
                 "Antece": "Domantas Sabonis",
                 "Nota": "",
                 "game_status": "not_started"
@@ -1355,11 +1355,11 @@
                 "Rank": 141,
                 "Nombre": "Tyler Herro",
                 "Team": "MIL",
-                "Hoy": 4,
-                "Total": 1136,
-                "Diff": "1",
+                "Hoy": 5,
+                "Total": 1137,
+                "Diff": "",
                 "Antece": "Coby White",
-                "Nota": "A tiro de 1",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -1698,9 +1698,9 @@
                 "Rank": 27,
                 "Nombre": "Stephen Curry",
                 "Team": "GSW",
-                "Hoy": 3,
-                "Total": 6788,
-                "Diff": "8",
+                "Hoy": 4,
+                "Total": 6789,
+                "Diff": "7",
                 "Antece": "Mike Conley",
                 "Nota": "",
                 "game_status": "playing"
@@ -2888,9 +2888,9 @@
                 "Rank": 1,
                 "Nombre": "Stephen Curry",
                 "Stat": "AST",
-                "Hoy": 3,
-                "Total": 6788,
-                "Diff": "212",
+                "Hoy": 4,
+                "Total": 6789,
+                "Diff": "211",
                 "Antece": "7000",
                 "game_status": "playing"
             },
@@ -3354,10 +3354,10 @@
                 "Rank": 6,
                 "Nombre": "Jaden McDaniels",
                 "Stat": "BLK",
-                "Hoy": 0,
-                "Total": 399,
-                "Diff": "1",
-                "Antece": "400",
+                "Hoy": 1,
+                "Total": 400,
+                "Diff": "45",
+                "Antece": "Naz Reid",
                 "game_status": "playing"
             },
             {
@@ -4700,9 +4700,9 @@
                 "Rank": 9,
                 "Nombre": "Scottie Barnes",
                 "Stat": "STL",
-                "Hoy": 1,
-                "Total": 472,
-                "Diff": "15",
+                "Hoy": 2,
+                "Total": 473,
+                "Diff": "14",
                 "Antece": "OG Anunoby",
                 "game_status": "playing"
             },
@@ -4851,13 +4851,13 @@
         ],
         "SAC": [
             {
-                "Rank": 11,
+                "Rank": 10,
                 "Nombre": "Domantas Sabonis",
                 "Stat": "REB",
-                "Hoy": 4,
-                "Total": 3746,
-                "Diff": "0",
-                "Antece": "Jason Thompson",
+                "Hoy": 5,
+                "Total": 3747,
+                "Diff": "65",
+                "Antece": "Arnie Risen",
                 "game_status": "playing"
             },
             {
@@ -5878,24 +5878,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "Christian Braun (1 three-pointer today) has passed Malik Beasley and is now ranked 24th in Nuggets history with 259.",
-            "foto": [
-                "collages/1795834381336930_collage_1795834381234963.png"
-            ],
-            "timestamp": 1795834381,
-            "team": "DEN",
-            "type": "franchise"
-        },
-        {
-            "texto": "📢🔝🔟 Zion Williamson (1 block today) has passed Rasual Butler and is now ranked 10th in Pelicans history with 182.",
-            "foto": [
-                "collages/1795834942881686_collage_1795834942763711.png"
-            ],
-            "timestamp": 1795834942,
-            "team": "NOH",
-            "type": "franchise"
-        },
-        {
             "texto": "Scoot Henderson (2 three-pointers today) has passed Meyers Leonard and is now ranked 23rd in Trail Blazers history with 272.",
             "foto": [
                 "collages/1795834943127594_collage_1795834942998655.png"
@@ -6776,9 +6758,27 @@
             "timestamp": 1796958774,
             "team": "MIN",
             "type": "franchise"
+        },
+        {
+            "texto": "📢🔝🔟 Domantas Sabonis (5 rebounds today) has passed Jason Thompson and is now ranked 10th in Kings history with 3,747.",
+            "foto": [
+                "collages/1796959472409950_collage_1796959472315684.png"
+            ],
+            "timestamp": 1796959472,
+            "team": "SAC",
+            "type": "franchise"
+        },
+        {
+            "texto": "📢🔝🔟 Jaden McDaniels (1 block today) becomes the 6th player to reach 400 blocks with Timberwolves.",
+            "foto": [
+                "collages/1796959472511022_collage_1796959472452212.png"
+            ],
+            "timestamp": 1796959472,
+            "team": "MIN",
+            "type": "franchise_milestone"
         }
     ],
     "total_notificaciones_historicas": 3486,
-    "total_franchise_historicas": 978,
-    "cache_buster": 1796959389
+    "total_franchise_historicas": 980,
+    "cache_buster": 1796959472
 }
