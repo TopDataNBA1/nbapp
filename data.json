@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "23:41:35",
+    "ultima_actualizacion": "23:42:49",
     "jornada_inici": 1797138023,
     "tablas": {
         "pts": [
@@ -365,11 +365,11 @@
                 "Rank": 132,
                 "Nombre": "Kevin Huerter",
                 "Team": "DET",
-                "Hoy": 0,
-                "Total": 1152,
-                "Diff": "1",
+                "Hoy": 1,
+                "Total": 1153,
+                "Diff": "",
                 "Antece": "Jameer Nelson",
-                "Nota": "A tiro de 1",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -1027,7 +1027,7 @@
                 "Rank": 19,
                 "Nombre": "Shai Gilgeous-Alexander",
                 "Stat": "REB",
-                "Hoy": 0,
+                "Hoy": 1,
                 "Total": 2372,
                 "Diff": "128",
                 "Antece": "2500",
@@ -1159,9 +1159,9 @@
                 "Rank": 6,
                 "Nombre": "Scottie Barnes",
                 "Stat": "PTS",
-                "Hoy": 16,
-                "Total": 6713,
-                "Diff": "287",
+                "Hoy": 18,
+                "Total": 6715,
+                "Diff": "285",
                 "Antece": "7000",
                 "game_status": "playing"
             },
@@ -1199,9 +1199,9 @@
                 "Rank": 9,
                 "Nombre": "Jakob Poeltl",
                 "Stat": "REB",
-                "Hoy": 8,
-                "Total": 2260,
-                "Diff": "240",
+                "Hoy": 9,
+                "Total": 2261,
+                "Diff": "239",
                 "Antece": "2500",
                 "game_status": "playing"
             },
@@ -1249,9 +1249,9 @@
                 "Rank": 23,
                 "Nombre": "Jakob Poeltl",
                 "Stat": "AST",
-                "Hoy": 0,
-                "Total": 544,
-                "Diff": "18",
+                "Hoy": 1,
+                "Total": 545,
+                "Diff": "17",
                 "Antece": "Amir Johnson",
                 "game_status": "playing"
             },
@@ -2217,15 +2217,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "Davion Mitchell (8 assists today) has passed Duncan Robinson and is now ranked 21st in Heat history with 778.",
-            "foto": [
-                "collages/1795993002581629_collage_1795993002439674.png"
-            ],
-            "timestamp": 1795993002,
-            "team": "MIA",
-            "type": "franchise"
-        },
-        {
             "texto": "Keldon Johnson (1 steal today) has passed Mike Mitchell and is now ranked 24th in Spurs history with 320.",
             "foto": [
                 "collages/1795993845627404_collage_1795993845497015.png"
@@ -3115,9 +3106,18 @@
             "timestamp": 1797199366,
             "team": "BOS",
             "type": "franchise_milestone"
+        },
+        {
+            "texto": "Jakob Poeltl (1 assist today) has passed Andrea Bargnani and is now ranked 23rd in Raptors history with 545.",
+            "foto": [
+                "collages/1797201768854640_collage_1797201768759486.png"
+            ],
+            "timestamp": 1797201768,
+            "team": "TOR",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3547,
-    "total_franchise_historicas": 998,
-    "cache_buster": 1797201695
+    "total_franchise_historicas": 999,
+    "cache_buster": 1797201769
 }
