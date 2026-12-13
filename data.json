@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:55:19",
+    "ultima_actualizacion": "01:56:36",
     "jornada_inici": 1797114097,
     "tablas": {
         "pts": [
@@ -207,9 +207,9 @@
                 "Rank": 245,
                 "Nombre": "Joel Embiid",
                 "Team": "PHI",
-                "Hoy": 0,
-                "Total": 5442,
-                "Diff": "13",
+                "Hoy": 1,
+                "Total": 5443,
+                "Diff": "12",
                 "Antece": "Adrian Dantley",
                 "Nota": "",
                 "game_status": "playing"
@@ -517,9 +517,9 @@
             },
             {
                 "Rank": 163,
-                "Nombre": "Grayson Allen",
-                "Team": "CHA",
-                "Hoy": 1,
+                "Nombre": "Desmond Bane",
+                "Team": "ORL",
+                "Hoy": 4,
                 "Total": 1070,
                 "Diff": "",
                 "Antece": "Derek Harper",
@@ -528,6 +528,17 @@
             },
             {
                 "Rank": 164,
+                "Nombre": "Grayson Allen",
+                "Team": "CHA",
+                "Hoy": 1,
+                "Total": 1070,
+                "Diff": "",
+                "Antece": "Desmond Bane",
+                "Nota": "Mismo total",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 165,
                 "Nombre": "Al Horford",
                 "Team": "GSW",
                 "Hoy": 0,
@@ -536,17 +547,6 @@
                 "Antece": "Grayson Allen",
                 "Nota": "A tiro de 1",
                 "game_status": "not_started"
-            },
-            {
-                "Rank": 165,
-                "Nombre": "Desmond Bane",
-                "Team": "ORL",
-                "Hoy": 3,
-                "Total": 1069,
-                "Diff": "",
-                "Antece": "Al Horford",
-                "Nota": "Mismo total",
-                "game_status": "playing"
             },
             {
                 "Rank": 186,
@@ -1359,9 +1359,9 @@
                 "Rank": 15,
                 "Nombre": "Jalen Suggs",
                 "Stat": "AST",
-                "Hoy": 3,
-                "Total": 1075,
-                "Diff": "109",
+                "Hoy": 4,
+                "Total": 1076,
+                "Diff": "108",
                 "Antece": "D.J. Augustin",
                 "game_status": "playing"
             },
@@ -1591,9 +1591,9 @@
                 "Rank": 8,
                 "Nombre": "Joel Embiid",
                 "Stat": "REB",
-                "Hoy": 0,
-                "Total": 5442,
-                "Diff": "58",
+                "Hoy": 1,
+                "Total": 5443,
+                "Diff": "57",
                 "Antece": "5500",
                 "game_status": "playing"
             },
@@ -1786,13 +1786,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Trae Young (15 points today) has passed Derrick Coleman and is now ranked 242nd all-time with 12,885.",
-            "foto": [
-                "collages/1796607573970623_collage_1796607573872045.png"
-            ],
-            "timestamp": 1796607573
-        },
         {
             "texto": "📢🔝💯 Luka Dončić (3 three-pointers today) has passed Kevin Love and is now ranked 37th all-time with 1,728.",
             "foto": [
@@ -2485,6 +2478,13 @@
                 "collages/1797123318985287_collage_1797123318870324.png"
             ],
             "timestamp": 1797123319
+        },
+        {
+            "texto": "Desmond Bane (4 three-pointers today) has passed Al Horford and is now ranked 163rd all-time with 1,070.",
+            "foto": [
+                "collages/1797123396128295_collage_1797123396009321.png"
+            ],
+            "timestamp": 1797123396
         }
     ],
     "notificaciones_franchise": [
@@ -3389,7 +3389,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3513,
+    "total_notificaciones_historicas": 3514,
     "total_franchise_historicas": 985,
-    "cache_buster": 1797123319
+    "cache_buster": 1797123396
 }
