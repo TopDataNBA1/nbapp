@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:53:23",
+    "ultima_actualizacion": "02:54:38",
     "jornada_inici": 1797114097,
     "tablas": {
         "pts": [
@@ -29,9 +29,9 @@
                 "Rank": 17,
                 "Nombre": "Stephen Curry",
                 "Team": "GSW",
-                "Hoy": 5,
-                "Total": 26881,
-                "Diff": "33",
+                "Hoy": 7,
+                "Total": 26883,
+                "Diff": "31",
                 "Antece": "DeMar DeRozan",
                 "Nota": "",
                 "game_status": "playing"
@@ -1183,11 +1183,11 @@
                 "Rank": 213,
                 "Nombre": "Khris Middleton",
                 "Team": "WAS",
-                "Hoy": 1,
-                "Total": 950,
-                "Diff": "1",
+                "Hoy": 2,
+                "Total": 951,
+                "Diff": "",
                 "Antece": "John Starks",
-                "Nota": "A tiro de 1",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -1496,9 +1496,9 @@
                 "Rank": 1,
                 "Nombre": "Stephen Curry",
                 "Stat": "PTS",
-                "Hoy": 5,
-                "Total": 26881,
-                "Diff": "119",
+                "Hoy": 7,
+                "Total": 26883,
+                "Diff": "117",
                 "Antece": "27000",
                 "game_status": "playing"
             },
@@ -1526,9 +1526,9 @@
                 "Rank": 8,
                 "Nombre": "Stephen Curry",
                 "Stat": "REB",
-                "Hoy": 0,
-                "Total": 5013,
-                "Diff": "487",
+                "Hoy": 1,
+                "Total": 5014,
+                "Diff": "486",
                 "Antece": "5500",
                 "game_status": "playing"
             },
@@ -2642,9 +2642,9 @@
                 "Rank": 18,
                 "Nombre": "Kyshawn George",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 276,
-                "Diff": "2",
+                "Hoy": 1,
+                "Total": 277,
+                "Diff": "1",
                 "Antece": "DeShawn Stevenson",
                 "game_status": "playing"
             },
@@ -2683,13 +2683,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "📢🔝💯 Jamal Murray (1 three-pointer today) has passed Malik Beasley and is now ranked 67th all-time with 1,454.",
-            "foto": [
-                "collages/1796614536332798_collage_1796614536212837.png"
-            ],
-            "timestamp": 1796614536
-        },
         {
             "texto": "Klay Thompson today surpasses Eddie Jones and now ranked 213th all time with 955 games",
             "foto": [
@@ -3382,18 +3375,16 @@
                 "collages/1797126653576650_collage_1797126653472313.png"
             ],
             "timestamp": 1797126653
+        },
+        {
+            "texto": "Khris Middleton (2 steals today) has passed Mario Chalmers and is now ranked 213th all-time with 951.",
+            "foto": [
+                "collages/1797126877667161_collage_1797126877563673.png"
+            ],
+            "timestamp": 1797126877
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Jalen Suggs (1 steal today) becomes the 13th player to reach 400 steals with Magic.",
-            "foto": [
-                "collages/1795910603490053_collage_1795910603429072.png"
-            ],
-            "timestamp": 1795910603,
-            "team": "ORL",
-            "type": "franchise_milestone"
-        },
         {
             "texto": "Ryan Rollins (3 three-pointers today) has passed Craig Hodges and is now ranked 23rd in Bucks history with 261.",
             "foto": [
@@ -4284,9 +4275,18 @@
             "timestamp": 1797115357,
             "team": "MEM",
             "type": "franchise"
+        },
+        {
+            "texto": "Kyshawn George (1 three-pointer today) has passed Michael Adams and is now ranked 18th in Wizards history with 277.",
+            "foto": [
+                "collages/1797126877978035_collage_1797126877843775.png"
+            ],
+            "timestamp": 1797126877,
+            "team": "WAS",
+            "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3521,
-    "total_franchise_historicas": 985,
-    "cache_buster": 1797126803
+    "total_notificaciones_historicas": 3522,
+    "total_franchise_historicas": 986,
+    "cache_buster": 1797126878
 }
