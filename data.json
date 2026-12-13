@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:59:29",
+    "ultima_actualizacion": "03:00:43",
     "jornada_inici": 1797114097,
     "tablas": {
         "pts": [
@@ -994,9 +994,9 @@
                 "Rank": 75,
                 "Nombre": "Trae Young",
                 "Team": "WAS",
-                "Hoy": 3,
-                "Total": 5089,
-                "Diff": "7",
+                "Hoy": 4,
+                "Total": 5090,
+                "Diff": "6",
                 "Antece": "Raymond Felton",
                 "Nota": "",
                 "game_status": "playing"
@@ -1180,14 +1180,14 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 213,
+                "Rank": 209,
                 "Nombre": "Khris Middleton",
                 "Team": "WAS",
-                "Hoy": 2,
-                "Total": 951,
-                "Diff": "",
-                "Antece": "John Starks",
-                "Nota": "Mismo total",
+                "Hoy": 3,
+                "Total": 952,
+                "Diff": "1",
+                "Antece": "Damon Stoudamire",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
             {
@@ -1332,9 +1332,9 @@
                 "Rank": 23,
                 "Nombre": "Brandon Miller",
                 "Stat": "PTS",
-                "Hoy": 17,
-                "Total": 3557,
-                "Diff": "16",
+                "Hoy": 19,
+                "Total": 3559,
+                "Diff": "14",
                 "Antece": "Elden Campbell",
                 "game_status": "playing"
             },
@@ -2619,13 +2619,13 @@
         ],
         "WAS": [
             {
-                "Rank": 24,
+                "Rank": 23,
                 "Nombre": "Alex Sarr",
                 "Stat": "BLK",
-                "Hoy": 2,
-                "Total": 226,
-                "Diff": "0",
-                "Antece": "Jim McIlvaine",
+                "Hoy": 3,
+                "Total": 227,
+                "Diff": "1",
+                "Antece": "Phil Chenier",
                 "game_status": "playing"
             },
             {
@@ -2683,13 +2683,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Klay Thompson today surpasses Eddie Jones and now ranked 213th all time with 955 games",
-            "foto": [
-                "collages/1796688988340114_collage_1796688988073198.png"
-            ],
-            "timestamp": 1796688988
-        },
         {
             "texto": "Tyrese Haliburton (1 three-pointer today) has passed Ben McLemore and is now ranked 248th all-time with 869.",
             "foto": [
@@ -3382,18 +3375,16 @@
                 "collages/1797126877667161_collage_1797126877563673.png"
             ],
             "timestamp": 1797126877
+        },
+        {
+            "texto": "Khris Middleton (3 steals today) has passed Jim Paxson and John Starks and is now ranked 209th all-time with 952.",
+            "foto": [
+                "collages/1797127243302156_collage_1797127243221580.png"
+            ],
+            "timestamp": 1797127243
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Ryan Rollins (3 three-pointers today) has passed Craig Hodges and is now ranked 23rd in Bucks history with 261.",
-            "foto": [
-                "collages/1795915862023919_collage_1795915861911955.png"
-            ],
-            "timestamp": 1795915862,
-            "team": "MIL",
-            "type": "franchise"
-        },
         {
             "texto": "📢🔝🔟 T.J. McConnell (1 steal today) has passed Derrick McKey and is now ranked 9th in Pacers history with 513.",
             "foto": [
@@ -4284,9 +4275,18 @@
             "timestamp": 1797126877,
             "team": "WAS",
             "type": "franchise"
+        },
+        {
+            "texto": "Alex Sarr (3 blocks today) has passed Jim McIlvaine and is now ranked 23rd in Wizards history with 227.",
+            "foto": [
+                "collages/1797127243566817_collage_1797127243472856.png"
+            ],
+            "timestamp": 1797127243,
+            "team": "WAS",
+            "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3522,
-    "total_franchise_historicas": 986,
-    "cache_buster": 1797127169
+    "total_notificaciones_historicas": 3523,
+    "total_franchise_historicas": 987,
+    "cache_buster": 1797127243
 }
