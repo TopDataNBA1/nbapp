@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:06:39",
+    "ultima_actualizacion": "02:09:04",
     "jornada_inici": 1797114097,
     "tablas": {
         "pts": [
@@ -161,9 +161,9 @@
                 "Rank": 241,
                 "Nombre": "Trae Young",
                 "Team": "WAS",
-                "Hoy": 12,
-                "Total": 12923,
-                "Diff": "41",
+                "Hoy": 14,
+                "Total": 12925,
+                "Diff": "39",
                 "Antece": "Bob Boozer",
                 "Nota": "",
                 "game_status": "playing"
@@ -714,7 +714,18 @@
                 "game_status": "finished"
             },
             {
-                "Rank": 163,
+                "Rank": 162,
+                "Nombre": "Grayson Allen",
+                "Team": "CHA",
+                "Hoy": 2,
+                "Total": 1071,
+                "Diff": "4",
+                "Antece": "Lindsey Hunter",
+                "Nota": "",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 164,
                 "Nombre": "Desmond Bane",
                 "Team": "ORL",
                 "Hoy": 4,
@@ -725,24 +736,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 164,
-                "Nombre": "Grayson Allen",
-                "Team": "CHA",
-                "Hoy": 1,
-                "Total": 1070,
-                "Diff": "",
-                "Antece": "Desmond Bane",
-                "Nota": "Mismo total",
-                "game_status": "playing"
-            },
-            {
                 "Rank": 165,
                 "Nombre": "Al Horford",
                 "Team": "GSW",
                 "Hoy": 0,
                 "Total": 1069,
                 "Diff": "1",
-                "Antece": "Grayson Allen",
+                "Antece": "Desmond Bane",
                 "Nota": "A tiro de 1",
                 "game_status": "not_started"
             },
@@ -2268,13 +2268,6 @@
     },
     "notificaciones": [
         {
-            "texto": "📢🔝💯 Luka Dončić (3 three-pointers today) has passed Kevin Love and is now ranked 37th all-time with 1,728.",
-            "foto": [
-                "collages/1796609453848866_collage_1796609453729905.png"
-            ],
-            "timestamp": 1796609453
-        },
-        {
             "texto": "Darius Garland (7 assists today) has passed Lionel Hollins and is now ranked 247th all-time with 3,007.",
             "foto": [
                 "collages/1796609533473702_collage_1796609533325750.png"
@@ -2966,6 +2959,13 @@
                 "collages/1797123396128295_collage_1797123396009321.png"
             ],
             "timestamp": 1797123396
+        },
+        {
+            "texto": "Grayson Allen (2 three-pointers today) has passed Derek Harper and is now ranked 162nd all-time with 1,071.",
+            "foto": [
+                "collages/1797124143988993_collage_1797124143856037.png"
+            ],
+            "timestamp": 1797124144
         }
     ],
     "notificaciones_franchise": [
@@ -3870,7 +3870,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3514,
+    "total_notificaciones_historicas": 3515,
     "total_franchise_historicas": 985,
-    "cache_buster": 1797123999
+    "cache_buster": 1797124144
 }
