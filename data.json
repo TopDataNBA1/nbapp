@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "23:01:29",
+    "ultima_actualizacion": "23:02:46",
     "jornada_inici": 1797138023,
     "tablas": {
         "pts": [
@@ -211,10 +211,10 @@
                 "Rank": 117,
                 "Nombre": "Derrick White",
                 "Team": "BOS",
-                "Hoy": 2,
-                "Total": 1199,
-                "Diff": "1",
-                "Antece": "1200",
+                "Hoy": 3,
+                "Total": 1200,
+                "Diff": "13",
+                "Antece": "Jeff Green",
                 "Nota": "",
                 "game_status": "playing"
             },
@@ -471,9 +471,9 @@
                 "Rank": 21,
                 "Nombre": "Derrick White",
                 "Stat": "AST",
-                "Hoy": 2,
-                "Total": 1682,
-                "Diff": "147",
+                "Hoy": 3,
+                "Total": 1683,
+                "Diff": "146",
                 "Antece": "Sherman Douglas",
                 "game_status": "playing"
             },
@@ -531,19 +531,19 @@
                 "Rank": 7,
                 "Nombre": "Derrick White",
                 "Stat": "3PM",
-                "Hoy": 2,
-                "Total": 899,
-                "Diff": "1",
-                "Antece": "900",
+                "Hoy": 3,
+                "Total": 900,
+                "Diff": "11",
+                "Antece": "Marcus Smart",
                 "game_status": "playing"
             },
             {
                 "Rank": 9,
                 "Nombre": "Sam Hauser",
                 "Stat": "3PM",
-                "Hoy": 1,
-                "Total": 773,
-                "Diff": "25",
+                "Hoy": 2,
+                "Total": 774,
+                "Diff": "24",
                 "Antece": "Ray Allen",
                 "game_status": "playing"
             },
@@ -1090,13 +1090,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Mitchell Robinson (1 block today) has passed Mason Plumlee and is now ranked 191st all-time with 705.",
-            "foto": [
-                "collages/1796778653865787_collage_1796778653767539.png"
-            ],
-            "timestamp": 1796778653
-        },
         {
             "texto": "Jayson Tatum (22 points today) has passed Mike Bibby and is now ranked 170th all-time with 14,700.",
             "foto": [
@@ -1789,18 +1782,16 @@
                 "collages/1797197846054697_collage_1797197845947684.png"
             ],
             "timestamp": 1797197846
+        },
+        {
+            "texto": "Derrick White (3 three-pointers today) becomes the 117th player to reach 1,200",
+            "foto": [
+                "collages/1797199365896505_collage_1797199365829536.png"
+            ],
+            "timestamp": 1797199365
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Jarrett Allen (19 points today) becomes the 16th player to reach 6,000 points with Cavaliers.",
-            "foto": [
-                "collages/1795991860722056_collage_1795991860637085.png"
-            ],
-            "timestamp": 1795991860,
-            "team": "CLE",
-            "type": "franchise_milestone"
-        },
         {
             "texto": "Davion Mitchell (8 assists today) has passed Duncan Robinson and is now ranked 21st in Heat history with 778.",
             "foto": [
@@ -2691,9 +2682,18 @@
             "timestamp": 1797192799,
             "team": "BOS",
             "type": "franchise"
+        },
+        {
+            "texto": "📢🔝🔟 Derrick White (3 three-pointers today) becomes the 7th player to reach 900 three-pointers with Celtics.",
+            "foto": [
+                "collages/1797199366022446_collage_1797199365952480.png"
+            ],
+            "timestamp": 1797199366,
+            "team": "BOS",
+            "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3545,
-    "total_franchise_historicas": 997,
-    "cache_buster": 1797199289
+    "total_notificaciones_historicas": 3546,
+    "total_franchise_historicas": 998,
+    "cache_buster": 1797199366
 }
