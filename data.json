@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "00:38:17",
+    "ultima_actualizacion": "00:39:24",
     "jornada_inici": 1797138023,
     "tablas": {
         "pts": [
@@ -365,9 +365,9 @@
                 "Rank": 13,
                 "Nombre": "Buddy Hield",
                 "Team": "CHI",
-                "Hoy": 1,
-                "Total": 2255,
-                "Diff": "27",
+                "Hoy": 2,
+                "Total": 2256,
+                "Diff": "26",
                 "Antece": "Jason Terry",
                 "Nota": "",
                 "game_status": "playing"
@@ -1291,7 +1291,7 @@
                 "Stat": "AST",
                 "Hoy": 0,
                 "Total": 1115,
-                "Diff": "87",
+                "Diff": "88",
                 "Antece": "Josh Giddey",
                 "game_status": "inactive"
             },
@@ -1752,13 +1752,13 @@
         ],
         "CHI": [
             {
-                "Rank": 23,
+                "Rank": 22,
                 "Nombre": "Josh Giddey",
                 "Stat": "AST",
-                "Hoy": 2,
-                "Total": 1186,
-                "Diff": "0",
-                "Antece": "Artis Gilmore",
+                "Hoy": 3,
+                "Total": 1187,
+                "Diff": "5",
+                "Antece": "Ben Gordon",
                 "game_status": "playing"
             },
             {
@@ -2620,15 +2620,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Keldon Johnson (1 steal today) has passed Mike Mitchell and is now ranked 24th in Spurs history with 320.",
-            "foto": [
-                "collages/1795993845627404_collage_1795993845497015.png"
-            ],
-            "timestamp": 1795993845,
-            "team": "SAS",
-            "type": "franchise"
-        },
         {
             "texto": "Jalen Johnson (1 three-pointer today) has passed Jamal Crawford and is now ranked 20th in Hawks history with 283.",
             "foto": [
@@ -3519,9 +3510,18 @@
             "timestamp": 1797201768,
             "team": "TOR",
             "type": "franchise"
+        },
+        {
+            "texto": "📢HOF🏛️ Josh Giddey (3 assists today) has passed Artis Gilmore and is now ranked 22nd in Bulls history with 1,187.",
+            "foto": [
+                "collages/1797205164761417_collage_1797205164662451.png"
+            ],
+            "timestamp": 1797205164,
+            "team": "CHI",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3549,
-    "total_franchise_historicas": 999,
-    "cache_buster": 1797205097
+    "total_franchise_historicas": 1000,
+    "cache_buster": 1797205164
 }
