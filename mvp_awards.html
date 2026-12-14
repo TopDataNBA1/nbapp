@@ -303,8 +303,8 @@ const EAST_TEAMS = new Set(['ATL','BOS','BRK','NJN','CHA','CHO','CHI','CLE','DET
 const WEST_TEAMS = new Set(['DAL','DEN','GSW','HOU','LAC','LAL','MEM','VAN','MIN','NOH','NOK','NOP','OKC','SEA','PHO','POR','SAC','SAS','UTA']);
 
 // Categories
-const CATS = ['P','3','R','A','S','B'];
-const CAT_LABELS = { P:'PTS', '3':'3PT', R:'REB', A:'AST', S:'STL', B:'BLK' };
+const CATS = ['P','3','R','A','S','B','G'];
+const CAT_LABELS = { P:'PTS', '3':'3PT', R:'REB', A:'AST', S:'STL', B:'BLK', G:'G' };
 
 // Extract player + category from notification text
 const CAT_MAP = [
@@ -403,6 +403,18 @@ loadAll();
 setInterval(loadAll, 30000);
 
 // ─── MVP ──────────────────────────────────────────────────────────────────────
+// Igual que parseNotif, pero reconeix tambe les notificacions de GAMES:
+//  - "X today surpasses A and B and now ranked 183rd all time with 977 games"
+//  - "X (1 game today) becomes the 156th player to reach 1,000"
+function parseNotifMvp(texto) {
+    const clean = texto.replace(/^[\u{1F000}-\u{1FFFF}☀-⟿\s]+/u, '').trim();
+    const mg = clean.match(/^(.+?)\s+today\s+surpasses\b.*\bgames?\b/i);
+    if (mg) return { name: mg[1].trim(), cat: 'G' };
+    const r = parseNotif(texto);
+    if (r.name && !r.cat && /^.+?\s+\(\d+\s+games?\b/i.test(clean)) return { name: r.name, cat: 'G' };
+    return r;
+}
+
 const SEASON_START = 1792454400; // 2026-10-20 00:00:00 UTC (nomes per al M.V.P.; Awards usa tot l'historic)
 
 function buildMVP(data) {
@@ -412,41 +424,35 @@ function buildMVP(data) {
     // Aggregate global
     const globalMap = {};
     for (const n of notifs) {
-        const { name, cat } = parseNotif(n.texto || '');
+        const { name, cat } = parseNotifMvp(n.texto || '');
         if (!name) continue;
-        if (!globalMap[name]) globalMap[name] = { Ng:0, P:0,'3':0,R:0,A:0,S:0,B:0,G:new Set() };
+        if (!globalMap[name]) globalMap[name] = { Ng:0, P:0,'3':0,R:0,A:0,S:0,B:0,G:0 };
         globalMap[name].Ng++;
         if (cat) globalMap[name][cat]++;
-        const d = new Date((n.timestamp - 5*3600) * 1000);
-        globalMap[name].G.add(d.toISOString().slice(0,10));
     }
 
     // Aggregate franchise
     const franchMap = {};
     for (const n of notifsF) {
-        const { name, cat } = parseNotif(n.texto || '');
+        const { name, cat } = parseNotifMvp(n.texto || '');
         if (!name) continue;
-        if (!franchMap[name]) franchMap[name] = { Nf:0, P:0,'3':0,R:0,A:0,S:0,B:0,G:new Set() };
+        if (!franchMap[name]) franchMap[name] = { Nf:0, P:0,'3':0,R:0,A:0,S:0,B:0,G:0 };
         franchMap[name].Nf++;
         if (cat) franchMap[name][cat]++;
-        const d = new Date((n.timestamp - 5*3600) * 1000);
-        franchMap[name].G.add(d.toISOString().slice(0,10));
     }
 
     // Merge all players, sort by total N desc
     const allNames = new Set([...Object.keys(globalMap), ...Object.keys(franchMap)]);
     const merged = [];
     for (const name of allNames) {
-        const g = globalMap[name] || { Ng:0, P:0,'3':0,R:0,A:0,S:0,B:0,G:new Set() };
-        const f = franchMap[name] || { Nf:0, P:0,'3':0,R:0,A:0,S:0,B:0,G:new Set() };
-        const G = new Set([...g.G, ...f.G]);
+        const g = globalMap[name] || { Ng:0, P:0,'3':0,R:0,A:0,S:0,B:0,G:0 };
+        const f = franchMap[name] || { Nf:0, P:0,'3':0,R:0,A:0,S:0,B:0,G:0 };
         merged.push({
             name,
             N: (g.Ng||0) + (f.Nf||0),
             Ng: g.Ng||0, Nf: f.Nf||0,
-            gRow: { P:g.P,'3':g['3'],R:g.R,A:g.A,S:g.S,B:g.B },
-            fRow: { P:f.P,'3':f['3'],R:f.R,A:f.A,S:f.S,B:f.B },
-            G: G.size
+            gRow: { P:g.P,'3':g['3'],R:g.R,A:g.A,S:g.S,B:g.B,G:g.G },
+            fRow: { P:f.P,'3':f['3'],R:f.R,A:f.A,S:f.S,B:f.B,G:f.G }
         });
     }
     merged.sort((a,b) => b.N - a.N);
@@ -462,7 +468,7 @@ function buildMVP(data) {
         <span style="color:#555">·</span>
         <span class="legend-fr">Franchise</span>
         <span style="color:#555;margin-left:10px">|</span>
-        <span style="color:#888;font-size:0.8em;margin-left:6px">N = total (global + franchise) · G = game days</span>
+        <span style="color:#888;font-size:0.8em;margin-left:6px">N = total (global + franchise) · G = games</span>
     `;
     container.appendChild(legend);
 
@@ -475,7 +481,6 @@ function buildMVP(data) {
         <th class="th-name">Player</th>
         <th title="Total notifications" class="th-n">N</th>
         ${CATS.map(c=>`<th title="${CAT_LABELS[c]}">${CAT_LABELS[c]}</th>`).join('')}
-        <th title="Games">G</th>
     </tr></thead>`;
 
     const tbody = document.createElement('tbody');
@@ -493,7 +498,6 @@ function buildMVP(data) {
             </td>
             <td class="td-n" rowspan="2" style="vertical-align:middle">${p.N}</td>
             ${CATS.map(c => `<td class="${p.gRow[c]===0?'zero':''} row-global-cell">${p.gRow[c]||''}</td>`).join('')}
-            <td class="td-g" rowspan="2" style="vertical-align:middle">${p.G}</td>
         `;
         tbody.appendChild(trG);
 
@@ -508,7 +512,7 @@ function buildMVP(data) {
 
     if (merged.length === 0) {
         const tr = document.createElement('tr');
-        tr.innerHTML = `<td colspan="${2+CATS.length+1}" style="color:#4a6a8a;text-align:center;padding:14px">No data</td>`;
+        tr.innerHTML = `<td colspan="${2+CATS.length}" style="color:#4a6a8a;text-align:center;padding:14px">No data</td>`;
         tbody.appendChild(tr);
     }
 
