@@ -56,7 +56,7 @@ body { font-family: 'Roboto', sans-serif; background: #0f0f1b; color: #e0e0e0; m
 .tab-btn.active { color: #ff4655; border-bottom-color: #ff4655; }
 .tab-btn:hover:not(.active) { color: #ccc; background: rgba(255,255,255,0.03); }
 
-.tab-panel { display: none; padding: 16px 12px; }
+.tab-panel { display: none; padding: 16px 6px; }
 .tab-panel.active { display: block; }
 
 /* MVP TABLE */
@@ -76,21 +76,21 @@ table.mvp-table {
 }
 table.mvp-table thead th {
     background: #0d1b2e; color: #f0b429;
-    padding: 9px 7px; font-size: 0.78em;
+    padding: 9px 3px; font-size: 0.74em;
     position: sticky; top: var(--thead-top, 93px); z-index: 10;
     border-bottom: 2px solid #1e3050;
     text-align: center; white-space: nowrap;
 }
-table.mvp-table thead th.th-name { text-align: left; padding-left: 10px; }
+table.mvp-table thead th.th-name { text-align: left; padding-left: 8px; }
 table.mvp-table tbody td {
-    border: 1px solid #121d2c; padding: 5px 7px;
+    border: 1px solid #121d2c; padding: 5px 3px;
     background: #0b111c; font-size: 0.82em;
     text-align: center; vertical-align: middle;
 }
 table.mvp-table tbody tr:nth-child(even) td { background: #0c1320; }
 table.mvp-table tbody tr:hover td { background: #101e30 !important; }
-table.mvp-table td.td-name { text-align: left; padding-left: 10px; }
-table.mvp-table td.td-rank { color: #888; font-size: 0.75em; width: 28px; }
+table.mvp-table td.td-name { text-align: left; padding-left: 8px; }
+table.mvp-table td.td-rank { color: #888; font-size: 0.75em; width: 22px; }
 table.mvp-table td.td-n { font-weight: 700; color: #ff4655; }
 table.mvp-table td.td-g { color: #aaa; }
 table.mvp-table td.zero { color: #2a3a50; }
@@ -403,7 +403,7 @@ loadAll();
 setInterval(loadAll, 30000);
 
 // ─── MVP ──────────────────────────────────────────────────────────────────────
-const SEASON_START = 1761004800; // 2026-10-20 00:00:00 UTC
+const SEASON_START = 1792454400; // 2026-10-20 00:00:00 UTC (nomes per al M.V.P.; Awards usa tot l'historic)
 
 function buildMVP(data) {
     const notifs = (data.notificaciones || []).filter(n => (n.timestamp || 0) >= SEASON_START);
@@ -534,8 +534,9 @@ function getMonthKey(ts) {
 }
 
 function buildAwards(data) {
-    const notifs = (data.notificaciones || []).filter(n => (n.timestamp || 0) >= SEASON_START);
-    const notifsF = (data.notificaciones_franchise || []).filter(n => (n.timestamp || 0) >= SEASON_START);
+    // Awards: tot l'historic (inclou la temporada passada); el filtre SEASON_START nomes s'aplica al M.V.P.
+    const notifs = data.notificaciones || [];
+    const notifsF = data.notificaciones_franchise || [];
 
     // For Awards, we use FRANCHISE notifs (have team → conference)
     // and GLOBAL pts notifs (no team, but we can infer from tablas_teams)
