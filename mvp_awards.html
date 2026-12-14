@@ -18,7 +18,7 @@ body { font-family: 'Roboto', sans-serif; background: #0f0f1b; color: #e0e0e0; m
     position: sticky; top: 0; z-index: 100;
 }
 .tabs-row {
-    position: sticky; top: 48px; z-index: 90;
+    position: sticky; top: var(--topbar-h, 52px); z-index: 90;
     background: #0a0a16;
 }
 .topbar-title {
@@ -70,9 +70,9 @@ body { font-family: 'Roboto', sans-serif; background: #0f0f1b; color: #e0e0e0; m
 }
 .mvp-section-label:first-child { margin-top: 0; }
 
-.mvp-table-wrap { overflow-x: auto; border-radius: 8px; box-shadow: 0 4px 20px #000a; }
+.mvp-table-wrap { border-radius: 8px; box-shadow: 0 4px 20px #000a; }
 table.mvp-table {
-    border-collapse: collapse; width: 100%; min-width: 420px;
+    border-collapse: collapse; width: 100%;
 }
 table.mvp-table thead th {
     background: #0d1b2e; color: #f0b429;
@@ -81,7 +81,7 @@ table.mvp-table thead th {
     border-bottom: 2px solid #1e3050;
     text-align: center; white-space: nowrap;
 }
-table.mvp-table thead th.th-name { text-align: left; padding-left: 10px; min-width: 140px; }
+table.mvp-table thead th.th-name { text-align: left; padding-left: 10px; }
 table.mvp-table tbody td {
     border: 1px solid #121d2c; padding: 5px 7px;
     background: #0b111c; font-size: 0.82em;
@@ -275,25 +275,22 @@ td.td-g { color: #aaa; vertical-align: middle; }
 const REPO_OWNER = 'TopDataNBA1';
 const REPO_NAME  = 'nbapp';
 const BRANCH     = 'main';
-const CONTENTS_API = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/`;
 const RAW_BASE   = `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${BRANCH}/`;
 const PHOTOS_BASE = RAW_BASE + 'photos/';
 
-// data.json via Contents API (sense caché); historics via raw (canvien poc)
+// Tot via raw.githubusercontent (sense limit de peticions; la API donava 403)
 function fetchJson(file) {
-    const isLive = /^data(_playoffs|_finals)?\.json$/.test(file);
-    const url = isLive
-        ? CONTENTS_API + file
-        : RAW_BASE + file + '?t=' + Date.now();
-    const opts = isLive ? { headers: { Accept: 'application/vnd.github.raw+json' }, cache: 'no-store' } : {};
-    return fetch(url, opts).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+    return fetch(RAW_BASE + file + '?t=' + Date.now(), { cache: 'no-store' })
+        .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
 }
 
 // ── Sticky thead top dinàmic ──────────────────────────────────────────────────
 function updateStickyTop() {
     const topbar  = document.querySelector('.topbar');
     const tabsRow = document.querySelector('.tabs-row');
-    const h = (topbar ? topbar.offsetHeight : 48) + (tabsRow ? tabsRow.offsetHeight : 45);
+    const tb = topbar ? topbar.offsetHeight : 52;
+    const h = tb + (tabsRow ? tabsRow.offsetHeight : 45);
+    document.documentElement.style.setProperty('--topbar-h', tb + 'px');
     document.documentElement.style.setProperty('--thead-top', h + 'px');
 }
 // Executar immediatament, en load, i 500ms després (quan les fonts de Google ja han carregat)
@@ -370,23 +367,40 @@ function switchTab(tab) {
 }
 
 // ─── MAIN ─────────────────────────────────────────────────────────────────────
-Promise.all([
-    fetchJson('notificaciones_historicas.json'),
-    fetchJson('data.json')
-]).then(([hist, data]) => {
-    // Merge: use full history for notifications, data.json for tables/lookup
-    const merged = {
-        notificaciones: hist.global || [],
-        notificaciones_franchise: hist.franchise || [],
-        tablas: data.tablas,
-        tablas_teams: data.tablas_teams
-    };
-    buildMVP(merged);
-    buildAwards(merged);
-}).catch(err => {
-    document.getElementById('mvp-loading').innerHTML = '<div class="error">Error loading data</div>';
-    document.getElementById('awards-loading').innerHTML = '<div class="error">Error loading data</div>';
-});
+let loadedOnce = false;
+function loadAll() {
+    return Promise.all([
+        fetchJson('notificaciones_historicas.json'),
+        fetchJson('data.json')
+    ]).then(([hist, data]) => {
+        const merged = {
+            notificaciones: hist.global || [],
+            notificaciones_franchise: hist.franchise || [],
+            tablas: data.tablas,
+            tablas_teams: data.tablas_teams
+        };
+        // conservar subpestanya d'Awards activa i posicio de scroll
+        const activeInner = document.querySelector('.awards-tab-btn.active');
+        const innerIdx = activeInner ? [...document.querySelectorAll('.awards-tab-btn')].indexOf(activeInner) : 0;
+        const y = window.scrollY;
+        buildMVP(merged);
+        buildAwards(merged);
+        if (innerIdx > 0) {
+            const btns = document.querySelectorAll('.awards-tab-btn');
+            if (btns[innerIdx]) btns[innerIdx].click();
+        }
+        window.scrollTo(0, y);
+        loadedOnce = true;
+    }).catch(err => {
+        if (loadedOnce) return; // si ja hi ha dades, es mantenen les anteriors
+        const a = document.getElementById('mvp-loading');
+        const b = document.getElementById('awards-loading');
+        if (a) a.innerHTML = '<div class="error">Error loading data</div>';
+        if (b) b.innerHTML = '<div class="error">Error loading data</div>';
+    });
+}
+loadAll();
+setInterval(loadAll, 30000);
 
 // ─── MVP ──────────────────────────────────────────────────────────────────────
 const SEASON_START = 1761004800; // 2026-10-20 00:00:00 UTC
@@ -673,7 +687,7 @@ function buildAwards(data) {
     container.appendChild(buildAwardsPeriods(weeks, weekPts, formatWeek, 'weekly'));
     container.appendChild(buildAwardsPeriods(months, monthPts, formatMonth, 'monthly'));
 
-    document.getElementById('awards-loading').remove();
+    const _al = document.getElementById('awards-loading'); if (_al) _al.remove();
     // Recalcular sticky top ara que el contingut ja és al DOM
     updateStickyTop();
 }
