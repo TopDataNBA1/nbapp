@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:24:20",
+    "ultima_actualizacion": "01:25:35",
     "jornada_inici": 1797138023,
     "tablas": {
         "pts": [
@@ -1137,9 +1137,9 @@
                 "Rank": 19,
                 "Nombre": "Jabari Smith Jr.",
                 "Stat": "REB",
-                "Hoy": 7,
-                "Total": 2268,
-                "Diff": "50",
+                "Hoy": 8,
+                "Total": 2269,
+                "Diff": "49",
                 "Antece": "Steve Francis",
                 "game_status": "playing"
             },
@@ -1291,7 +1291,7 @@
                 "Stat": "AST",
                 "Hoy": 0,
                 "Total": 1115,
-                "Diff": "93",
+                "Diff": "94",
                 "Antece": "Josh Giddey",
                 "game_status": "inactive"
             },
@@ -1752,13 +1752,13 @@
         ],
         "CHI": [
             {
-                "Rank": 22,
+                "Rank": 21,
                 "Nombre": "Josh Giddey",
                 "Stat": "AST",
-                "Hoy": 8,
-                "Total": 1192,
-                "Diff": "0",
-                "Antece": "Ben Gordon",
+                "Hoy": 9,
+                "Total": 1193,
+                "Diff": "61",
+                "Antece": "Jimmy Butler",
                 "game_status": "playing"
             },
             {
@@ -2620,15 +2620,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Wendell Carter Jr. today surpasses Bo Outlaw and is now ranked 16th in Magic history with 361 games.",
-            "foto": [
-                "collages/1795994239288354_collage_1795994239156400.png"
-            ],
-            "timestamp": 1795994239,
-            "team": "ORL",
-            "type": "franchise"
-        },
         {
             "texto": "Wendell Carter Jr. (1 steal today) has passed Markelle Fultz and is now ranked 23rd in Magic history with 248.",
             "foto": [
@@ -3519,9 +3510,18 @@
             "timestamp": 1797205572,
             "team": "CHI",
             "type": "franchise"
+        },
+        {
+            "texto": "Josh Giddey (9 assists today) has passed Ben Gordon and is now ranked 21st in Bulls history with 1,193.",
+            "foto": [
+                "collages/1797207935607517_collage_1797207935499565.png"
+            ],
+            "timestamp": 1797207935,
+            "team": "CHI",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3555,
-    "total_franchise_historicas": 1001,
-    "cache_buster": 1797207860
+    "total_franchise_historicas": 1002,
+    "cache_buster": 1797207935
 }
