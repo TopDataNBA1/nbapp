@@ -316,9 +316,17 @@ const CAT_MAP = [
     { re: /\bblock/i, cat: 'B' },
 ];
 
+// Treu els badges del principi: emojis (📢🔝💯), numeros en emoji (2️⃣5️⃣) i l'etiqueta "HOF🏛️"
+// perque el nom del jugador quede net ("Jalen Brunson", no "HOF🏛️ Jalen Brunson").
+function cleanNotif(texto) {
+    return texto
+        .replace(/^(?:[\u{1F000}-\u{1FFFF}\u2600-\u27FF\uFE0F\u20E3\u200D\s]|[0-9#*](?=\uFE0F?\u20E3)|HOF(?=[\s\u{1F000}-\u{1FFFF}]))+/u, '')
+        .trim();
+}
+
 function parseNotif(texto) {
     // Strip leading emojis/spaces
-    const clean = texto.replace(/^[\u{1F000}-\u{1FFFF}☀-⟿\s]+/u, '').trim();
+    const clean = cleanNotif(texto);
     const m = clean.match(/^(.+?)\s+\(\d+\s+([\w-]+)/);
     if (!m) return { name: null, cat: null };
     const name = m[1].trim();
@@ -407,7 +415,7 @@ setInterval(loadAll, 30000);
 //  - "X today surpasses A and B and now ranked 183rd all time with 977 games"
 //  - "X (1 game today) becomes the 156th player to reach 1,000"
 function parseNotifMvp(texto) {
-    const clean = texto.replace(/^[\u{1F000}-\u{1FFFF}☀-⟿\s]+/u, '').trim();
+    const clean = cleanNotif(texto);
     const mg = clean.match(/^(.+?)\s+today\s+surpasses\b.*\bgames?\b/i);
     if (mg) return { name: mg[1].trim(), cat: 'G' };
     const r = parseNotif(texto);
