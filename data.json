@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:17:42",
+    "ultima_actualizacion": "04:18:51",
     "jornada_inici": 1797294101,
     "tablas": {
         "pts": [
@@ -405,9 +405,9 @@
                 "Rank": 165,
                 "Nombre": "Steven Adams",
                 "Team": "HOU",
-                "Hoy": 9,
-                "Total": 6440,
-                "Diff": "25",
+                "Hoy": 10,
+                "Total": 6441,
+                "Diff": "24",
                 "Antece": "Mickey Johnson",
                 "Nota": "",
                 "game_status": "playing"
@@ -1034,25 +1034,25 @@
             },
             {
                 "Rank": 120,
+                "Nombre": "Mikal Bridges",
+                "Team": "NYK",
+                "Hoy": 6,
+                "Total": 1173,
+                "Diff": "5",
+                "Antece": "Deron Williams",
+                "Nota": "",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 121,
                 "Nombre": "Anfernee Simons",
                 "Team": "PHI",
                 "Hoy": 2,
                 "Total": 1172,
-                "Diff": "6",
-                "Antece": "Deron Williams",
-                "Nota": "",
+                "Diff": "1",
+                "Antece": "Mikal Bridges",
+                "Nota": "A tiro de 1",
                 "game_status": "finished"
-            },
-            {
-                "Rank": 122,
-                "Nombre": "Mikal Bridges",
-                "Team": "NYK",
-                "Hoy": 5,
-                "Total": 1172,
-                "Diff": "",
-                "Antece": "Kirk Hinrich",
-                "Nota": "Mismo total",
-                "game_status": "playing"
             },
             {
                 "Rank": 125,
@@ -3120,9 +3120,9 @@
                 "Rank": 17,
                 "Nombre": "Mikal Bridges",
                 "Stat": "3PM",
-                "Hoy": 5,
-                "Total": 359,
-                "Diff": "26",
+                "Hoy": 6,
+                "Total": 360,
+                "Diff": "25",
                 "Antece": "Latrell Sprewell",
                 "game_status": "playing"
             },
@@ -4214,13 +4214,6 @@
     },
     "notificaciones": [
         {
-            "texto": "Desmond Bane (1 three-pointer today) has passed George Hill and is now ranked 166th all-time with 1,067.",
-            "foto": [
-                "collages/1797122885421191_collage_1797122885276242.png"
-            ],
-            "timestamp": 1797122885
-        },
-        {
             "texto": "📢🔝💯 Trae Young (2 three-pointers today) has passed Kawhi Leonard and is now ranked 74th all-time with 1,364.",
             "foto": [
                 "collages/1797122954393211_collage_1797122954272251.png"
@@ -4912,6 +4905,13 @@
                 "collages/1797304583429749_collage_1797304583346901.png"
             ],
             "timestamp": 1797304583
+        },
+        {
+            "texto": "Mikal Bridges (6 three-pointers today) has passed Anfernee Simons and Kirk Hinrich and is now ranked 120th all-time with 1,173.",
+            "foto": [
+                "collages/1797304731438300_collage_1797304731358714.png"
+            ],
+            "timestamp": 1797304731
         }
     ],
     "notificaciones_franchise": [
@@ -5816,7 +5816,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3609,
+    "total_notificaciones_historicas": 3610,
     "total_franchise_historicas": 1018,
-    "cache_buster": 1797304662
+    "cache_buster": 1797304731
 }
