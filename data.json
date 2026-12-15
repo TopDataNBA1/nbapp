@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:01:14",
+    "ultima_actualizacion": "04:02:33",
     "jornada_inici": 1797294101,
     "tablas": {
         "pts": [
@@ -350,9 +350,9 @@
                 "Rank": 74,
                 "Nombre": "Kevin Durant",
                 "Team": "HOU",
-                "Hoy": 5,
-                "Total": 8382,
-                "Diff": "27",
+                "Hoy": 6,
+                "Total": 8383,
+                "Diff": "26",
                 "Antece": "P.J. Brown",
                 "Nota": "",
                 "game_status": "playing"
@@ -361,8 +361,8 @@
                 "Rank": 75,
                 "Nombre": "Karl-Anthony Towns",
                 "Team": "NYK",
-                "Hoy": 6,
-                "Total": 8335,
+                "Hoy": 7,
+                "Total": 8336,
                 "Diff": "47",
                 "Antece": "Kevin Durant",
                 "Nota": "",
@@ -1044,7 +1044,18 @@
                 "game_status": "finished"
             },
             {
-                "Rank": 124,
+                "Rank": 123,
+                "Nombre": "Mikal Bridges",
+                "Team": "NYK",
+                "Hoy": 4,
+                "Total": 1171,
+                "Diff": "",
+                "Antece": "Ben Gordon",
+                "Nota": "Mismo total",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 125,
                 "Nombre": "Kyle Kuzma",
                 "Team": "MIL",
                 "Hoy": 0,
@@ -1053,17 +1064,6 @@
                 "Antece": "Reggie Jackson",
                 "Nota": "",
                 "game_status": "inactive"
-            },
-            {
-                "Rank": 125,
-                "Nombre": "Mikal Bridges",
-                "Team": "NYK",
-                "Hoy": 2,
-                "Total": 1169,
-                "Diff": "",
-                "Antece": "Kyle Kuzma",
-                "Nota": "Mismo total",
-                "game_status": "playing"
             },
             {
                 "Rank": 128,
@@ -1643,9 +1643,9 @@
                 "Rank": 230,
                 "Nombre": "Jalen Brunson",
                 "Team": "NYK",
-                "Hoy": 1,
-                "Total": 3103,
-                "Diff": "8",
+                "Hoy": 2,
+                "Total": 3104,
+                "Diff": "7",
                 "Antece": "Foots Walker",
                 "Nota": "",
                 "game_status": "playing"
@@ -3060,9 +3060,9 @@
                 "Rank": 25,
                 "Nombre": "Karl-Anthony Towns",
                 "Stat": "REB",
-                "Hoy": 6,
-                "Total": 2119,
-                "Diff": "90",
+                "Hoy": 7,
+                "Total": 2120,
+                "Diff": "89",
                 "Antece": "Josh Hart",
                 "game_status": "playing"
             },
@@ -3070,9 +3070,9 @@
                 "Rank": 14,
                 "Nombre": "Jalen Brunson",
                 "Stat": "AST",
-                "Hoy": 1,
-                "Total": 2069,
-                "Diff": "18",
+                "Hoy": 2,
+                "Total": 2070,
+                "Diff": "17",
                 "Antece": "Earl Monroe",
                 "game_status": "playing"
             },
@@ -3120,9 +3120,9 @@
                 "Rank": 17,
                 "Nombre": "Mikal Bridges",
                 "Stat": "3PM",
-                "Hoy": 2,
-                "Total": 356,
-                "Diff": "29",
+                "Hoy": 4,
+                "Total": 358,
+                "Diff": "27",
                 "Antece": "Latrell Sprewell",
                 "game_status": "playing"
             },
@@ -3790,7 +3790,7 @@
                 "Stat": "STL",
                 "Hoy": 1,
                 "Total": 474,
-                "Diff": "14",
+                "Diff": "15",
                 "Antece": "OG Anunoby",
                 "game_status": "finished"
             },
@@ -4213,13 +4213,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Trae Young (4 points today) has passed Kendall Gill and is now ranked 241st all-time with 12,915.",
-            "foto": [
-                "collages/1797121356934230_collage_1797121356812271.png"
-            ],
-            "timestamp": 1797121356
-        },
         {
             "texto": "Anthony Davis (1 steal today) has passed Tom Gugliotta and is now ranked 150th all-time with 1,080.",
             "foto": [
@@ -4912,6 +4905,13 @@
                 "collages/1797303516618918_collage_1797303516522393.png"
             ],
             "timestamp": 1797303516
+        },
+        {
+            "texto": "Mikal Bridges (4 three-pointers today) has passed Kyle Kuzma and is now ranked 123rd all-time with 1,171.",
+            "foto": [
+                "collages/1797303752976297_collage_1797303752856149.png"
+            ],
+            "timestamp": 1797303752
         }
     ],
     "notificaciones_franchise": [
@@ -5816,7 +5816,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3605,
+    "total_notificaciones_historicas": 3606,
     "total_franchise_historicas": 1017,
-    "cache_buster": 1797303674
+    "cache_buster": 1797303753
 }
