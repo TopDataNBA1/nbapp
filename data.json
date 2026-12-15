@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:13:07",
+    "ultima_actualizacion": "01:14:31",
     "jornada_inici": 1797138023,
     "tablas": {
         "pts": [
@@ -196,11 +196,11 @@
                 "Rank": 245,
                 "Nombre": "Joel Embiid",
                 "Team": "PHI",
-                "Hoy": 0,
-                "Total": 5453,
-                "Diff": "2",
+                "Hoy": 1,
+                "Total": 5454,
+                "Diff": "1",
                 "Antece": "Adrian Dantley",
-                "Nota": "",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             }
         ],
@@ -461,24 +461,24 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 163,
+                "Rank": 162,
+                "Nombre": "Desmond Bane",
+                "Team": "ORL",
+                "Hoy": 1,
+                "Total": 1071,
+                "Diff": "4",
+                "Antece": "Lindsey Hunter",
+                "Nota": "",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 164,
                 "Nombre": "Grayson Allen",
                 "Team": "CHA",
                 "Hoy": 0,
                 "Total": 1071,
                 "Diff": "",
                 "Antece": "Dillon Brooks",
-                "Nota": "Mismo total",
-                "game_status": "playing"
-            },
-            {
-                "Rank": 166,
-                "Nombre": "Desmond Bane",
-                "Team": "ORL",
-                "Hoy": 0,
-                "Total": 1070,
-                "Diff": "",
-                "Antece": "Derek Harper",
                 "Nota": "Mismo total",
                 "game_status": "playing"
             },
@@ -1059,9 +1059,9 @@
                 "Rank": 17,
                 "Nombre": "Wendell Carter Jr.",
                 "Stat": "PTS",
-                "Hoy": 3,
-                "Total": 4488,
-                "Diff": "12",
+                "Hoy": 5,
+                "Total": 4490,
+                "Diff": "10",
                 "Antece": "4500",
                 "game_status": "playing"
             },
@@ -1159,9 +1159,9 @@
                 "Rank": 15,
                 "Nombre": "Jalen Suggs",
                 "Stat": "AST",
-                "Hoy": 1,
-                "Total": 1077,
-                "Diff": "107",
+                "Hoy": 2,
+                "Total": 1078,
+                "Diff": "106",
                 "Antece": "D.J. Augustin",
                 "game_status": "playing"
             },
@@ -1381,9 +1381,9 @@
                 "Rank": 12,
                 "Nombre": "Tyrese Maxey",
                 "Stat": "PTS",
-                "Hoy": 0,
-                "Total": 8798,
-                "Diff": "202",
+                "Hoy": 2,
+                "Total": 8800,
+                "Diff": "200",
                 "Antece": "9000",
                 "game_status": "playing"
             },
@@ -1391,9 +1391,9 @@
                 "Rank": 8,
                 "Nombre": "Joel Embiid",
                 "Stat": "REB",
-                "Hoy": 0,
-                "Total": 5453,
-                "Diff": "47",
+                "Hoy": 1,
+                "Total": 5454,
+                "Diff": "46",
                 "Antece": "5500",
                 "game_status": "playing"
             },
@@ -1411,9 +1411,9 @@
                 "Rank": 15,
                 "Nombre": "Joel Embiid",
                 "Stat": "AST",
-                "Hoy": 0,
-                "Total": 1894,
-                "Diff": "71",
+                "Hoy": 1,
+                "Total": 1895,
+                "Diff": "70",
                 "Antece": "Andrew Toney",
                 "game_status": "playing"
             },
@@ -1471,9 +1471,9 @@
                 "Rank": 20,
                 "Nombre": "Joel Embiid",
                 "Stat": "G",
-                "Hoy": 0,
-                "Total": 509,
-                "Diff": "7",
+                "Hoy": 1,
+                "Total": 510,
+                "Diff": "6",
                 "Antece": "Thaddeus Young",
                 "game_status": "playing"
             }
@@ -1483,9 +1483,9 @@
                 "Rank": 6,
                 "Nombre": "Scottie Barnes",
                 "Stat": "PTS",
-                "Hoy": 2,
-                "Total": 6699,
-                "Diff": "301",
+                "Hoy": 4,
+                "Total": 6701,
+                "Diff": "299",
                 "Antece": "7000",
                 "game_status": "playing"
             },
@@ -1726,13 +1726,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Joel Embiid (12 points today) has passed Marques Johnson and is now ranked 210th all-time with 13,894.",
-            "foto": [
-                "collages/1796952501173742_collage_1796952501058644.png"
-            ],
-            "timestamp": 1796952501
-        },
         {
             "texto": "Joel Embiid (14 points today) has passed Bob Love and is now ranked 209th all-time with 13,896.",
             "foto": [
@@ -2425,6 +2418,13 @@
                 "collages/1797293586880057_collage_1797293586708119.png"
             ],
             "timestamp": 1797293586
+        },
+        {
+            "texto": "Desmond Bane (1 three-pointer today) has passed Al Horford and Derek Harper and is now ranked 162nd all-time with 1,071.",
+            "foto": [
+                "collages/1797293671025915_collage_1797293670928948.png"
+            ],
+            "timestamp": 1797293671
         }
     ],
     "notificaciones_franchise": [
@@ -3329,7 +3329,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3570,
+    "total_notificaciones_historicas": 3571,
     "total_franchise_historicas": 1008,
-    "cache_buster": 1797293587
+    "cache_buster": 1797293671
 }
