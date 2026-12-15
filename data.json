@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:04:54",
+    "ultima_actualizacion": "02:06:14",
     "jornada_inici": 1797294101,
     "tablas": {
         "pts": [
@@ -1313,11 +1313,11 @@
                 "Rank": 213,
                 "Nombre": "Julius Randle",
                 "Team": "BKN",
-                "Hoy": 0,
-                "Total": 3213,
-                "Diff": "2",
+                "Hoy": 1,
+                "Total": 3214,
+                "Diff": "1",
                 "Antece": "Tyus Jones",
-                "Nota": "",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
             {
@@ -1781,22 +1781,22 @@
         ],
         "CHA": [
             {
-                "Rank": 22,
+                "Rank": 21,
                 "Nombre": "Brandon Miller",
                 "Stat": "PTS",
-                "Hoy": 9,
-                "Total": 3574,
-                "Diff": "0",
-                "Antece": "Rex Chapman",
+                "Hoy": 12,
+                "Total": 3577,
+                "Diff": "151",
+                "Antece": "Nicolas Batum",
                 "game_status": "playing"
             },
             {
                 "Rank": 7,
                 "Nombre": "Brandon Miller",
                 "Stat": "3PM",
-                "Hoy": 1,
-                "Total": 552,
-                "Diff": "48",
+                "Hoy": 2,
+                "Total": 553,
+                "Diff": "47",
                 "Antece": "600",
                 "game_status": "playing"
             },
@@ -2912,9 +2912,9 @@
                 "Rank": 24,
                 "Nombre": "Jakob Poeltl",
                 "Stat": "PTS",
-                "Hoy": 2,
-                "Total": 3155,
-                "Diff": "88",
+                "Hoy": 4,
+                "Total": 3157,
+                "Diff": "86",
                 "Antece": "Serge Ibaka",
                 "game_status": "playing"
             },
@@ -2952,9 +2952,9 @@
                 "Rank": 12,
                 "Nombre": "Immanuel Quickley",
                 "Stat": "AST",
-                "Hoy": 1,
-                "Total": 1012,
-                "Diff": "103",
+                "Hoy": 2,
+                "Total": 1013,
+                "Diff": "102",
                 "Antece": "Chris Bosh",
                 "game_status": "playing"
             },
@@ -3954,15 +3954,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "Nikola Vučević (1 three-pointer today) becomes the 17th player to reach 400 three-pointers with Magic.",
-            "foto": [
-                "collages/1795999537109285_collage_1795999537038313.png"
-            ],
-            "timestamp": 1795999537,
-            "team": "ORL",
-            "type": "franchise_milestone"
-        },
-        {
             "texto": "📢HOF🏛️ Jabari Smith Jr. (2 rebounds today) has passed Charles Barkley and is now ranked 19th in Rockets history with 2,237.",
             "foto": [
                 "collages/1796086140716626_collage_1796086140602663.png"
@@ -4852,9 +4843,18 @@
             "timestamp": 1797296694,
             "team": "ORL",
             "type": "franchise"
+        },
+        {
+            "texto": "Brandon Miller (12 points today) has passed Rex Chapman and is now ranked 21st in Hornets history with 3,577.",
+            "foto": [
+                "collages/1797296774131946_collage_1797296774004329.png"
+            ],
+            "timestamp": 1797296774,
+            "team": "CHA",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3580,
-    "total_franchise_historicas": 1012,
-    "cache_buster": 1797296694
+    "total_franchise_historicas": 1013,
+    "cache_buster": 1797296774
 }
