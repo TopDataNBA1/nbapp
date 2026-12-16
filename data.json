@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:13:05",
+    "ultima_actualizacion": "04:14:06",
     "jornada_inici": 1797310849,
     "tablas": {
         "pts": [
@@ -29,9 +29,9 @@
                 "Rank": 136,
                 "Nombre": "Donovan Mitchell",
                 "Team": "CLE",
-                "Hoy": 17,
-                "Total": 15904,
-                "Diff": "44",
+                "Hoy": 19,
+                "Total": 15906,
+                "Diff": "42",
                 "Antece": "Pete Maravich",
                 "Nota": "",
                 "game_status": "playing"
@@ -273,13 +273,13 @@
     "tablas_teams": {
         "CLE": [
             {
-                "Rank": 10,
+                "Rank": 9,
                 "Nombre": "Donovan Mitchell",
                 "Stat": "PTS",
-                "Hoy": 17,
-                "Total": 7670,
-                "Diff": "1",
-                "Antece": "Darius Garland",
+                "Hoy": 19,
+                "Total": 7672,
+                "Diff": "328",
+                "Antece": "8000",
                 "game_status": "playing"
             },
             {
@@ -346,9 +346,9 @@
                 "Rank": 12,
                 "Nombre": "Donovan Mitchell",
                 "Stat": "STL",
-                "Hoy": 3,
-                "Total": 438,
-                "Diff": "30",
+                "Hoy": 4,
+                "Total": 439,
+                "Diff": "29",
                 "Antece": "Darius Garland",
                 "game_status": "playing"
             },
@@ -1270,15 +1270,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "📢🔝🔟 Scottie Barnes (5 points today) has passed Andrea Bargnani and is now ranked 6th in Raptors history with 6,582.",
-            "foto": [
-                "collages/1796176025442809_collage_1796176025348332.png"
-            ],
-            "timestamp": 1796176025,
-            "team": "TOR",
-            "type": "franchise"
-        },
-        {
             "texto": "OG Anunoby (1 three-pointer today) becomes the 15th player to reach 400 three-pointers with Knicks.",
             "foto": [
                 "collages/1796177456717211_collage_1796177456651232.png"
@@ -2168,9 +2159,18 @@
             "timestamp": 1797389111,
             "team": "CLE",
             "type": "franchise"
+        },
+        {
+            "texto": "📢🔝🔟 Donovan Mitchell (19 points today) has passed Darius Garland and is now ranked 9th in Cavaliers history with 7,672.",
+            "foto": [
+                "collages/1797390845864324_collage_1797390845770576.png"
+            ],
+            "timestamp": 1797390845,
+            "team": "CLE",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3619,
-    "total_franchise_historicas": 1021,
-    "cache_buster": 1797390785
+    "total_franchise_historicas": 1022,
+    "cache_buster": 1797390846
 }
