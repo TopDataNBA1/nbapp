@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:41:00",
+    "ultima_actualizacion": "02:42:02",
     "jornada_inici": 1797310849,
     "tablas": {
         "pts": [
@@ -210,14 +210,14 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 239,
+                "Rank": 238,
                 "Nombre": "Donovan Mitchell",
                 "Team": "CLE",
-                "Hoy": 4,
-                "Total": 3055,
-                "Diff": "",
-                "Antece": "Blake Griffin",
-                "Nota": "Mismo total",
+                "Hoy": 5,
+                "Total": 3056,
+                "Diff": "2",
+                "Antece": "Hakeem Olajuwon",
+                "Nota": "",
                 "game_status": "playing"
             }
         ],
@@ -316,9 +316,9 @@
                 "Rank": 12,
                 "Nombre": "Evan Mobley",
                 "Stat": "REB",
-                "Hoy": 3,
-                "Total": 3101,
-                "Diff": "399",
+                "Hoy": 4,
+                "Total": 3102,
+                "Diff": "398",
                 "Antece": "3500",
                 "game_status": "playing"
             },
@@ -326,9 +326,9 @@
                 "Rank": 15,
                 "Nombre": "Donovan Mitchell",
                 "Stat": "AST",
-                "Hoy": 4,
-                "Total": 1513,
-                "Diff": "36",
+                "Hoy": 5,
+                "Total": 1514,
+                "Diff": "35",
                 "Antece": "Jim Cleamons",
                 "game_status": "playing"
             },
@@ -567,13 +567,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "📢HOF🏛️ Bam Adebayo (1 rebound today) has passed Zelmo Beaty and is now ranked 201st all-time with 5,950.",
-            "foto": [
-                "collages/1797126193861281_collage_1797126193777930.png"
-            ],
-            "timestamp": 1797126193
-        },
         {
             "texto": "📢HOF🏛️ Andre Drummond today surpasses Antoine Carr, David Robinson and Erick Dampier and now ranked 167th all time with 988 games",
             "foto": [
@@ -1266,6 +1259,13 @@
                 "collages/1797384079348298_collage_1797384079254537.png"
             ],
             "timestamp": 1797384079
+        },
+        {
+            "texto": "Donovan Mitchell (5 assists today) has passed Blake Griffin and is now ranked 238th all-time with 3,056.",
+            "foto": [
+                "collages/1797385322119838_collage_1797385321989189.png"
+            ],
+            "timestamp": 1797385322
         }
     ],
     "notificaciones_franchise": [
@@ -2170,7 +2170,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3617,
+    "total_notificaciones_historicas": 3618,
     "total_franchise_historicas": 1019,
-    "cache_buster": 1797385260
+    "cache_buster": 1797385322
 }
