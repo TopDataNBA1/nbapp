@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:12:33",
+    "ultima_actualizacion": "04:13:44",
     "jornada_inici": 1797397204,
     "tablas": {
         "pts": [
@@ -139,9 +139,9 @@
                 "Rank": 113,
                 "Nombre": "Karl-Anthony Towns",
                 "Team": "NYK",
-                "Hoy": 13,
-                "Total": 16912,
-                "Diff": "48",
+                "Hoy": 16,
+                "Total": 16915,
+                "Diff": "45",
                 "Antece": "Bob Cousy",
                 "Nota": "",
                 "game_status": "playing"
@@ -194,11 +194,11 @@
                 "Rank": 139,
                 "Nombre": "Luka Dončić",
                 "Team": "LAL",
-                "Hoy": 27,
-                "Total": 15801,
-                "Diff": "1",
+                "Hoy": 28,
+                "Total": 15802,
+                "Diff": "",
                 "Antece": "Chauncey Billups",
-                "Nota": "A tiro de 1",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -207,7 +207,7 @@
                 "Team": "BKN",
                 "Hoy": 28,
                 "Total": 15779,
-                "Diff": "22",
+                "Diff": "23",
                 "Antece": "Luka Dončić",
                 "Nota": "",
                 "game_status": "finished"
@@ -1168,9 +1168,9 @@
                 "Rank": 93,
                 "Nombre": "Karl-Anthony Towns",
                 "Team": "NYK",
-                "Hoy": 0,
-                "Total": 1274,
-                "Diff": "9",
+                "Hoy": 1,
+                "Total": 1275,
+                "Diff": "8",
                 "Antece": "Mookie Blaylock",
                 "Nota": "",
                 "game_status": "playing"
@@ -3447,9 +3447,9 @@
                 "Rank": 15,
                 "Nombre": "Jalen Brunson",
                 "Stat": "PTS",
-                "Hoy": 16,
-                "Total": 8135,
-                "Diff": "123",
+                "Hoy": 18,
+                "Total": 8137,
+                "Diff": "121",
                 "Antece": "Gerald Wilkins",
                 "game_status": "playing"
             },
@@ -3547,9 +3547,9 @@
                 "Rank": 25,
                 "Nombre": "Karl-Anthony Towns",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 299,
-                "Diff": "1",
+                "Hoy": 1,
+                "Total": 300,
+                "Diff": "0",
                 "Antece": "Al Harrington",
                 "game_status": "playing"
             }
@@ -4809,9 +4809,9 @@
                 "Rank": 23,
                 "Nombre": "Cam Spencer",
                 "Stat": "AST",
-                "Hoy": 8,
-                "Total": 598,
-                "Diff": "25",
+                "Hoy": 9,
+                "Total": 599,
+                "Diff": "24",
                 "Antece": "Bryant Reeves",
                 "game_status": "playing"
             },
@@ -5626,15 +5626,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Daniel Gafford (1 block today) has passed Rolando Blackman and is now ranked 14th in Mavericks history with 259.",
-            "foto": [
-                "collages/1796260746424651_collage_1796260746325325.png"
-            ],
-            "timestamp": 1796260746,
-            "team": "DAL",
-            "type": "franchise"
-        },
         {
             "texto": "Michael Porter Jr. (1 three-pointer today) has passed Lucious Harris and is now ranked 24th in Nets history with 237.",
             "foto": [
@@ -6525,9 +6516,18 @@
             "timestamp": 1797476849,
             "team": "NOH",
             "type": "franchise"
+        },
+        {
+            "texto": "Karl-Anthony Towns (1 three-pointer today) becomes the 25th player to reach 300 three-pointers with Knicks.",
+            "foto": [
+                "collages/1797477223851793_collage_1797477223786416.png"
+            ],
+            "timestamp": 1797477223,
+            "team": "NYK",
+            "type": "franchise_milestone"
         }
     ],
     "total_notificaciones_historicas": 3692,
-    "total_franchise_historicas": 1034,
-    "cache_buster": 1797477153
+    "total_franchise_historicas": 1035,
+    "cache_buster": 1797477224
 }
