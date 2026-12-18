@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:16:24",
+    "ultima_actualizacion": "01:17:24",
     "jornada_inici": 1797483611,
     "tablas": {
         "pts": [
@@ -7,9 +7,9 @@
                 "Rank": 1,
                 "Nombre": "LeBron James",
                 "Team": "PHI",
-                "Hoy": 0,
-                "Total": 43808,
-                "Diff": "192",
+                "Hoy": 2,
+                "Total": 43810,
+                "Diff": "190",
                 "Antece": "44000",
                 "Nota": "",
                 "game_status": "playing"
@@ -73,9 +73,9 @@
                 "Rank": 227,
                 "Nombre": "Pascal Siakam",
                 "Team": "IND",
-                "Hoy": 0,
-                "Total": 13362,
-                "Diff": "21",
+                "Hoy": 2,
+                "Total": 13364,
+                "Diff": "19",
                 "Antece": "Rudy Tomjanovich",
                 "Nota": "",
                 "game_status": "playing"
@@ -415,9 +415,9 @@
                 "Rank": 1,
                 "Nombre": "LeBron James",
                 "Team": "PHI",
-                "Hoy": 0,
-                "Total": 1643,
-                "Diff": "57",
+                "Hoy": 1,
+                "Total": 1644,
+                "Diff": "56",
                 "Antece": "1700",
                 "Nota": "",
                 "game_status": "playing"
@@ -534,30 +534,30 @@
                 "Rank": 15,
                 "Nombre": "Joel Embiid",
                 "Stat": "AST",
-                "Hoy": 0,
-                "Total": 1898,
-                "Diff": "67",
+                "Hoy": 1,
+                "Total": 1899,
+                "Diff": "66",
                 "Antece": "Andrew Toney",
                 "game_status": "playing"
             },
             {
                 "Rank": 17,
-                "Nombre": "Tyrese Maxey",
+                "Nombre": "Joel Embiid",
                 "Stat": "STL",
-                "Hoy": 0,
-                "Total": 452,
-                "Diff": "12",
+                "Hoy": 1,
+                "Total": 453,
+                "Diff": "11",
                 "Antece": "Ben Simmons",
                 "game_status": "playing"
             },
             {
                 "Rank": 18,
-                "Nombre": "Joel Embiid",
+                "Nombre": "Tyrese Maxey",
                 "Stat": "STL",
                 "Hoy": 0,
                 "Total": 452,
-                "Diff": "0",
-                "Antece": "Tyrese Maxey",
+                "Diff": "1",
+                "Antece": "Joel Embiid",
                 "game_status": "playing"
             },
             {
@@ -594,9 +594,9 @@
                 "Rank": 20,
                 "Nombre": "Joel Embiid",
                 "Stat": "G",
-                "Hoy": 0,
-                "Total": 510,
-                "Diff": "6",
+                "Hoy": 1,
+                "Total": 511,
+                "Diff": "5",
                 "Antece": "Thaddeus Young",
                 "game_status": "playing"
             }
@@ -1530,15 +1530,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "📢🔝🔟 Zion Williamson (6 points today) has passed Brandon Ingram and is now ranked 5th in Pelicans history with 7,018.",
-            "foto": [
-                "collages/1796261862686590_collage_1796261862585805.png"
-            ],
-            "timestamp": 1796261862,
-            "team": "NOH",
-            "type": "franchise"
-        },
-        {
             "texto": "Saddiq Bey (2 three-pointers today) has passed James Posey and is now ranked 24th in Pelicans history with 198.",
             "foto": [
                 "collages/1796263519469890_collage_1796263519365938.png"
@@ -2428,9 +2419,18 @@
             "timestamp": 1797478319,
             "team": "MIN",
             "type": "franchise"
+        },
+        {
+            "texto": "Joel Embiid (1 steal today) has passed Tyrese Maxey and is now ranked 17th in 76ers history with 453.",
+            "foto": [
+                "collages/1797553044673987_collage_1797553044565018.png"
+            ],
+            "timestamp": 1797553044,
+            "team": "PHI",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3698,
-    "total_franchise_historicas": 1036,
-    "cache_buster": 1797552984
+    "total_franchise_historicas": 1037,
+    "cache_buster": 1797553044
 }
