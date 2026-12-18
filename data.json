@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:32:03",
+    "ultima_actualizacion": "04:33:15",
     "jornada_inici": 1797483611,
     "tablas": {
         "pts": [
@@ -51,9 +51,9 @@
                 "Rank": 75,
                 "Nombre": "Nikola Jokić",
                 "Team": "DEN",
-                "Hoy": 22,
-                "Total": 18609,
-                "Diff": "171",
+                "Hoy": 24,
+                "Total": 18611,
+                "Diff": "169",
                 "Antece": "Devin Booker",
                 "Nota": "",
                 "game_status": "playing"
@@ -395,14 +395,14 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 237,
+                "Rank": 235,
                 "Nombre": "Nickeil Alexander-Walker",
                 "Team": "ATL",
-                "Hoy": 3,
-                "Total": 892,
-                "Diff": "",
-                "Antece": "Landry Shamet",
-                "Nota": "Mismo total",
+                "Hoy": 4,
+                "Total": 893,
+                "Diff": "6",
+                "Antece": "Luguentz Dort",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -725,9 +725,9 @@
                 "Rank": 2,
                 "Nombre": "Nikola Jokić",
                 "Stat": "PTS",
-                "Hoy": 22,
-                "Total": 18609,
-                "Diff": "391",
+                "Hoy": 24,
+                "Total": 18611,
+                "Diff": "389",
                 "Antece": "19000",
                 "game_status": "playing"
             },
@@ -1111,9 +1111,9 @@
                 "Rank": 23,
                 "Nombre": "Onyeka Okongwu",
                 "Stat": "REB",
-                "Hoy": 7,
-                "Total": 2824,
-                "Diff": "79",
+                "Hoy": 8,
+                "Total": 2825,
+                "Diff": "78",
                 "Antece": "John Collins",
                 "game_status": "playing"
             },
@@ -1141,20 +1141,20 @@
                 "Rank": 10,
                 "Nombre": "Onyeka Okongwu",
                 "Stat": "BLK",
-                "Hoy": 2,
-                "Total": 431,
-                "Diff": "5",
+                "Hoy": 3,
+                "Total": 432,
+                "Diff": "4",
                 "Antece": "Theo Ratliff",
                 "game_status": "playing"
             },
             {
-                "Rank": 17,
+                "Rank": 16,
                 "Nombre": "Nickeil Alexander-Walker",
                 "Stat": "3PM",
-                "Hoy": 3,
-                "Total": 332,
-                "Diff": "0",
-                "Antece": "Taurean Prince",
+                "Hoy": 4,
+                "Total": 333,
+                "Diff": "1",
+                "Antece": "Dejounte Murray",
                 "game_status": "playing"
             },
             {
@@ -1282,13 +1282,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Daniel Gafford (2 blocks today) has passed Jim McIlvaine and is now ranked 195th all-time with 692.",
-            "foto": [
-                "collages/1797304047821611_collage_1797304047729838.png"
-            ],
-            "timestamp": 1797304047
-        },
         {
             "texto": "Mikal Bridges (5 three-pointers today) has passed Ben Gordon and Reggie Jackson and is now ranked 122nd all-time with 1,172.",
             "foto": [
@@ -1981,18 +1974,16 @@
                 "collages/1797564240096674_collage_1797564239998702.png"
             ],
             "timestamp": 1797564240
+        },
+        {
+            "texto": "Nickeil Alexander-Walker (4 three-pointers today) has passed Landry Shamet and is now ranked 235th all-time with 893.",
+            "foto": [
+                "collages/1797564794973081_collage_1797564794872983.png"
+            ],
+            "timestamp": 1797564794
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Scoot Henderson (3 three-pointers today) has passed Isaiah Rider and is now ranked 22nd in Trail Blazers history with 277.",
-            "foto": [
-                "collages/1796356778028826_collage_1796356777916420.png"
-            ],
-            "timestamp": 1796356778,
-            "team": "POR",
-            "type": "franchise"
-        },
         {
             "texto": "Donovan Clingan (1 block today) has passed Travis Outlaw and is now ranked 21st in Trail Blazers history with 289.",
             "foto": [
@@ -2883,9 +2874,18 @@
             "timestamp": 1797563221,
             "team": "ATL",
             "type": "franchise"
+        },
+        {
+            "texto": "Nickeil Alexander-Walker (4 three-pointers today) has passed Taurean Prince and is now ranked 16th in Hawks history with 333.",
+            "foto": [
+                "collages/1797564795181296_collage_1797564795083173.png"
+            ],
+            "timestamp": 1797564795,
+            "team": "ATL",
+            "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3706,
-    "total_franchise_historicas": 1039,
-    "cache_buster": 1797564723
+    "total_notificaciones_historicas": 3707,
+    "total_franchise_historicas": 1040,
+    "cache_buster": 1797564795
 }
