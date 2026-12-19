@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "03:17:21",
+    "ultima_actualizacion": "03:18:42",
     "jornada_inici": 1797639085,
     "tablas": {
         "pts": [
@@ -172,9 +172,9 @@
                 "Rank": 135,
                 "Nombre": "Donovan Mitchell",
                 "Team": "CLE",
-                "Hoy": 20,
-                "Total": 15948,
-                "Diff": "32",
+                "Hoy": 22,
+                "Total": 15950,
+                "Diff": "30",
                 "Antece": "Kiki Vandeweghe",
                 "Nota": "",
                 "game_status": "playing"
@@ -1190,9 +1190,9 @@
                 "Rank": 130,
                 "Nombre": "Kevin Huerter",
                 "Team": "DET",
-                "Hoy": 0,
-                "Total": 1155,
-                "Diff": "6",
+                "Hoy": 1,
+                "Total": 1156,
+                "Diff": "5",
                 "Antece": "Donte DiVincenzo",
                 "Nota": "",
                 "game_status": "playing"
@@ -1203,9 +1203,9 @@
                 "Team": "BKN",
                 "Hoy": 2,
                 "Total": 1154,
-                "Diff": "1",
+                "Diff": "2",
                 "Antece": "Kevin Huerter",
-                "Nota": "A tiro de 1",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -1588,9 +1588,9 @@
                 "Rank": 74,
                 "Nombre": "Trae Young",
                 "Team": "WAS",
-                "Hoy": 9,
-                "Total": 5117,
-                "Diff": "30",
+                "Hoy": 10,
+                "Total": 5118,
+                "Diff": "29",
                 "Antece": "Andre Iguodala",
                 "Nota": "",
                 "game_status": "playing"
@@ -2289,9 +2289,9 @@
                 "Rank": 9,
                 "Nombre": "Donovan Mitchell",
                 "Stat": "PTS",
-                "Hoy": 20,
-                "Total": 7714,
-                "Diff": "286",
+                "Hoy": 22,
+                "Total": 7716,
+                "Diff": "284",
                 "Antece": "8000",
                 "game_status": "playing"
             },
@@ -3273,9 +3273,9 @@
                 "Rank": 15,
                 "Nombre": "Jalen Brunson",
                 "Stat": "PTS",
-                "Hoy": 22,
-                "Total": 8166,
-                "Diff": "92",
+                "Hoy": 23,
+                "Total": 8167,
+                "Diff": "91",
                 "Antece": "Gerald Wilkins",
                 "game_status": "playing"
             },
@@ -3714,13 +3714,13 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 25,
+                "Rank": 24,
                 "Nombre": "Anthony Black",
                 "Stat": "STL",
-                "Hoy": 2,
-                "Total": 247,
-                "Diff": "0",
-                "Antece": "Markelle Fultz",
+                "Hoy": 3,
+                "Total": 248,
+                "Diff": "3",
+                "Antece": "Jerry Reynolds",
                 "game_status": "playing"
             },
             {
@@ -4193,9 +4193,9 @@
                 "Rank": 14,
                 "Nombre": "Jamal Shead",
                 "Stat": "AST",
-                "Hoy": 7,
-                "Total": 922,
-                "Diff": "43",
+                "Hoy": 8,
+                "Total": 923,
+                "Diff": "42",
                 "Antece": "Morris Peterson",
                 "game_status": "playing"
             },
@@ -4658,13 +4658,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Julius Randle (11 points today) has passed Detlef Schrempf and is now ranked 140th all-time with 15,762.",
-            "foto": [
-                "collages/1797470116684785_collage_1797470116574965.png"
-            ],
-            "timestamp": 1797470116
-        },
         {
             "texto": "Victor Wembanyama (3 blocks today) has passed Clemon Johnson and is now ranked 187th all-time with 718.",
             "foto": [
@@ -5357,18 +5350,16 @@
                 "collages/1797646641427171_collage_1797646641187251.png"
             ],
             "timestamp": 1797646641
+        },
+        {
+            "texto": "📢HOF🏛️ Donovan Mitchell (22 points today) has passed Pete Maravich and is now ranked 135th all-time with 15,950.",
+            "foto": [
+                "collages/1797646721794121_collage_1797646721664087.png"
+            ],
+            "timestamp": 1797646721
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Derrick White (1 block today) has passed Tony Battie and is now ranked 12th in Celtics history with 370.",
-            "foto": [
-                "collages/1796522806885496_collage_1796522806776131.png"
-            ],
-            "timestamp": 1796522806,
-            "team": "BOS",
-            "type": "franchise"
-        },
         {
             "texto": "Cam Spencer (3 three-pointers today) has passed GG Jackson II and is now ranked 20th in Grizzlies history with 212.",
             "foto": [
@@ -6259,9 +6250,18 @@
             "timestamp": 1797646105,
             "team": "BOS",
             "type": "franchise_milestone"
+        },
+        {
+            "texto": "Anthony Black (3 steals today) has passed Markelle Fultz and is now ranked 24th in Magic history with 248.",
+            "foto": [
+                "collages/1797646722131389_collage_1797646722036420.png"
+            ],
+            "timestamp": 1797646722,
+            "team": "ORL",
+            "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3749,
-    "total_franchise_historicas": 1050,
-    "cache_buster": 1797646641
+    "total_notificaciones_historicas": 3750,
+    "total_franchise_historicas": 1051,
+    "cache_buster": 1797646722
 }
