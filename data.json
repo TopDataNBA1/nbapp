@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:04:46",
+    "ultima_actualizacion": "04:05:57",
     "jornada_inici": 1797639085,
     "tablas": {
         "pts": [
@@ -191,14 +191,14 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 140,
+                "Rank": 139,
                 "Nombre": "Julius Randle",
                 "Team": "BKN",
-                "Hoy": 22,
-                "Total": 15801,
-                "Diff": "1",
-                "Antece": "Chauncey Billups",
-                "Nota": "A tiro de 1",
+                "Hoy": 24,
+                "Total": 15803,
+                "Diff": "37",
+                "Antece": "Jack Twyman",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -482,9 +482,9 @@
                 "Rank": 173,
                 "Nombre": "Tobias Harris",
                 "Team": "SAS",
-                "Hoy": 9,
-                "Total": 6311,
-                "Diff": "4",
+                "Hoy": 10,
+                "Total": 6312,
+                "Diff": "3",
                 "Antece": "Zaza Pachulia",
                 "Nota": "",
                 "game_status": "playing"
@@ -735,24 +735,24 @@
             },
             {
                 "Rank": 182,
-                "Nombre": "Victor Wembanyama",
-                "Team": "SAS",
-                "Hoy": 4,
-                "Total": 727,
-                "Diff": "2",
+                "Nombre": "Steven Adams",
+                "Team": "HOU",
+                "Hoy": 0,
+                "Total": 726,
+                "Diff": "3",
                 "Antece": "Ron Harper",
                 "Nota": "",
                 "game_status": "playing"
             },
             {
                 "Rank": 183,
-                "Nombre": "Steven Adams",
-                "Team": "HOU",
-                "Hoy": 0,
+                "Nombre": "Victor Wembanyama",
+                "Team": "SAS",
+                "Hoy": 3,
                 "Total": 726,
-                "Diff": "1",
-                "Antece": "Victor Wembanyama",
-                "Nota": "A tiro de 1",
+                "Diff": "",
+                "Antece": "Steven Adams",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -3091,9 +3091,9 @@
                 "Rank": 5,
                 "Nombre": "Zion Williamson",
                 "Stat": "PTS",
-                "Hoy": 16,
-                "Total": 7181,
-                "Diff": "140",
+                "Hoy": 18,
+                "Total": 7183,
+                "Diff": "138",
                 "Antece": "Jrue Holiday",
                 "game_status": "playing"
             },
@@ -3417,7 +3417,7 @@
                 "Stat": "AST",
                 "Hoy": 0,
                 "Total": 1115,
-                "Diff": "93",
+                "Diff": "94",
                 "Antece": "Josh Giddey",
                 "game_status": "inactive"
             },
@@ -4041,9 +4041,9 @@
                 "Rank": 5,
                 "Nombre": "Victor Wembanyama",
                 "Stat": "BLK",
-                "Hoy": 4,
-                "Total": 727,
-                "Diff": "69",
+                "Hoy": 3,
+                "Total": 726,
+                "Diff": "70",
                 "Antece": "Billy Paultz",
                 "game_status": "playing"
             },
@@ -4449,9 +4449,9 @@
                 "Rank": 21,
                 "Nombre": "Josh Giddey",
                 "Stat": "AST",
-                "Hoy": 8,
-                "Total": 1216,
-                "Diff": "38",
+                "Hoy": 9,
+                "Total": 1217,
+                "Diff": "37",
                 "Antece": "Jimmy Butler",
                 "game_status": "playing"
             },
@@ -4521,9 +4521,9 @@
                 "Rank": 5,
                 "Nombre": "Austin Reaves",
                 "Stat": "3PM",
-                "Hoy": 4,
-                "Total": 663,
-                "Diff": "37",
+                "Hoy": 5,
+                "Total": 664,
+                "Diff": "36",
                 "Antece": "700",
                 "game_status": "playing"
             },
@@ -4658,13 +4658,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Shai Gilgeous-Alexander (6 points today) has passed Eric Gordon and is now ranked 196th all-time with 14,169.",
-            "foto": [
-                "collages/1797471122419305_collage_1797471122324391.png"
-            ],
-            "timestamp": 1797471122
-        },
         {
             "texto": "Miles Bridges (3 three-pointers today) has passed Darrell Armstrong and is now ranked 224th all-time with 924.",
             "foto": [
@@ -5357,6 +5350,13 @@
                 "collages/1797649405154591_collage_1797649405061640.png"
             ],
             "timestamp": 1797649405
+        },
+        {
+            "texto": "📢HOF🏛️ Julius Randle (24 points today) has passed Chauncey Billups and is now ranked 139th all-time with 15,803.",
+            "foto": [
+                "collages/1797649557214221_collage_1797649557108260.png"
+            ],
+            "timestamp": 1797649557
         }
     ],
     "notificaciones_franchise": [
@@ -6261,7 +6261,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3758,
+    "total_notificaciones_historicas": 3759,
     "total_franchise_historicas": 1053,
-    "cache_buster": 1797649486
+    "cache_buster": 1797649557
 }
