@@ -1262,9 +1262,23 @@
                         const cuando = n.timestamp ? timeAgo(n.timestamp) : "";
                         const team = n.team || "";
 
-                        // Teams moves sin fotos por ahora
+                        const fotosRaw = Array.isArray(n.foto) ? n.foto : (n.foto ? [n.foto] : []);
+                        const fotos = fotosRaw.filter(Boolean).map(f => !f.startsWith('http') ? RAW_BASE + f : f);
+
+                        let collageHtml = '';
+                        if (fotos.length === 1) {
+                            collageHtml = `<div class="collage c1"><img src="${fotos[0]}" onerror="this.parentNode.style.display='none'" /></div>`;
+                        } else if (fotos.length === 2) {
+                            collageHtml = `<div class="collage c2"><img src="${fotos[0]}" /><img src="${fotos[1]}" /></div>`;
+                        } else if (fotos.length === 3) {
+                            collageHtml = `<div class="collage c3"><div class="left"><img src="${fotos[0]}" /></div><div class="right"><img src="${fotos[1]}" /><img src="${fotos[2]}" /></div></div>`;
+                        } else if (fotos.length >= 4) {
+                            collageHtml = `<div class="collage c4">${fotos.slice(0,4).map(f=>`<img src="${f}" />`).join('')}</div>`;
+                        }
+
                         return `
                             <div class="move-item">
+                                ${collageHtml}
                                 <div class="move-text">${texto} <span class="move-time">(${cuando})</span> ${makeFooterTeams(texto, cuando, n.timestamp, team)}</div>
                             </div>`;
                     }).join('');
