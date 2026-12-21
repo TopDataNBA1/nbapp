@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:18:55",
+    "ultima_actualizacion": "02:20:14",
     "jornada_inici": 1797797511,
     "tablas": {
         "pts": [
@@ -40,9 +40,9 @@
                 "Rank": 38,
                 "Nombre": "Giannis Antetokounmpo",
                 "Team": "MIA",
-                "Hoy": 30,
-                "Total": 22244,
-                "Diff": "730",
+                "Hoy": 31,
+                "Total": 22245,
+                "Diff": "729",
                 "Antece": "Damian Lillard",
                 "Nota": "",
                 "game_status": "playing"
@@ -139,11 +139,11 @@
                 "Rank": 135,
                 "Nombre": "Donovan Mitchell",
                 "Team": "CLE",
-                "Hoy": 22,
-                "Total": 15976,
-                "Diff": "4",
+                "Hoy": 25,
+                "Total": 15979,
+                "Diff": "1",
                 "Antece": "Kiki Vandeweghe",
-                "Nota": "",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
             {
@@ -391,13 +391,13 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 197,
+                "Rank": 196,
                 "Nombre": "Bam Adebayo",
                 "Team": "MIA",
-                "Hoy": 12,
-                "Total": 5997,
+                "Hoy": 13,
+                "Total": 5998,
                 "Diff": "1",
-                "Antece": "Hot Rod Williams",
+                "Antece": "Joe Graboski",
                 "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
@@ -739,9 +739,9 @@
                 "Rank": 27,
                 "Nombre": "Donovan Mitchell",
                 "Team": "CLE",
-                "Hoy": 3,
-                "Total": 1914,
-                "Diff": "14",
+                "Hoy": 4,
+                "Total": 1915,
+                "Diff": "13",
                 "Antece": "Kyrie Irving",
                 "Nota": "",
                 "game_status": "playing"
@@ -1181,9 +1181,9 @@
                 "Rank": 11,
                 "Nombre": "James Harden",
                 "Team": "CLE",
-                "Hoy": 5,
-                "Total": 9047,
-                "Diff": "14",
+                "Hoy": 6,
+                "Total": 9048,
+                "Diff": "13",
                 "Antece": "Isiah Thomas",
                 "Nota": "",
                 "game_status": "playing"
@@ -1672,9 +1672,9 @@
                 "Rank": 12,
                 "Nombre": "Jayson Tatum",
                 "Stat": "REB",
-                "Hoy": 2,
-                "Total": 4633,
-                "Diff": "148",
+                "Hoy": 3,
+                "Total": 4634,
+                "Diff": "147",
                 "Antece": "Bob Cousy",
                 "game_status": "playing"
             },
@@ -1784,9 +1784,9 @@
                 "Rank": 9,
                 "Nombre": "Donovan Mitchell",
                 "Stat": "PTS",
-                "Hoy": 22,
-                "Total": 7742,
-                "Diff": "258",
+                "Hoy": 25,
+                "Total": 7745,
+                "Diff": "255",
                 "Antece": "8000",
                 "game_status": "playing"
             },
@@ -1881,13 +1881,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 4,
+                "Rank": 3,
                 "Nombre": "Donovan Mitchell",
                 "Stat": "3PM",
-                "Hoy": 3,
-                "Total": 956,
-                "Diff": "0",
-                "Antece": "Darius Garland",
+                "Hoy": 4,
+                "Total": 957,
+                "Diff": "43",
+                "Antece": "1000",
                 "game_status": "playing"
             },
             {
@@ -2322,9 +2322,9 @@
                 "Rank": 1,
                 "Nombre": "Bam Adebayo",
                 "Stat": "REB",
-                "Hoy": 12,
-                "Total": 5997,
-                "Diff": "3",
+                "Hoy": 13,
+                "Total": 5998,
+                "Diff": "2",
                 "Antece": "6000",
                 "game_status": "playing"
             },
@@ -4178,15 +4178,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "📢🔝3️⃣ Stephen Curry (9 three-pointers today) becomes the 1st player to reach 4,300 three-pointers with Warriors.",
-            "foto": [
-                "collages/1796700543708845_collage_1796700543640588.png"
-            ],
-            "timestamp": 1796700543,
-            "team": "GSW",
-            "type": "franchise_milestone"
-        },
-        {
             "texto": "Derrick White (2 assists today) has passed Al Horford and is now ranked 22nd in Celtics history with 1,677.",
             "foto": [
                 "collages/1796780403080554_collage_1796780402982587.png"
@@ -5076,9 +5067,18 @@
             "timestamp": 1797815475,
             "team": "NOH",
             "type": "franchise"
+        },
+        {
+            "texto": "📢🔝3️⃣ Donovan Mitchell (4 three-pointers today) has passed Darius Garland and is now ranked 3rd in Cavaliers history with 957.",
+            "foto": [
+                "collages/1797816014254862_collage_1797816014100525.png"
+            ],
+            "timestamp": 1797816014,
+            "team": "CLE",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3810,
-    "total_franchise_historicas": 1065,
-    "cache_buster": 1797815935
+    "total_franchise_historicas": 1066,
+    "cache_buster": 1797816014
 }
