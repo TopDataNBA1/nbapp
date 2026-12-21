@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "03:38:38",
+    "ultima_actualizacion": "03:39:46",
     "jornada_inici": 1797797511,
     "tablas": {
         "pts": [
@@ -926,9 +926,9 @@
                 "Rank": 131,
                 "Nombre": "Gary Trent Jr.",
                 "Team": "MIL",
-                "Hoy": 2,
-                "Total": 1155,
-                "Diff": "4",
+                "Hoy": 3,
+                "Total": 1156,
+                "Diff": "3",
                 "Antece": "Kevin Huerter",
                 "Nota": "",
                 "game_status": "playing"
@@ -939,9 +939,9 @@
                 "Team": "BKN",
                 "Hoy": 1,
                 "Total": 1155,
-                "Diff": "",
+                "Diff": "1",
                 "Antece": "Gary Trent Jr.",
-                "Nota": "Mismo total",
+                "Nota": "A tiro de 1",
                 "game_status": "finished"
             },
             {
@@ -1089,25 +1089,25 @@
             },
             {
                 "Rank": 221,
+                "Nombre": "Payton Pritchard",
+                "Team": "BOS",
+                "Hoy": 1,
+                "Total": 931,
+                "Diff": "1",
+                "Antece": "Kelly Olynyk",
+                "Nota": "A tiro de 1",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 222,
                 "Nombre": "Myles Turner",
                 "Team": "MIL",
                 "Hoy": 0,
                 "Total": 930,
-                "Diff": "2",
-                "Antece": "Kelly Olynyk",
-                "Nota": "",
+                "Diff": "1",
+                "Antece": "Payton Pritchard",
+                "Nota": "A tiro de 1",
                 "game_status": "inactive"
-            },
-            {
-                "Rank": 222,
-                "Nombre": "Payton Pritchard",
-                "Team": "BOS",
-                "Hoy": 0,
-                "Total": 930,
-                "Diff": "",
-                "Antece": "Myles Turner",
-                "Nota": "Mismo total",
-                "game_status": "playing"
             },
             {
                 "Rank": 223,
@@ -1116,7 +1116,7 @@
                 "Hoy": 2,
                 "Total": 929,
                 "Diff": "1",
-                "Antece": "Payton Pritchard",
+                "Antece": "Myles Turner",
                 "Nota": "A tiro de 1",
                 "game_status": "finished"
             },
@@ -1742,9 +1742,9 @@
                 "Rank": 5,
                 "Nombre": "Payton Pritchard",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 930,
-                "Diff": "7",
+                "Hoy": 1,
+                "Total": 931,
+                "Diff": "6",
                 "Antece": "Antoine Walker",
                 "game_status": "playing"
             },
@@ -3456,9 +3456,9 @@
                 "Rank": 18,
                 "Nombre": "Gary Trent Jr.",
                 "Stat": "3PM",
-                "Hoy": 2,
-                "Total": 320,
-                "Diff": "5",
+                "Hoy": 3,
+                "Total": 321,
+                "Diff": "4",
                 "Antece": "Carlos Delfino",
                 "game_status": "playing"
             },
@@ -3475,20 +3475,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "📢🔝💯 📢HOF🏛️ Giannis Antetokounmpo (1 assist today) has passed Joe Dumars and is now ranked 87th all-time with 4,613.",
-            "foto": [
-                "collages/1797643388233543_collage_1797643388137668.png"
-            ],
-            "timestamp": 1797643388
-        },
-        {
-            "texto": "📢🔝💯 Brook Lopez today surpasses Nicolas Batum and now ranked 53rd all time with 1,206 games",
-            "foto": [
-                "collages/1797643388496561_collage_1797643388396592.png"
-            ],
-            "timestamp": 1797643388
-        },
         {
             "texto": "📢HOF🏛️ Klay Thompson today surpasses Bob Lanier and now ranked 206th all time with 960 games",
             "foto": [
@@ -4174,6 +4160,20 @@
                 "collages/1797820132996974_collage_1797820132889024.png"
             ],
             "timestamp": 1797820133
+        },
+        {
+            "texto": "Gary Trent Jr. (3 three-pointers today) has passed Jordan Poole and is now ranked 131st all-time with 1,156.",
+            "foto": [
+                "collages/1797820786197328_collage_1797820786106282.png"
+            ],
+            "timestamp": 1797820786
+        },
+        {
+            "texto": "Payton Pritchard (1 three-pointer today) has passed Myles Turner and is now ranked 221st all-time with 931.",
+            "foto": [
+                "collages/1797820786380699_collage_1797820786275453.png"
+            ],
+            "timestamp": 1797820786
         }
     ],
     "notificaciones_franchise": [
@@ -5078,7 +5078,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3822,
+    "total_notificaciones_historicas": 3824,
     "total_franchise_historicas": 1069,
-    "cache_buster": 1797820718
+    "cache_buster": 1797820786
 }
