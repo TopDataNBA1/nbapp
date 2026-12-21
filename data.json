@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "05:28:04",
+    "ultima_actualizacion": "05:29:21",
     "jornada_inici": 1797797511,
     "tablas": {
         "pts": [
@@ -701,14 +701,14 @@
                 "game_status": "finished"
             },
             {
-                "Rank": 226,
+                "Rank": 224,
                 "Nombre": "Ivica Zubac",
                 "Team": "IND",
-                "Hoy": 0,
-                "Total": 626,
-                "Diff": "1",
-                "Antece": "Tom Chambers",
-                "Nota": "A tiro de 1",
+                "Hoy": 1,
+                "Total": 627,
+                "Diff": "3",
+                "Antece": "DeSagana Diop",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -3578,9 +3578,9 @@
                 "Rank": 15,
                 "Nombre": "Andrew Nembhard",
                 "Stat": "AST",
-                "Hoy": 8,
-                "Total": 1562,
-                "Diff": "68",
+                "Hoy": 9,
+                "Total": 1563,
+                "Diff": "67",
                 "Antece": "George McGinnis",
                 "game_status": "playing"
             },
@@ -3605,13 +3605,13 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 9,
+                "Rank": 8,
                 "Nombre": "Aaron Nesmith",
                 "Stat": "3PM",
-                "Hoy": 1,
-                "Total": 487,
-                "Diff": "0",
-                "Antece": "George Hill",
+                "Hoy": 2,
+                "Total": 488,
+                "Diff": "12",
+                "Antece": "500",
                 "game_status": "playing"
             },
             {
@@ -4477,15 +4477,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Joel Embiid (1 steal today) has passed Tyrese Maxey and is now ranked 17th in 76ers history with 450.",
-            "foto": [
-                "collages/1796948712406078_collage_1796948712302461.png"
-            ],
-            "timestamp": 1796948712,
-            "team": "PHI",
-            "type": "franchise"
-        },
         {
             "texto": "Ausar Thompson (1 block today) has passed Cade Cunningham and is now ranked 23rd in Pistons history with 193.",
             "foto": [
@@ -5376,9 +5367,18 @@
             "timestamp": 1797818621,
             "team": "NOH",
             "type": "franchise"
+        },
+        {
+            "texto": "📢🔝🔟 Aaron Nesmith (2 three-pointers today) has passed George Hill and is now ranked 8th in Pacers history with 488.",
+            "foto": [
+                "collages/1797827361110503_collage_1797827360954563.png"
+            ],
+            "timestamp": 1797827361,
+            "team": "IND",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3828,
-    "total_franchise_historicas": 1069,
-    "cache_buster": 1797827284
+    "total_franchise_historicas": 1070,
+    "cache_buster": 1797827361
 }
