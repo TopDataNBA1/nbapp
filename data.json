@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "03:01:19",
+    "ultima_actualizacion": "03:02:37",
     "jornada_inici": 1797829230,
     "tablas": {
         "pts": [
@@ -40,9 +40,9 @@
                 "Rank": 38,
                 "Nombre": "Giannis Antetokounmpo",
                 "Team": "MIA",
-                "Hoy": 7,
-                "Total": 22221,
-                "Diff": "753",
+                "Hoy": 12,
+                "Total": 22226,
+                "Diff": "748",
                 "Antece": "Damian Lillard",
                 "Nota": "",
                 "game_status": "playing"
@@ -62,9 +62,9 @@
                 "Rank": 89,
                 "Nombre": "Nikola Vučević",
                 "Team": "ORL",
-                "Hoy": 16,
-                "Total": 17802,
-                "Diff": "109",
+                "Hoy": 18,
+                "Total": 17804,
+                "Diff": "107",
                 "Antece": "Chris Mullin",
                 "Nota": "",
                 "game_status": "playing"
@@ -1632,13 +1632,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 20,
+                "Rank": 19,
                 "Nombre": "Davion Mitchell",
                 "Stat": "AST",
-                "Hoy": 6,
-                "Total": 859,
-                "Diff": "0",
-                "Antece": "Josh Richardson",
+                "Hoy": 7,
+                "Total": 860,
+                "Diff": "42",
+                "Antece": "Kyle Lowry",
                 "game_status": "playing"
             },
             {
@@ -2183,9 +2183,9 @@
                 "Rank": 3,
                 "Nombre": "Nikola Vučević",
                 "Stat": "PTS",
-                "Hoy": 16,
-                "Total": 10541,
-                "Diff": "109",
+                "Hoy": 18,
+                "Total": 10543,
+                "Diff": "107",
                 "Antece": "Nick Anderson",
                 "game_status": "playing"
             },
@@ -3075,9 +3075,9 @@
                 "Rank": 21,
                 "Nombre": "Josh Giddey",
                 "Stat": "AST",
-                "Hoy": 8,
-                "Total": 1232,
-                "Diff": "22",
+                "Hoy": 9,
+                "Total": 1233,
+                "Diff": "21",
                 "Antece": "Jimmy Butler",
                 "game_status": "playing"
             },
@@ -3137,9 +3137,9 @@
                 "Rank": 23,
                 "Nombre": "Cam Spencer",
                 "Stat": "AST",
-                "Hoy": 3,
-                "Total": 614,
-                "Diff": "9",
+                "Hoy": 4,
+                "Total": 615,
+                "Diff": "8",
                 "Antece": "Bryant Reeves",
                 "game_status": "playing"
             },
@@ -3912,15 +3912,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "RJ Barrett (1 three-pointer today) has passed Donyell Marshall and is now ranked 20th in Raptors history with 272.",
-            "foto": [
-                "collages/1796956373527614_collage_1796956373424109.png"
-            ],
-            "timestamp": 1796956373,
-            "team": "TOR",
-            "type": "franchise"
-        },
         {
             "texto": "Donovan Clingan (1 block today) has passed Dale Davis and is now ranked 20th in Trail Blazers history with 292.",
             "foto": [
@@ -4811,9 +4802,18 @@
             "timestamp": 1797904133,
             "team": "MIN",
             "type": "franchise"
+        },
+        {
+            "texto": "Davion Mitchell (7 assists today) has passed Josh Richardson and is now ranked 19th in Heat history with 860.",
+            "foto": [
+                "collages/1797904957005898_collage_1797904956896933.png"
+            ],
+            "timestamp": 1797904957,
+            "team": "MIA",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3850,
-    "total_franchise_historicas": 1074,
-    "cache_buster": 1797904879
+    "total_franchise_historicas": 1075,
+    "cache_buster": 1797904957
 }
