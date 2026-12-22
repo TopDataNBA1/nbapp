@@ -1503,19 +1503,26 @@
     <script>
     // lastTimestamp declarat globalment a dalt
 
+    // Timestamp més recent d'una llista de notificacions (0 si està buida)
+    function maxTimestamp(llista) {
+        return (llista || []).reduce((m, n) => Math.max(m, n.timestamp || 0), 0);
+    }
+
     async function checkLatestMoves() {
         console.log("CHECK ejecutado");
         try {
             const response = await fetchFileContent(currentDataFile);
             const data = await response.json();
 
-            const notis = data.notificaciones;
-            if (!notis || notis.length === 0) return;
+            // Mirar global i franchise: sona si qualsevol de les dues té una notificació nova
+            const currentTimestamp = Math.max(
+                maxTimestamp(data.notificaciones),
+                maxTimestamp(data.notificaciones_franchise)
+            );
+            if (!currentTimestamp) return;
 
-            const currentTimestamp = notis[0].timestamp;
-
-            if (lastTimestamp !== null && currentTimestamp !== lastTimestamp) {
-                document.getElementById("notifSound").play();
+            if (lastTimestamp !== null && currentTimestamp > lastTimestamp) {
+                document.getElementById("notifSound").play().catch(() => {});
             }
 
             lastTimestamp = currentTimestamp;
