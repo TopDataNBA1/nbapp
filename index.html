@@ -435,8 +435,8 @@
     OneSignalDeferred.push(async function(OneSignal) {
         await OneSignal.init({
             appId: "7d1985a1-b7ee-42b0-b0c6-089032fd8124",
-            serviceWorkerPath: "/OneSignalSDKWorker.js",
-            serviceWorkerParam: { scope: "/" }
+            serviceWorkerPath: "/nbapp/OneSignalSDKWorker.js",
+            serviceWorkerParam: { scope: "/nbapp/" }
         });
     });
     </script>
@@ -1754,6 +1754,10 @@ async function openFilters(){
     // ✅ CARGAR TAGS DESDE ONESIGNAL
     OneSignalDeferred.push(async function(OneSignal){
         try {
+            // Demanar permís en clicar la campaneta (cal un clic de l'usuari en iPhone/Safari)
+            if (!OneSignal.Notifications.permission) {
+                await OneSignal.Notifications.requestPermission();
+            }
             const tags = await OneSignal.User.getTags();
             console.log("📊 Tags cargados desde OneSignal:", tags);
             
@@ -2216,6 +2220,11 @@ OneSignalDeferred.push(async function(OneSignal) {
     const permission = await OneSignal.Notifications.permission;
     console.log("🔐 Permisos de notificaciones:", permission);
     
-    if(permission === 'default'){
+    if(!permission){
         console.log("⚠️ Pidiendo permisos...");
- 
+        await OneSignal.Notifications.requestPermission();
+    }
+});
+</script>
+</body>
+</html>
