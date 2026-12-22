@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:46:34",
+    "ultima_actualizacion": "04:49:01",
     "jornada_inici": 1797829230,
     "tablas": {
         "pts": [
@@ -328,9 +328,9 @@
                 "Rank": 56,
                 "Nombre": "Nikola Jokić",
                 "Team": "DEN",
-                "Hoy": 0,
-                "Total": 9242,
-                "Diff": "10",
+                "Hoy": 1,
+                "Total": 9243,
+                "Diff": "9",
                 "Antece": "Al Horford",
                 "Nota": "",
                 "game_status": "playing"
@@ -341,7 +341,7 @@
                 "Team": "MIA",
                 "Hoy": 9,
                 "Total": 9216,
-                "Diff": "26",
+                "Diff": "27",
                 "Antece": "Nikola Jokić",
                 "Nota": "",
                 "game_status": "finished"
@@ -2021,9 +2021,9 @@
                 "Rank": 1,
                 "Nombre": "Nikola Jokić",
                 "Stat": "REB",
-                "Hoy": 0,
-                "Total": 9242,
-                "Diff": "758",
+                "Hoy": 1,
+                "Total": 9243,
+                "Diff": "757",
                 "Antece": "10000",
                 "game_status": "playing"
             },
@@ -3784,13 +3784,13 @@
         ],
         "LAL": [
             {
-                "Rank": 18,
+                "Rank": 17,
                 "Nombre": "Austin Reaves",
                 "Stat": "AST",
-                "Hoy": 2,
-                "Total": 1592,
-                "Diff": "1",
-                "Antece": "Shaquille O'Neal",
+                "Hoy": 4,
+                "Total": 1594,
+                "Diff": "350",
+                "Antece": "Lamar Odom",
                 "game_status": "playing"
             },
             {
@@ -4594,15 +4594,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Keegan Murray (1 block today) has passed Spencer Hawes and De'Aaron Fox and is now ranked 20th in Kings history with 217.",
-            "foto": [
-                "collages/1796958689621881_collage_1796958689541512.png"
-            ],
-            "timestamp": 1796958689,
-            "team": "SAC",
-            "type": "franchise"
-        },
         {
             "texto": "Rudy Gobert today surpasses Rasho Nesterović and Trenton Hassell and is now ranked 15th in Timberwolves history with 317 games.",
             "foto": [
@@ -5493,9 +5484,18 @@
             "timestamp": 1797906444,
             "team": "CHI",
             "type": "franchise_milestone"
+        },
+        {
+            "texto": "📢HOF🏛️ Austin Reaves (4 assists today) has passed Shaquille O'Neal and is now ranked 17th in Lakers history with 1,594.",
+            "foto": [
+                "collages/1797911341342146_collage_1797911341246966.png"
+            ],
+            "timestamp": 1797911341,
+            "team": "LAL",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3864,
-    "total_franchise_historicas": 1076,
-    "cache_buster": 1797911194
+    "total_franchise_historicas": 1077,
+    "cache_buster": 1797911341
 }
