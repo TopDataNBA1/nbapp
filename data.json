@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:15:28",
+    "ultima_actualizacion": "02:16:39",
     "jornada_inici": 1797915614,
     "tablas": {
         "pts": [
@@ -29,9 +29,9 @@
                 "Rank": 193,
                 "Nombre": "Shai Gilgeous-Alexander",
                 "Team": "OKC",
-                "Hoy": 2,
-                "Total": 14246,
-                "Diff": "65",
+                "Hoy": 4,
+                "Total": 14248,
+                "Diff": "63",
                 "Antece": "Alonzo Mourning",
                 "Nota": "",
                 "game_status": "playing"
@@ -101,9 +101,9 @@
                 "Rank": 62,
                 "Nombre": "Duncan Robinson",
                 "Team": "DET",
-                "Hoy": 0,
-                "Total": 1491,
-                "Diff": "4",
+                "Hoy": 1,
+                "Total": 1492,
+                "Diff": "3",
                 "Antece": "Russell Westbrook",
                 "Nota": "",
                 "game_status": "playing"
@@ -114,7 +114,7 @@
                 "Team": "WAS",
                 "Hoy": 0,
                 "Total": 1489,
-                "Diff": "2",
+                "Diff": "3",
                 "Antece": "Duncan Robinson",
                 "Nota": "",
                 "game_status": "playing"
@@ -164,14 +164,14 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 227,
+                "Rank": 226,
                 "Nombre": "Immanuel Quickley",
                 "Team": "TOR",
-                "Hoy": 0,
-                "Total": 920,
-                "Diff": "",
-                "Antece": "George McCloud",
-                "Nota": "Mismo total",
+                "Hoy": 1,
+                "Total": 921,
+                "Diff": "2",
+                "Antece": "Darrell Armstrong",
+                "Nota": "",
                 "game_status": "playing"
             }
         ],
@@ -475,13 +475,13 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 24,
+                "Rank": 23,
                 "Nombre": "Duncan Robinson",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 289,
-                "Diff": "0",
-                "Antece": "Reggie Bullock",
+                "Hoy": 1,
+                "Total": 290,
+                "Diff": "10",
+                "Antece": "300",
                 "game_status": "playing"
             }
         ],
@@ -490,9 +490,9 @@
                 "Rank": 5,
                 "Nombre": "Shai Gilgeous-Alexander",
                 "Stat": "PTS",
-                "Hoy": 2,
-                "Total": 13357,
-                "Diff": "643",
+                "Hoy": 4,
+                "Total": 13359,
+                "Diff": "641",
                 "Antece": "14000",
                 "game_status": "playing"
             },
@@ -772,9 +772,9 @@
                 "Rank": 12,
                 "Nombre": "Immanuel Quickley",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 433,
-                "Diff": "7",
+                "Hoy": 1,
+                "Total": 434,
+                "Diff": "6",
                 "Antece": "Norman Powell",
                 "game_status": "playing"
             },
@@ -873,13 +873,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Jamal Murray (3 assists today) has passed Lucius Allen and is now ranked 216th all-time with 3,175.",
-            "foto": [
-                "collages/1797733424557832_collage_1797733424437262.png"
-            ],
-            "timestamp": 1797733424
-        },
         {
             "texto": "Nikola Jokić (1 steal today) has passed Tom Gugliotta and is now ranked 152nd all-time with 1,080.",
             "foto": [
@@ -1572,18 +1565,16 @@
                 "collages/1797986317414193_collage_1797986317287240.png"
             ],
             "timestamp": 1797986317
+        },
+        {
+            "texto": "Immanuel Quickley (1 three-pointer today) has passed George McCloud and José Calderón and is now ranked 226th all-time with 921.",
+            "foto": [
+                "collages/1797988599553733_collage_1797988599462085.png"
+            ],
+            "timestamp": 1797988599
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Rudy Gobert today surpasses Rasho Nesterović and Trenton Hassell and is now ranked 15th in Timberwolves history with 317 games.",
-            "foto": [
-                "collages/1796958774473671_collage_1796958774398051.png"
-            ],
-            "timestamp": 1796958774,
-            "team": "MIN",
-            "type": "franchise"
-        },
         {
             "texto": "📢🔝🔟 Domantas Sabonis (5 rebounds today) has passed Jason Thompson and is now ranked 10th in Kings history with 3,747.",
             "foto": [
@@ -2474,9 +2465,18 @@
             "timestamp": 1797911341,
             "team": "LAL",
             "type": "franchise"
+        },
+        {
+            "texto": "Duncan Robinson (1 three-pointer today) has passed Reggie Bullock and is now ranked 23rd in Pistons history with 290.",
+            "foto": [
+                "collages/1797988599782037_collage_1797988599678047.png"
+            ],
+            "timestamp": 1797988599,
+            "team": "DET",
+            "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3871,
-    "total_franchise_historicas": 1077,
-    "cache_buster": 1797988528
+    "total_notificaciones_historicas": 3872,
+    "total_franchise_historicas": 1078,
+    "cache_buster": 1797988599
 }
