@@ -425,6 +425,9 @@
         color:white;
         box-shadow:0 0 10px #ff4655;
     }
+    .push-btn:active{
+        background:rgba(85,255,85,0.4);
+    }
     .push-btn{
         all:unset;
         display:block;
@@ -448,10 +451,9 @@
     <script>
     window.OneSignalDeferred = window.OneSignalDeferred || [];
     OneSignalDeferred.push(async function(OneSignal) {
+        // Typical Site: la ruta del service worker es configura al panell de OneSignal, no ací
         await OneSignal.init({
-            appId: "7d1985a1-b7ee-42b0-b0c6-089032fd8124",
-            serviceWorkerPath: "/nbapp/OneSignalSDKWorker.js",
-            serviceWorkerParam: { scope: "/nbapp/" }
+            appId: "7d1985a1-b7ee-42b0-b0c6-089032fd8124"
         });
     });
     </script>
@@ -1847,7 +1849,7 @@ async function openFilters(){
 }
 
 // === ESTAT REAL DE LES NOTIFICACIONS PUSH EN AQUEST DISPOSITIU ===
-function showPushStatus(){
+function showPushStatus(extra){
     const box = document.getElementById('push-status');
     OneSignalDeferred.push(async function(OneSignal){
         try {
@@ -1868,7 +1870,8 @@ function showPushStatus(){
                 `Subscription ID: <b>${subId || 'none'}</b><br>` +
                 `Service worker: <b>${swScopes}</b><br>` +
                 (ok ? '<span style="color:#55ff55">✔ This device can receive push notifications</span>'
-                    : '<span style="color:#ffaa00">⚠ This device is NOT subscribed</span>');
+                    : '<span style="color:#ffaa00">⚠ This device is NOT subscribed</span>') +
+                (extra ? '<br><span style="color:#ff5555">' + extra + '</span>' : '');
         } catch (e) {
             box.textContent = 'Error reading status: ' + e;
         }
@@ -1881,14 +1884,28 @@ function enablePush(){
         box.innerHTML = '<span style="color:#ff5555">Notifications are blocked for this site in the browser. They must be allowed in the browser settings.</span>';
         return;
     }
+    box.innerHTML = '<span style="color:#ffaa00">Working...</span>';
     OneSignalDeferred.push(async function(OneSignal){
+        let msg = '';
         try {
-            await OneSignal.User.PushSubscription.optIn();
+            // Si OneSignal no respon en 8 segons, continuem igualment
+            const timeout = new Promise(resolve => setTimeout(() => resolve('timeout'), 8000));
+            const r = await Promise.race([OneSignal.User.PushSubscription.optIn().then(() => 'ok'), timeout]);
+            if (r === 'timeout') msg += 'OneSignal optIn: no response after 8 s<br>';
         } catch (e) {
-            console.error('optIn error:', e);
+            msg += 'OneSignal optIn error: ' + (e && e.message ? e.message : e) + '<br>';
         }
-        // Esperar uns segons perquè OneSignal registre la subscripció
-        setTimeout(showPushStatus, 3000);
+        // Diagnòstic: si no hi ha service worker, provar de registrar-lo per veure l'error exacte
+        try {
+            const regs = await navigator.serviceWorker.getRegistrations();
+            if (!regs.length) {
+                await navigator.serviceWorker.register('/nbapp/OneSignalSDKWorker.js', { scope: '/nbapp/' });
+                msg += 'Service worker registered manually: OK<br>';
+            }
+        } catch (e) {
+            msg += 'Service worker register error: ' + (e && e.message ? e.message : e) + '<br>';
+        }
+        setTimeout(() => showPushStatus(msg), 2000);
     });
 }
 
