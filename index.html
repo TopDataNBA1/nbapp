@@ -425,6 +425,21 @@
         color:white;
         box-shadow:0 0 10px #ff4655;
     }
+    .push-btn{
+        all:unset;
+        display:block;
+        width:100%;
+        box-sizing:border-box;
+        padding:10px 12px;
+        border-radius:10px;
+        border:1px solid #55ff55;
+        background:rgba(85,255,85,0.15);
+        color:#e0e0e0;
+        font-family:'Orbitron',sans-serif;
+        font-size:0.85em;
+        text-align:center;
+        cursor:pointer;
+    }
     .hidden{
         display:none !important;
     } 
@@ -1725,6 +1740,13 @@
       </div>
     </div>
 
+    <!-- ESTAT PUSH + ACTIVAR -->
+    <div class="filter-group">
+      <div class="filter-title">Push status</div>
+      <div id="push-status" style="font-size:0.78em;line-height:1.6;color:#e0e0e0;word-break:break-all;margin-bottom:8px;">Loading...</div>
+      <button class="push-btn" onclick="enablePush()">Enable notifications on this device</button>
+    </div>
+
     <!-- DISABLE (común) -->
     <div class="filter-group">
       <button class="disable-btn" onclick="disableNotifications()">
@@ -1750,6 +1772,7 @@ function switchNotifScope(scope) {
 async function openFilters(){
     const overlay = document.getElementById('notif-overlay');
     overlay.classList.remove('hidden');
+    showPushStatus();
 
     // ✅ CARGAR TAGS DESDE ONESIGNAL
     OneSignalDeferred.push(async function(OneSignal){
@@ -1820,6 +1843,52 @@ async function openFilters(){
                 });
             });
         }
+    });
+}
+
+// === ESTAT REAL DE LES NOTIFICACIONS PUSH EN AQUEST DISPOSITIU ===
+function showPushStatus(){
+    const box = document.getElementById('push-status');
+    OneSignalDeferred.push(async function(OneSignal){
+        try {
+            const nativePerm = ('Notification' in window) ? Notification.permission : 'not available';
+            const supported = OneSignal.Notifications.isPushSupported();
+            const subId = OneSignal.User.PushSubscription.id;
+            const optedIn = OneSignal.User.PushSubscription.optedIn;
+            let swScopes = 'none';
+            if ('serviceWorker' in navigator) {
+                const regs = await navigator.serviceWorker.getRegistrations();
+                if (regs.length) swScopes = regs.map(r => r.scope).join(', ');
+            }
+            const ok = (nativePerm === 'granted' && optedIn && subId);
+            box.innerHTML =
+                `Browser permission: <b>${nativePerm}</b><br>` +
+                `Push supported: <b>${supported}</b><br>` +
+                `Subscribed (OneSignal): <b>${optedIn}</b><br>` +
+                `Subscription ID: <b>${subId || 'none'}</b><br>` +
+                `Service worker: <b>${swScopes}</b><br>` +
+                (ok ? '<span style="color:#55ff55">✔ This device can receive push notifications</span>'
+                    : '<span style="color:#ffaa00">⚠ This device is NOT subscribed</span>');
+        } catch (e) {
+            box.textContent = 'Error reading status: ' + e;
+        }
+    });
+}
+
+function enablePush(){
+    const box = document.getElementById('push-status');
+    if ('Notification' in window && Notification.permission === 'denied') {
+        box.innerHTML = '<span style="color:#ff5555">Notifications are blocked for this site in the browser. They must be allowed in the browser settings.</span>';
+        return;
+    }
+    OneSignalDeferred.push(async function(OneSignal){
+        try {
+            await OneSignal.User.PushSubscription.optIn();
+        } catch (e) {
+            console.error('optIn error:', e);
+        }
+        // Esperar uns segons perquè OneSignal registre la subscripció
+        setTimeout(showPushStatus, 3000);
     });
 }
 
