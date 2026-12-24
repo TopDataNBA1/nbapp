@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "05:56:34",
+    "ultima_actualizacion": "05:57:48",
     "jornada_inici": 1798002026,
     "tablas": {
         "pts": [
@@ -482,11 +482,11 @@
                 "Rank": 56,
                 "Nombre": "Nikola Jokić",
                 "Team": "DEN",
-                "Hoy": 5,
-                "Total": 9255,
-                "Diff": "1",
+                "Hoy": 6,
+                "Total": 9256,
+                "Diff": "",
                 "Antece": "Al Horford",
-                "Nota": "A tiro de 1",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -495,7 +495,7 @@
                 "Team": "MIA",
                 "Hoy": 9,
                 "Total": 9235,
-                "Diff": "20",
+                "Diff": "21",
                 "Antece": "Nikola Jokić",
                 "Nota": "",
                 "game_status": "finished"
@@ -537,9 +537,9 @@
                 "Rank": 99,
                 "Nombre": "Domantas Sabonis",
                 "Team": "SAC",
-                "Hoy": 5,
-                "Total": 7450,
-                "Diff": "42",
+                "Hoy": 6,
+                "Total": 7451,
+                "Diff": "41",
                 "Antece": "James Donaldson",
                 "Nota": "",
                 "game_status": "playing"
@@ -1995,9 +1995,9 @@
                 "Rank": 27,
                 "Nombre": "Stephen Curry",
                 "Team": "GSW",
-                "Hoy": 2,
-                "Total": 6811,
-                "Diff": "3",
+                "Hoy": 3,
+                "Total": 6812,
+                "Diff": "2",
                 "Antece": "Mike Conley",
                 "Nota": "",
                 "game_status": "playing"
@@ -3174,9 +3174,9 @@
                 "Rank": 1,
                 "Nombre": "Nikola Jokić",
                 "Stat": "REB",
-                "Hoy": 5,
-                "Total": 9255,
-                "Diff": "745",
+                "Hoy": 6,
+                "Total": 9256,
+                "Diff": "744",
                 "Antece": "10000",
                 "game_status": "playing"
             },
@@ -3418,9 +3418,9 @@
                 "Rank": 8,
                 "Nombre": "Stephen Curry",
                 "Stat": "REB",
-                "Hoy": 5,
-                "Total": 5035,
-                "Diff": "821",
+                "Hoy": 7,
+                "Total": 5037,
+                "Diff": "819",
                 "Antece": "Neil Johnston",
                 "game_status": "playing"
             },
@@ -3428,9 +3428,9 @@
                 "Rank": 1,
                 "Nombre": "Stephen Curry",
                 "Stat": "AST",
-                "Hoy": 2,
-                "Total": 6811,
-                "Diff": "189",
+                "Hoy": 3,
+                "Total": 6812,
+                "Diff": "188",
                 "Antece": "7000",
                 "game_status": "playing"
             },
@@ -3506,23 +3506,23 @@
             },
             {
                 "Rank": 10,
+                "Nombre": "Brandin Podziemski",
+                "Stat": "3PM",
+                "Hoy": 4,
+                "Total": 439,
+                "Diff": "61",
+                "Antece": "500",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 11,
                 "Nombre": "Moses Moody",
                 "Stat": "3PM",
                 "Hoy": 0,
                 "Total": 438,
-                "Diff": "62",
-                "Antece": "500",
+                "Diff": "1",
+                "Antece": "Brandin Podziemski",
                 "game_status": "inactive"
-            },
-            {
-                "Rank": 11,
-                "Nombre": "Brandin Podziemski",
-                "Stat": "3PM",
-                "Hoy": 3,
-                "Total": 438,
-                "Diff": "0",
-                "Antece": "Moses Moody",
-                "game_status": "playing"
             },
             {
                 "Rank": 1,
@@ -5608,9 +5608,9 @@
                 "Rank": 9,
                 "Nombre": "Domantas Sabonis",
                 "Stat": "REB",
-                "Hoy": 5,
-                "Total": 3820,
-                "Diff": "180",
+                "Hoy": 6,
+                "Total": 3821,
+                "Diff": "179",
                 "Antece": "4000",
                 "game_status": "playing"
             },
@@ -6684,15 +6684,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "Jakob Poeltl (1 assist today) has passed Andrea Bargnani and is now ranked 23rd in Raptors history with 545.",
-            "foto": [
-                "collages/1797201768854640_collage_1797201768759486.png"
-            ],
-            "timestamp": 1797201768,
-            "team": "TOR",
-            "type": "franchise"
-        },
-        {
             "texto": "📢HOF🏛️ Josh Giddey (3 assists today) has passed Artis Gilmore and is now ranked 22nd in Bulls history with 1,187.",
             "foto": [
                 "collages/1797205164761417_collage_1797205164662451.png"
@@ -7582,9 +7573,18 @@
             "timestamp": 1798085773,
             "team": "GSW",
             "type": "franchise_milestone"
+        },
+        {
+            "texto": "📢🔝🔟 Brandin Podziemski (4 three-pointers today) has passed Moses Moody and is now ranked 10th in Warriors history with 439.",
+            "foto": [
+                "collages/1798088267759280_collage_1798088267660178.png"
+            ],
+            "timestamp": 1798088267,
+            "team": "GSW",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3928,
-    "total_franchise_historicas": 1098,
-    "cache_buster": 1798088194
+    "total_franchise_historicas": 1099,
+    "cache_buster": 1798088268
 }
