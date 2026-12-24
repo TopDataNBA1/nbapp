@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:26:48",
+    "ultima_actualizacion": "01:28:11",
     "jornada_inici": 1798002026,
     "tablas": {
         "pts": [
@@ -992,11 +992,11 @@
                 "Rank": 128,
                 "Nombre": "Kevin Huerter",
                 "Team": "DET",
-                "Hoy": 1,
-                "Total": 1162,
-                "Diff": "1",
+                "Hoy": 2,
+                "Total": 1163,
+                "Diff": "",
                 "Antece": "Antawn Jamison",
-                "Nota": "A tiro de 1",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -1005,9 +1005,9 @@
                 "Team": "CHA",
                 "Hoy": 0,
                 "Total": 1162,
-                "Diff": "",
+                "Diff": "1",
                 "Antece": "Kevin Huerter",
-                "Nota": "Mismo total",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
             {
@@ -2524,9 +2524,9 @@
                 "Rank": 17,
                 "Nombre": "Wendell Carter Jr.",
                 "Stat": "PTS",
-                "Hoy": 1,
-                "Total": 4526,
-                "Diff": "112",
+                "Hoy": 3,
+                "Total": 4528,
+                "Diff": "110",
                 "Antece": "Horace Grant",
                 "game_status": "playing"
             },
@@ -2624,9 +2624,9 @@
                 "Rank": 15,
                 "Nombre": "Jalen Suggs",
                 "Stat": "AST",
-                "Hoy": 3,
-                "Total": 1114,
-                "Diff": "70",
+                "Hoy": 4,
+                "Total": 1115,
+                "Diff": "69",
                 "Antece": "D.J. Augustin",
                 "game_status": "playing"
             },
@@ -3490,13 +3490,6 @@
     },
     "notificaciones": [
         {
-            "texto": "Anthony Davis (3 steals today) has passed Antoine Walker, Lester Conner and Ricky Sobers and is now ranked 143rd all-time with 1,086.",
-            "foto": [
-                "collages/1797799926820119_collage_1797799926757620.png"
-            ],
-            "timestamp": 1797799926
-        },
-        {
             "texto": "Khris Middleton (1 steal today) has passed Brent Barry and is now ranked 207th all-time with 956.",
             "foto": [
                 "collages/1797800073071488_collage_1797800072977745.png"
@@ -4188,6 +4181,13 @@
                 "collages/1798071922839133_collage_1798071922755161.png"
             ],
             "timestamp": 1798071922
+        },
+        {
+            "texto": "Kevin Huerter (2 three-pointers today) has passed Royce O'Neale and is now ranked 128th all-time with 1,163.",
+            "foto": [
+                "collages/1798072091602939_collage_1798072091497975.png"
+            ],
+            "timestamp": 1798072091
         }
     ],
     "notificaciones_franchise": [
@@ -5092,7 +5092,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3880,
+    "total_notificaciones_historicas": 3881,
     "total_franchise_historicas": 1082,
-    "cache_buster": 1798072008
+    "cache_buster": 1798072091
 }
