@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "05:01:54",
+    "ultima_actualizacion": "05:03:18",
     "jornada_inici": 1798002026,
     "tablas": {
         "pts": [
@@ -570,9 +570,9 @@
                 "Rank": 116,
                 "Nombre": "Brook Lopez",
                 "Team": "LAC",
-                "Hoy": 0,
-                "Total": 7147,
-                "Diff": "7",
+                "Hoy": 1,
+                "Total": 7148,
+                "Diff": "6",
                 "Antece": "Ray Scott",
                 "Nota": "",
                 "game_status": "playing"
@@ -2623,7 +2623,18 @@
                 "game_status": "finished"
             },
             {
-                "Rank": 50,
+                "Rank": 49,
+                "Nombre": "Brook Lopez",
+                "Team": "LAC",
+                "Hoy": 1,
+                "Total": 1209,
+                "Diff": "8",
+                "Antece": "Steve Nash",
+                "Nota": "",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 51,
                 "Nombre": "Al Horford",
                 "Team": "GSW",
                 "Hoy": 0,
@@ -2631,17 +2642,6 @@
                 "Diff": "1",
                 "Antece": "Dale Ellis",
                 "Nota": "A tiro de 1",
-                "game_status": "playing"
-            },
-            {
-                "Rank": 51,
-                "Nombre": "Brook Lopez",
-                "Team": "LAC",
-                "Hoy": 0,
-                "Total": 1208,
-                "Diff": "",
-                "Antece": "Al Horford",
-                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -5982,13 +5982,6 @@
     },
     "notificaciones": [
         {
-            "texto": "📢HOF🏛️ Darius Garland (1 three-pointer today) has passed Andre Iguodala, Grayson Allen and Tracy McGrady and is now ranked 157th all-time with 1,082.",
-            "foto": [
-                "collages/1797822926612296_collage_1797822926541408.png"
-            ],
-            "timestamp": 1797822926
-        },
-        {
             "texto": "Pascal Siakam (4 points today) has passed Rudy Tomjanovich and is now ranked 226th all-time with 13,384.",
             "foto": [
                 "collages/1797823084636406_collage_1797823084510255.png"
@@ -6680,6 +6673,13 @@
                 "collages/1798084748117359_collage_1798084748018313.png"
             ],
             "timestamp": 1798084748
+        },
+        {
+            "texto": "📢🔝💯 Brook Lopez today surpasses Al Horford and Juwan Howard and now ranked 49th all time with 1,209 games",
+            "foto": [
+                "collages/1798084998009603_collage_1798084997926507.png"
+            ],
+            "timestamp": 1798084998
         }
     ],
     "notificaciones_franchise": [
@@ -7584,7 +7584,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3924,
+    "total_notificaciones_historicas": 3925,
     "total_franchise_historicas": 1097,
-    "cache_buster": 1798084914
+    "cache_buster": 1798084998
 }
