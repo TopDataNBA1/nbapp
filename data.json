@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "05:14:53",
+    "ultima_actualizacion": "05:16:13",
     "jornada_inici": 1798002026,
     "tablas": {
         "pts": [
@@ -40,10 +40,10 @@
                 "Rank": 15,
                 "Nombre": "Stephen Curry",
                 "Team": "GSW",
-                "Hoy": 8,
-                "Total": 26998,
-                "Diff": "2",
-                "Antece": "27000",
+                "Hoy": 10,
+                "Total": 27000,
+                "Diff": "176",
+                "Antece": "Russell Westbrook",
                 "Nota": "",
                 "game_status": "playing"
             },
@@ -53,7 +53,7 @@
                 "Team": "DEN",
                 "Hoy": 0,
                 "Total": 26965,
-                "Diff": "33",
+                "Diff": "35",
                 "Antece": "Stephen Curry",
                 "Nota": "",
                 "game_status": "playing"
@@ -2182,11 +2182,11 @@
                 "Rank": 195,
                 "Nombre": "Domantas Sabonis",
                 "Team": "SAC",
-                "Hoy": 0,
-                "Total": 3362,
-                "Diff": "2",
+                "Hoy": 1,
+                "Total": 3363,
+                "Diff": "1",
                 "Antece": "Mike Newlin",
-                "Nota": "",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
             {
@@ -2195,7 +2195,7 @@
                 "Team": "ATL",
                 "Hoy": 0,
                 "Total": 3352,
-                "Diff": "10",
+                "Diff": "11",
                 "Antece": "Domantas Sabonis",
                 "Nota": "",
                 "game_status": "inactive"
@@ -3388,10 +3388,10 @@
                 "Rank": 1,
                 "Nombre": "Stephen Curry",
                 "Stat": "PTS",
-                "Hoy": 8,
-                "Total": 26998,
-                "Diff": "2",
-                "Antece": "27000",
+                "Hoy": 10,
+                "Total": 27000,
+                "Diff": "1000",
+                "Antece": "28000",
                 "game_status": "playing"
             },
             {
@@ -5618,9 +5618,9 @@
                 "Rank": 12,
                 "Nombre": "Domantas Sabonis",
                 "Stat": "AST",
-                "Hoy": 0,
-                "Total": 1956,
-                "Diff": "44",
+                "Hoy": 1,
+                "Total": 1957,
+                "Diff": "43",
                 "Antece": "2000",
                 "game_status": "playing"
             },
@@ -5981,13 +5981,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Darius Garland (1 assist today) has passed Elfrid Payton and is now ranked 242nd all-time with 3,035.",
-            "foto": [
-                "collages/1797823084854678_collage_1797823084732235.png"
-            ],
-            "timestamp": 1797823084
-        },
         {
             "texto": "T.J. McConnell (1 steal today) has passed Spud Webb and is now ranked 232nd all-time with 923.",
             "foto": [
@@ -6680,18 +6673,16 @@
                 "collages/1798085693360548_collage_1798085693251475.png"
             ],
             "timestamp": 1798085693
+        },
+        {
+            "texto": "📢🔝2️⃣5️⃣ Stephen Curry (10 points today) becomes the 15th player to reach 27,000",
+            "foto": [
+                "collages/1798085773097983_collage_1798085773030172.png"
+            ],
+            "timestamp": 1798085773
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "📢🔝🔟 Derrick White (3 three-pointers today) becomes the 7th player to reach 900 three-pointers with Celtics.",
-            "foto": [
-                "collages/1797199366022446_collage_1797199365952480.png"
-            ],
-            "timestamp": 1797199366,
-            "team": "BOS",
-            "type": "franchise_milestone"
-        },
         {
             "texto": "Jakob Poeltl (1 assist today) has passed Andrea Bargnani and is now ranked 23rd in Raptors history with 545.",
             "foto": [
@@ -7582,9 +7573,18 @@
             "timestamp": 1798084914,
             "team": "IND",
             "type": "franchise"
+        },
+        {
+            "texto": "📢🔝3️⃣ Stephen Curry (10 points today) becomes the 1st player to reach 27,000 points with Warriors.",
+            "foto": [
+                "collages/1798085773373931_collage_1798085773306901.png"
+            ],
+            "timestamp": 1798085773,
+            "team": "GSW",
+            "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3926,
-    "total_franchise_historicas": 1097,
-    "cache_buster": 1798085693
+    "total_notificaciones_historicas": 3927,
+    "total_franchise_historicas": 1098,
+    "cache_buster": 1798085773
 }
