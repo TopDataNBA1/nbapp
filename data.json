@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:38:58",
+    "ultima_actualizacion": "02:40:20",
     "jornada_inici": 1798002026,
     "tablas": {
         "pts": [
@@ -194,9 +194,9 @@
                 "Rank": 139,
                 "Nombre": "Julius Randle",
                 "Team": "BKN",
-                "Hoy": 2,
-                "Total": 15830,
-                "Diff": "10",
+                "Hoy": 4,
+                "Total": 15832,
+                "Diff": "8",
                 "Antece": "Jack Twyman",
                 "Nota": "",
                 "game_status": "playing"
@@ -291,25 +291,25 @@
             },
             {
                 "Rank": 236,
+                "Nombre": "Trae Young",
+                "Team": "WAS",
+                "Hoy": 10,
+                "Total": 13017,
+                "Diff": "",
+                "Antece": "Jeff Mullins",
+                "Nota": "Mismo total",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 237,
                 "Nombre": "De'Aaron Fox",
                 "Team": "SAS",
                 "Hoy": 0,
                 "Total": 13015,
                 "Diff": "2",
-                "Antece": "Jeff Mullins",
+                "Antece": "Trae Young",
                 "Nota": "A tiro de 2",
                 "game_status": "inactive"
-            },
-            {
-                "Rank": 237,
-                "Nombre": "Trae Young",
-                "Team": "WAS",
-                "Hoy": 8,
-                "Total": 13015,
-                "Diff": "",
-                "Antece": "De'Aaron Fox",
-                "Nota": "Mismo total",
-                "game_status": "playing"
             }
         ],
         "trb": [
@@ -4126,9 +4126,9 @@
                 "Rank": 24,
                 "Nombre": "Victor Wembanyama",
                 "Stat": "PTS",
-                "Hoy": 8,
-                "Total": 5138,
-                "Diff": "43",
+                "Hoy": 10,
+                "Total": 5140,
+                "Diff": "41",
                 "Antece": "Terry Cummings",
                 "game_status": "playing"
             },
@@ -4156,9 +4156,9 @@
                 "Rank": 25,
                 "Nombre": "Stephon Castle",
                 "Stat": "AST",
-                "Hoy": 3,
-                "Total": 1044,
-                "Diff": "32",
+                "Hoy": 4,
+                "Total": 1045,
+                "Diff": "31",
                 "Antece": "Billy Paultz",
                 "game_status": "playing"
             },
@@ -4894,13 +4894,6 @@
     },
     "notificaciones": [
         {
-            "texto": "Malik Monk (1 three-pointer today) has passed Cuttino Mobley and is now ranked 154th all-time with 1,086.",
-            "foto": [
-                "collages/1797812552258795_collage_1797812552097846.png"
-            ],
-            "timestamp": 1797812552
-        },
-        {
             "texto": "📢🔝💯 James Harden today surpasses Jeff Green and now ranked 39th all time with 1,248 games",
             "foto": [
                 "collages/1797812552706930_collage_1797812552577973.png"
@@ -5592,6 +5585,13 @@
                 "collages/1798075536631324_collage_1798075536515220.png"
             ],
             "timestamp": 1798075536
+        },
+        {
+            "texto": "Trae Young (10 points today) has passed De'Aaron Fox and is now ranked 236th all-time with 13,017.",
+            "foto": [
+                "collages/1798076419835016_collage_1798076419718299.png"
+            ],
+            "timestamp": 1798076419
         }
     ],
     "notificaciones_franchise": [
@@ -6496,7 +6496,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 3896,
+    "total_notificaciones_historicas": 3897,
     "total_franchise_historicas": 1089,
-    "cache_buster": 1798076338
+    "cache_buster": 1798076420
 }
