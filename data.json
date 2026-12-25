@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "20:50:33",
+    "ultima_actualizacion": "20:51:52",
     "jornada_inici": 1798218667,
     "tablas": {
         "pts": [
@@ -7,9 +7,9 @@
                 "Rank": 38,
                 "Nombre": "Giannis Antetokounmpo",
                 "Team": "MIA",
-                "Hoy": 0,
-                "Total": 22299,
-                "Diff": "675",
+                "Hoy": 3,
+                "Total": 22302,
+                "Diff": "672",
                 "Antece": "Damian Lillard",
                 "Nota": "",
                 "game_status": "playing"
@@ -599,13 +599,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 204,
+                "Rank": 200,
                 "Nombre": "Klay Thompson",
                 "Team": "MIA",
-                "Hoy": 0,
-                "Total": 963,
+                "Hoy": 1,
+                "Total": 964,
                 "Diff": "",
-                "Antece": "Fred Brown",
+                "Antece": "Dick Snyder",
                 "Nota": "Mismo total",
                 "game_status": "playing"
             },
@@ -613,11 +613,11 @@
                 "Rank": 244,
                 "Nombre": "Giannis Antetokounmpo",
                 "Team": "MIA",
-                "Hoy": 0,
-                "Total": 923,
-                "Diff": "1",
+                "Hoy": 1,
+                "Total": 924,
+                "Diff": "",
                 "Antece": "Bob Cousy",
-                "Nota": "A tiro de 1",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             }
         ]
@@ -648,9 +648,9 @@
                 "Rank": 13,
                 "Nombre": "Jayson Tatum",
                 "Stat": "AST",
-                "Hoy": 0,
-                "Total": 2511,
-                "Diff": "52",
+                "Hoy": 1,
+                "Total": 2512,
+                "Diff": "51",
                 "Antece": "Tiny Archibald",
                 "game_status": "playing"
             },
@@ -678,9 +678,9 @@
                 "Rank": 9,
                 "Nombre": "Jayson Tatum",
                 "Stat": "BLK",
-                "Hoy": 0,
-                "Total": 404,
-                "Diff": "13",
+                "Hoy": 1,
+                "Total": 405,
+                "Diff": "12",
                 "Antece": "Reggie Lewis",
                 "game_status": "playing"
             },
@@ -738,9 +738,9 @@
                 "Rank": 18,
                 "Nombre": "Jayson Tatum",
                 "Stat": "G",
-                "Hoy": 0,
-                "Total": 628,
-                "Diff": "24",
+                "Hoy": 1,
+                "Total": 629,
+                "Diff": "23",
                 "Antece": "Don Chaney",
                 "game_status": "playing"
             }
@@ -770,9 +770,9 @@
                 "Rank": 3,
                 "Nombre": "Bam Adebayo",
                 "Stat": "AST",
-                "Hoy": 0,
-                "Total": 2379,
-                "Diff": "488",
+                "Hoy": 1,
+                "Total": 2380,
+                "Diff": "487",
                 "Antece": "Tim Hardaway",
                 "game_status": "playing"
             },
@@ -820,9 +820,9 @@
                 "Rank": 3,
                 "Nombre": "Bam Adebayo",
                 "Stat": "G",
-                "Hoy": 0,
-                "Total": 670,
-                "Diff": "30",
+                "Hoy": 1,
+                "Total": 671,
+                "Diff": "29",
                 "Antece": "700",
                 "game_status": "playing"
             }
@@ -1103,20 +1103,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Darius Garland (11 assists today) has passed Ish Smith and is now ranked 241st all-time with 3,045.",
-            "foto": [
-                "collages/1797830926941612_collage_1797830926774672.png"
-            ],
-            "timestamp": 1797830927
-        },
-        {
-            "texto": "📢HOF🏛️ Nikola Vučević (1 assist today) has passed Hakeem Olajuwon and is now ranked 238th all-time with 3,059.",
-            "foto": [
-                "collages/1797898483508843_collage_1797898483384884.png"
-            ],
-            "timestamp": 1797898483
-        },
         {
             "texto": "📢HOF🏛️ Grayson Allen (1 three-pointer today) has passed Andre Iguodala, Darius Garland and Tracy McGrady and is now ranked 157th all-time with 1,082.",
             "foto": [
@@ -1802,6 +1788,20 @@
                 "collages/1798228233428538_collage_1798228233328830.png"
             ],
             "timestamp": 1798228233
+        },
+        {
+            "texto": "📢HOF🏛️ Klay Thompson today surpasses Bill Cartwright, Bill Russell and Fred Brown and now ranked 200th all time with 964 games",
+            "foto": [
+                "collages/1798228311690058_collage_1798228311615861.png"
+            ],
+            "timestamp": 1798228311
+        },
+        {
+            "texto": "Giannis Antetokounmpo today surpasses Jalen Rose and Mark Aguirre and now ranked 244th all time with 924 games",
+            "foto": [
+                "collages/1798228311875121_collage_1798228311785078.png"
+            ],
+            "timestamp": 1798228311
         }
     ],
     "notificaciones_franchise": [
@@ -2706,7 +2706,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3931,
+    "total_notificaciones_historicas": 3933,
     "total_franchise_historicas": 1104,
-    "cache_buster": 1798228233
+    "cache_buster": 1798228312
 }
