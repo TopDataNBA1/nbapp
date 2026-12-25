@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "19:33:25",
+    "ultima_actualizacion": "19:34:29",
     "jornada_inici": 1798218667,
     "tablas": {
         "pts": [
@@ -7,9 +7,9 @@
                 "Rank": 112,
                 "Nombre": "Karl-Anthony Towns",
                 "Team": "NYK",
-                "Hoy": 10,
-                "Total": 16992,
-                "Diff": "8",
+                "Hoy": 13,
+                "Total": 16995,
+                "Diff": "5",
                 "Antece": "17000",
                 "Nota": "",
                 "game_status": "playing"
@@ -156,9 +156,9 @@
                 "Rank": 93,
                 "Nombre": "Karl-Anthony Towns",
                 "Team": "NYK",
-                "Hoy": 0,
-                "Total": 1279,
-                "Diff": "4",
+                "Hoy": 1,
+                "Total": 1280,
+                "Diff": "3",
                 "Antece": "Mookie Blaylock",
                 "Nota": "",
                 "game_status": "playing"
@@ -335,13 +335,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 22,
+                "Rank": 21,
                 "Nombre": "Josh Hart",
                 "Stat": "STL",
-                "Hoy": 0,
-                "Total": 336,
-                "Diff": "0",
-                "Antece": "Greg Anthony",
+                "Hoy": 1,
+                "Total": 337,
+                "Diff": "5",
+                "Antece": "Stephon Marbury",
                 "game_status": "playing"
             },
             {
@@ -398,9 +398,9 @@
                 "Rank": 23,
                 "Nombre": "Karl-Anthony Towns",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 304,
-                "Diff": "2",
+                "Hoy": 1,
+                "Total": 305,
+                "Diff": "1",
                 "Antece": "Quentin Grimes",
                 "game_status": "playing"
             }
@@ -1271,15 +1271,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Josh Giddey (9 assists today) has passed Ben Gordon and is now ranked 21st in Bulls history with 1,193.",
-            "foto": [
-                "collages/1797207935607517_collage_1797207935499565.png"
-            ],
-            "timestamp": 1797207935,
-            "team": "CHI",
-            "type": "franchise"
-        },
         {
             "texto": "Jakob Poeltl (1 assist today) has passed Andrea Bargnani and is now ranked 23rd in Raptors history with 545.",
             "foto": [
@@ -2170,9 +2161,18 @@
             "timestamp": 1798219306,
             "team": "SAS",
             "type": "franchise_milestone"
+        },
+        {
+            "texto": "Josh Hart (1 steal today) has passed Greg Anthony and is now ranked 21st in Knicks history with 337.",
+            "foto": [
+                "collages/1798223669602529_collage_1798223669502658.png"
+            ],
+            "timestamp": 1798223669,
+            "team": "NYK",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3928,
-    "total_franchise_historicas": 1101,
-    "cache_buster": 1798223605
+    "total_franchise_historicas": 1102,
+    "cache_buster": 1798223669
 }
