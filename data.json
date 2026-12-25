@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "22:38:46",
+    "ultima_actualizacion": "22:40:00",
     "jornada_inici": 1798218667,
     "tablas": {
         "pts": [
@@ -497,11 +497,11 @@
                 "Rank": 117,
                 "Nombre": "Derrick White",
                 "Team": "BOS",
-                "Hoy": 1,
-                "Total": 1211,
-                "Diff": "2",
+                "Hoy": 2,
+                "Total": 1212,
+                "Diff": "1",
                 "Antece": "Jeff Green",
-                "Nota": "",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
             {
@@ -935,13 +935,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 7,
+                "Rank": 6,
                 "Nombre": "Derrick White",
                 "Stat": "3PM",
-                "Hoy": 1,
-                "Total": 911,
-                "Diff": "0",
-                "Antece": "Marcus Smart",
+                "Hoy": 2,
+                "Total": 912,
+                "Diff": "24",
+                "Antece": "Payton Pritchard",
                 "game_status": "playing"
             },
             {
@@ -2170,15 +2170,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "📢🔝🔟 Derrick White (3 three-pointers today) becomes the 7th player to reach 900 three-pointers with Celtics.",
-            "foto": [
-                "collages/1797214502797397_collage_1797214502716422.png"
-            ],
-            "timestamp": 1797214502,
-            "team": "BOS",
-            "type": "franchise_milestone"
-        },
-        {
             "texto": "📢HOF🏛️ Jayson Tatum today surpasses Frank Ramsey and is now ranked 18th in Celtics history with 624 games.",
             "foto": [
                 "collages/1797214503083431_collage_1797214502939350.png"
@@ -3068,9 +3059,18 @@
             "timestamp": 1798226466,
             "team": "NYK",
             "type": "franchise"
+        },
+        {
+            "texto": "📢🔝🔟 Derrick White (2 three-pointers today) has passed Marcus Smart and is now ranked 6th in Celtics history with 912.",
+            "foto": [
+                "collages/1798234800217086_collage_1798234800101665.png"
+            ],
+            "timestamp": 1798234800,
+            "team": "BOS",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3938,
-    "total_franchise_historicas": 1104,
-    "cache_buster": 1798234726
+    "total_franchise_historicas": 1105,
+    "cache_buster": 1798234800
 }
