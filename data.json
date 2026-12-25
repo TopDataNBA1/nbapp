@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "20:19:51",
+    "ultima_actualizacion": "20:21:06",
     "jornada_inici": 1798218667,
     "tablas": {
         "pts": [
@@ -398,11 +398,11 @@
                 "Rank": 178,
                 "Nombre": "Jalen Brunson",
                 "Team": "NYK",
-                "Hoy": 0,
-                "Total": 1043,
-                "Diff": "1",
+                "Hoy": 1,
+                "Total": 1044,
+                "Diff": "",
                 "Antece": "Isaiah Thomas",
-                "Nota": "A tiro de 1",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -832,9 +832,9 @@
                 "Rank": 15,
                 "Nombre": "Jalen Brunson",
                 "Stat": "PTS",
-                "Hoy": 18,
-                "Total": 8219,
-                "Diff": "39",
+                "Hoy": 21,
+                "Total": 8222,
+                "Diff": "36",
                 "Antece": "Gerald Wilkins",
                 "game_status": "playing"
             },
@@ -879,13 +879,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 4,
+                "Rank": 3,
                 "Nombre": "Jalen Brunson",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 762,
-                "Diff": "0",
-                "Antece": "Carmelo Anthony",
+                "Hoy": 1,
+                "Total": 763,
+                "Diff": "37",
+                "Antece": "800",
                 "game_status": "playing"
             },
             {
@@ -954,9 +954,9 @@
                 "Rank": 21,
                 "Nombre": "Devin Vassell",
                 "Stat": "PTS",
-                "Hoy": 10,
-                "Total": 5570,
-                "Diff": "56",
+                "Hoy": 13,
+                "Total": 5573,
+                "Diff": "53",
                 "Antece": "Mark Olberding",
                 "game_status": "playing"
             },
@@ -994,9 +994,9 @@
                 "Rank": 25,
                 "Nombre": "Stephon Castle",
                 "Stat": "AST",
-                "Hoy": 6,
-                "Total": 1054,
-                "Diff": "22",
+                "Hoy": 7,
+                "Total": 1055,
+                "Diff": "21",
                 "Antece": "Billy Paultz",
                 "game_status": "playing"
             },
@@ -1034,9 +1034,9 @@
                 "Rank": 4,
                 "Nombre": "Devin Vassell",
                 "Stat": "3PM",
-                "Hoy": 2,
-                "Total": 836,
-                "Diff": "64",
+                "Hoy": 3,
+                "Total": 837,
+                "Diff": "63",
                 "Antece": "900",
                 "game_status": "playing"
             },
@@ -1805,15 +1805,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "📢HOF🏛️ Josh Giddey (11 assists today) has passed Ben Gordon and Artis Gilmore and is now ranked 21st in Bulls history with 1,195.",
-            "foto": [
-                "collages/1797214502650444_collage_1797214502538481.png"
-            ],
-            "timestamp": 1797214502,
-            "team": "CHI",
-            "type": "franchise"
-        },
         {
             "texto": "📢🔝🔟 Derrick White (3 three-pointers today) becomes the 7th player to reach 900 three-pointers with Celtics.",
             "foto": [
@@ -2704,9 +2695,18 @@
             "timestamp": 1798226391,
             "team": "SAS",
             "type": "franchise"
+        },
+        {
+            "texto": "📢🔝3️⃣ 📢HOF🏛️ Jalen Brunson (1 three-pointer today) has passed Carmelo Anthony and is now ranked 3rd in Knicks history with 763.",
+            "foto": [
+                "collages/1798226466515794_collage_1798226466382833.png"
+            ],
+            "timestamp": 1798226466,
+            "team": "NYK",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3929,
-    "total_franchise_historicas": 1103,
-    "cache_buster": 1798226391
+    "total_franchise_historicas": 1104,
+    "cache_buster": 1798226466
 }
