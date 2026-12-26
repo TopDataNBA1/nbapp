@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "21:44:11",
+    "ultima_actualizacion": "21:45:26",
     "jornada_inici": 1798261204,
     "tablas": {
         "pts": [
@@ -189,11 +189,11 @@
                 "Rank": 136,
                 "Nombre": "Dennis Schröder",
                 "Team": "CHA",
-                "Hoy": 0,
-                "Total": 1150,
-                "Diff": "1",
+                "Hoy": 1,
+                "Total": 1151,
+                "Diff": "",
                 "Antece": "Coby White",
-                "Nota": "A tiro de 1",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -368,13 +368,13 @@
                 "game_status": "finished"
             },
             {
-                "Rank": 233,
+                "Rank": 232,
                 "Nombre": "Dennis Schröder",
                 "Team": "CHA",
-                "Hoy": 0,
-                "Total": 930,
+                "Hoy": 1,
+                "Total": 931,
                 "Diff": "1",
-                "Antece": "Eric Gordon",
+                "Antece": "Jerry West",
                 "Nota": "A tiro de 1",
                 "game_status": "playing"
             }
@@ -661,20 +661,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Tobias Harris (2 rebounds today) has passed Zaza Pachulia and is now ranked 172nd all-time with 6,316.",
-            "foto": [
-                "collages/1797907485524339_collage_1797907485427370.png"
-            ],
-            "timestamp": 1797907485
-        },
-        {
-            "texto": "Jerami Grant (2 three-pointers today) has passed Kelly Oubre Jr. and is now ranked 146th all-time with 1,111.",
-            "foto": [
-                "collages/1797908597117640_collage_1797908597017686.png"
-            ],
-            "timestamp": 1797908597
-        },
         {
             "texto": "Tobias Harris (16 points today) has passed Tiny Archibald and is now ranked 120th all-time with 16,483.",
             "foto": [
@@ -1360,6 +1346,20 @@
                 "collages/1798316939855403_collage_1798316939746179.png"
             ],
             "timestamp": 1798316939
+        },
+        {
+            "texto": "Dennis Schröder (1 three-pointer today) has passed Goran Dragić and Wesley Person and is now ranked 136th all-time with 1,151.",
+            "foto": [
+                "collages/1798317925685394_collage_1798317925591646.png"
+            ],
+            "timestamp": 1798317925
+        },
+        {
+            "texto": "Dennis Schröder today surpasses Rick Fox and now ranked 232nd all time with 931 games",
+            "foto": [
+                "collages/1798317925911889_collage_1798317925810392.png"
+            ],
+            "timestamp": 1798317925
         }
     ],
     "notificaciones_franchise": [
@@ -2264,7 +2264,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3959,
+    "total_notificaciones_historicas": 3961,
     "total_franchise_historicas": 1107,
-    "cache_buster": 1798317851
+    "cache_buster": 1798317926
 }
