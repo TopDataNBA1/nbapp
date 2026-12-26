@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "21:48:18",
+    "ultima_actualizacion": "21:52:54",
     "jornada_inici": 1798261204,
     "tablas": {
         "pts": [
@@ -176,25 +176,25 @@
             },
             {
                 "Rank": 135,
+                "Nombre": "Dennis Schröder",
+                "Team": "CHA",
+                "Hoy": 2,
+                "Total": 1152,
+                "Diff": "1",
+                "Antece": "Jameer Nelson",
+                "Nota": "A tiro de 1",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 136,
                 "Nombre": "Coby White",
                 "Team": "CHA",
                 "Hoy": 0,
                 "Total": 1151,
-                "Diff": "2",
-                "Antece": "Jameer Nelson",
-                "Nota": "",
+                "Diff": "1",
+                "Antece": "Dennis Schröder",
+                "Nota": "A tiro de 1",
                 "game_status": "inactive"
-            },
-            {
-                "Rank": 136,
-                "Nombre": "Dennis Schröder",
-                "Team": "CHA",
-                "Hoy": 1,
-                "Total": 1151,
-                "Diff": "",
-                "Antece": "Coby White",
-                "Nota": "Mismo total",
-                "game_status": "playing"
             },
             {
                 "Rank": 155,
@@ -661,13 +661,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Tobias Harris (16 points today) has passed Tiny Archibald and is now ranked 120th all-time with 16,483.",
-            "foto": [
-                "collages/1797908970590767_collage_1797908970484038.png"
-            ],
-            "timestamp": 1797908970
-        },
         {
             "texto": "Jerami Grant (3 three-pointers today) has passed Gordon Hayward and is now ranked 145th all-time with 1,112.",
             "foto": [
@@ -1360,6 +1353,13 @@
                 "collages/1798317925911889_collage_1798317925810392.png"
             ],
             "timestamp": 1798317925
+        },
+        {
+            "texto": "Dennis Schröder (2 three-pointers today) has passed Coby White and is now ranked 135th all-time with 1,152.",
+            "foto": [
+                "collages/1798318374130474_collage_1798318374028161.png"
+            ],
+            "timestamp": 1798318374
         }
     ],
     "notificaciones_franchise": [
@@ -2264,7 +2264,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3961,
+    "total_notificaciones_historicas": 3962,
     "total_franchise_historicas": 1107,
-    "cache_buster": 1798318098
+    "cache_buster": 1798318374
 }
