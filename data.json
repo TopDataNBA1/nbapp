@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "03:02:16",
+    "ultima_actualizacion": "03:03:29",
     "jornada_inici": 1798218667,
     "tablas": {
         "pts": [
@@ -196,9 +196,9 @@
                 "Rank": 34,
                 "Nombre": "Rudy Gobert",
                 "Team": "MIN",
-                "Hoy": 8,
-                "Total": 10883,
-                "Diff": "16",
+                "Hoy": 9,
+                "Total": 10884,
+                "Diff": "15",
                 "Antece": "DeAndre Jordan",
                 "Nota": "",
                 "game_status": "playing"
@@ -571,14 +571,14 @@
                 "game_status": "finished"
             },
             {
-                "Rank": 128,
+                "Rank": 127,
                 "Nombre": "Donte DiVincenzo",
                 "Team": "MIN",
-                "Hoy": 2,
-                "Total": 1163,
-                "Diff": "",
-                "Antece": "Antawn Jamison",
-                "Nota": "Mismo total",
+                "Hoy": 3,
+                "Total": 1164,
+                "Diff": "3",
+                "Antece": "Quentin Richardson",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -1159,9 +1159,9 @@
                 "Rank": 4,
                 "Nombre": "Rudy Gobert",
                 "Stat": "REB",
-                "Hoy": 8,
-                "Total": 3764,
-                "Diff": "236",
+                "Hoy": 9,
+                "Total": 3765,
+                "Diff": "235",
                 "Antece": "4000",
                 "game_status": "playing"
             },
@@ -1286,13 +1286,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 10,
+                "Rank": 9,
                 "Nombre": "Donte DiVincenzo",
                 "Stat": "3PM",
-                "Hoy": 2,
-                "Total": 420,
-                "Diff": "0",
-                "Antece": "Mike Conley",
+                "Hoy": 3,
+                "Total": 421,
+                "Diff": "19",
+                "Antece": "Kevin Love",
                 "game_status": "playing"
             },
             {
@@ -1888,13 +1888,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "📢🔝💯 📢HOF🏛️ Devin Booker (9 points today) has passed Isiah Thomas and Kyrie Irving and is now ranked 71st all-time with 18,823.",
-            "foto": [
-                "collages/1797903230826742_collage_1797903230742601.png"
-            ],
-            "timestamp": 1797903230
-        },
         {
             "texto": "Jerami Grant (2 blocks today) becomes the 160th player to reach 800",
             "foto": [
@@ -2587,18 +2580,16 @@
                 "collages/1798248925374490_collage_1798248925292248.png"
             ],
             "timestamp": 1798248925
+        },
+        {
+            "texto": "Donte DiVincenzo (3 three-pointers today) has passed Antawn Jamison and Kevin Huerter and is now ranked 127th all-time with 1,164.",
+            "foto": [
+                "collages/1798250609496951_collage_1798250609430368.png"
+            ],
+            "timestamp": 1798250609
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Victor Wembanyama (36 points today) becomes the 24th player to reach 5,000 points with Spurs.",
-            "foto": [
-                "collages/1797214584983922_collage_1797214584915944.png"
-            ],
-            "timestamp": 1797214584,
-            "team": "SAS",
-            "type": "franchise_milestone"
-        },
         {
             "texto": "Derik Queen (1 block today) becomes the 25th player to reach 100 blocks with Pelicans.",
             "foto": [
@@ -3489,9 +3480,18 @@
             "timestamp": 1798247619,
             "team": "OKC",
             "type": "franchise"
+        },
+        {
+            "texto": "📢🔝🔟 Donte DiVincenzo (3 three-pointers today) has passed Mike Conley and is now ranked 9th in Timberwolves history with 421.",
+            "foto": [
+                "collages/1798250609780332_collage_1798250609676231.png"
+            ],
+            "timestamp": 1798250609,
+            "team": "MIN",
+            "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3943,
-    "total_franchise_historicas": 1106,
-    "cache_buster": 1798250536
+    "total_notificaciones_historicas": 3944,
+    "total_franchise_historicas": 1107,
+    "cache_buster": 1798250609
 }
