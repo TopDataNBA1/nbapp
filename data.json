@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "23:22:57",
+    "ultima_actualizacion": "23:24:11",
     "jornada_inici": 1798261204,
     "tablas": {
         "pts": [
@@ -230,14 +230,14 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 130,
+                "Rank": 128,
                 "Nombre": "Royce O'Neale",
                 "Team": "CHA",
-                "Hoy": 1,
-                "Total": 1163,
-                "Diff": "",
-                "Antece": "Kevin Huerter",
-                "Nota": "Mismo total",
+                "Hoy": 2,
+                "Total": 1164,
+                "Diff": "1",
+                "Antece": "Donte DiVincenzo",
+                "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
             {
@@ -247,7 +247,7 @@
                 "Hoy": 0,
                 "Total": 1160,
                 "Diff": "3",
-                "Antece": "Royce O'Neale",
+                "Antece": "Kevin Huerter",
                 "Nota": "",
                 "game_status": "finished"
             },
@@ -836,9 +836,9 @@
                 "Rank": 15,
                 "Nombre": "Andrew Nembhard",
                 "Stat": "AST",
-                "Hoy": 1,
-                "Total": 1583,
-                "Diff": "47",
+                "Hoy": 2,
+                "Total": 1584,
+                "Diff": "46",
                 "Antece": "George McGinnis",
                 "game_status": "playing"
             },
@@ -957,13 +957,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "📢🔝2️⃣5️⃣ DeMar DeRozan (6 points today) has passed Stephen Curry and is now ranked 15th all-time with 26,962.",
-            "foto": [
-                "collages/1797912859060626_collage_1797912858959614.png"
-            ],
-            "timestamp": 1797912859
-        },
         {
             "texto": "Brook Lopez (4 three-pointers today) has passed Jae Crowder and Joe Ingles and is now ranked 107th all-time with 1,235.",
             "foto": [
@@ -1656,6 +1649,13 @@
                 "collages/1798323342838394_collage_1798323342751677.png"
             ],
             "timestamp": 1798323342
+        },
+        {
+            "texto": "Royce O'Neale (2 three-pointers today) has passed Antawn Jamison and Kevin Huerter and is now ranked 128th all-time with 1,164.",
+            "foto": [
+                "collages/1798323850792253_collage_1798323850732388.png"
+            ],
+            "timestamp": 1798323850
         }
     ],
     "notificaciones_franchise": [
@@ -2560,7 +2560,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 3964,
+    "total_notificaciones_historicas": 3965,
     "total_franchise_historicas": 1107,
-    "cache_buster": 1798323777
+    "cache_buster": 1798323851
 }
