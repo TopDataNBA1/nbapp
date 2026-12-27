@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Player · Top Data NBA</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0f0f1b;color:#e0e0e0;font-family:'Roboto',sans-serif;min-height:100vh;}
+.topbar{display:flex;align-items:center;gap:12px;padding:10px 12px;background:rgba(0,0,0,.9);border-bottom:3px solid #ff4655;}
+.topbar a{color:#fff;text-decoration:none;font-family:'Orbitron',sans-serif;font-size:.95em;background:rgba(255,70,85,.25);padding:6px 12px;border-radius:8px;}
+.topbar a:hover{background:#ff4655;}
+.topbar .t{font-family:'Orbitron',sans-serif;color:#ff4655;font-weight:800;}
+.wrap{max-width:720px;margin:0 auto;padding:18px 12px 40px;}
+.hero{display:flex;flex-direction:column;align-items:center;gap:10px;margin-bottom:22px;}
+.photo,.nophoto{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid #ff4655;box-shadow:0 0 18px rgba(255,70,85,.6);background:#1e1e2e;}
+.nophoto{display:flex;align-items:center;justify-content:center;font-family:'Orbitron',sans-serif;font-size:2.6em;color:#ff4655;}
+h1{margin:0;font-family:'Orbitron',sans-serif;font-size:1.5em;text-align:center;color:#fff;}
+h2{font-family:'Orbitron',sans-serif;font-size:1.05em;color:#ffaa00;margin:26px 0 10px;border-bottom:1px solid rgba(255,170,0,.35);padding-bottom:6px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;}
+.card{background:rgba(30,30,46,.95);border-radius:12px;padding:12px 10px;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.5);}
+.card .lab{font-size:.8em;color:#9a9ab0;text-transform:uppercase;letter-spacing:.05em;}
+.card .rk{font-family:'Orbitron',sans-serif;font-size:1.9em;color:#ff4655;margin:4px 0;}
+.card .tot{font-size:.95em;color:#e0e0e0;}
+.team{margin-bottom:16px;}
+.team .tn{font-weight:700;color:#fff;margin:0 0 6px 2px;}
+.msg{text-align:center;color:#888;padding:40px 10px;}
+</style>
+</head>
+<body>
+<div class="topbar"><a href="javascript:history.length>1?history.back():location.href='index.html'">← Back</a><span class="t">TOP DATA NBA</span></div>
+<div class="wrap" id="app"><div class="msg">Loading…</div></div>
+<script>
+const RAW_BASE = 'https://raw.githubusercontent.com/TopDataNBA1/nbapp/main/';
+const STAT_LABEL = {pts:'Points', trb:'Rebounds', ast:'Assists', stl:'Steals', blk:'Blocks', fg3:'3-Pointers', g:'Games'};
+const STAT_ORDER = ['pts','trb','ast','stl','blk','fg3','g'];
+
+function cleanName(t){
+    return String(t||'').replace(/^(?:[\u{1F000}-\u{1FFFF}\u2600-\u27FF\uFE0F\u20E3\u200D\s]|[0-9#*](?=\uFE0F?\u20E3)|HOF(?=[\s\u{1F000}-\u{1FFFF}]))+/u,'').replace(/\*/g,'').trim();
+}
+function normKey(t){
+    return cleanName(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z0-9 ]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
+}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function ordinal(n){const v=n%100;if(v>=11&&v<=13)return n+'th';return n+({1:'st',2:'nd',3:'rd'}[n%10]||'th');}
+
+async function main(){
+    const app = document.getElementById('app');
+    const nom = cleanName(new URLSearchParams(location.search).get('nom'));
+    if(!nom){ app.innerHTML = '<div class="msg">No player selected.</div>'; return; }
+    document.title = nom + ' · Top Data NBA';
+    let data;
+    try{
+        const r = await fetch(RAW_BASE + 'jugadors.json?t=' + Date.now());
+        if(!r.ok) throw new Error(r.status);
+        data = await r.json();
+    }catch(e){
+        app.innerHTML = '<div class="msg">Could not load player data. Try again in a moment.</div>';
+        return;
+    }
+    const p = data[normKey(nom)];
+    const shown = p ? p.nombre : nom;
+    const initials = shown.split(' ').map(w=>w[0]).join('').slice(0,2).toUpperCase();
+    let html = '<div class="hero">';
+    html += (p && p.foto)
+        ? `<img class="photo" src="${RAW_BASE}photos/${encodeURIComponent(p.foto)}" alt="${esc(shown)}" onerror="this.outerHTML='<div class=&quot;nophoto&quot;>${esc(initials)}</div>'">`
+        : `<div class="nophoto">${esc(initials)}</div>`;
+    html += `<h1>${esc(shown)}</h1></div>`;
+
+    if(!p){
+        html += '<div class="msg">This player is not in any ranking yet.</div>';
+        app.innerHTML = html; return;
+    }
+
+    const g = STAT_ORDER.filter(s=>p.global[s]);
+    html += '<h2>ALL-TIME (GLOBAL)</h2>';
+    html += g.length
+        ? '<div class="grid">' + g.map(s=>`<div class="card"><div class="lab">${STAT_LABEL[s]}</div><div class="rk">${ordinal(p.global[s].rank)}</div><div class="tot">${p.global[s].total.toLocaleString('en-US')}</div></div>`).join('') + '</div>'
+        : '<div class="msg">Not in any global top 250.</div>';
+
+    const byTeam = {};
+    (p.franchise||[]).forEach(f=>{ (byTeam[f.team]=byTeam[f.team]||{name:f.name,rows:[]}).rows.push(f); });
+    const teams = Object.keys(byTeam).sort((a,b)=>byTeam[a].name.localeCompare(byTeam[b].name));
+    html += '<h2>FRANCHISE</h2>';
+    html += teams.length ? teams.map(t=>{
+        const rows = byTeam[t].rows.sort((a,b)=>STAT_ORDER.indexOf(a.stat)-STAT_ORDER.indexOf(b.stat));
+        return `<div class="team"><div class="tn">${esc(byTeam[t].name)}</div><div class="grid">` +
+            rows.map(f=>`<div class="card"><div class="lab">${STAT_LABEL[f.stat]}</div><div class="rk">${ordinal(f.rank)}</div><div class="tot">${f.total.toLocaleString('en-US')}</div></div>`).join('') + '</div></div>';
+    }).join('') : '<div class="msg">Not in any franchise ranking.</div>';
+    app.innerHTML = html;
+}
+main();
+</script>
+</body>
+</html>

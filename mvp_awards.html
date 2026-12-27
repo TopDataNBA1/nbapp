@@ -231,6 +231,8 @@ td.td-g { color: #aaa; vertical-align: middle; }
 }
 .award-info { flex: 1; min-width: 0; }
 .award-name { font-size: 0.88em; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pl{color:inherit;text-decoration:none;border-bottom:1px dotted rgba(255,255,255,.45);}
+.pl:hover{color:#ffaa00;border-bottom-color:#ffaa00;}
 .award-team { font-size: 0.72em; color: #888; margin-top: 1px; }
 .award-pts { font-family: 'Orbitron', sans-serif; font-size: 1em; color: #f0b429; font-weight: 700; text-align: right; white-space: nowrap; }
 .award-pts-label { font-size: 0.6em; color: #888; display: block; text-align: right; }
@@ -501,7 +503,7 @@ function buildMVP(data) {
             <td class="td-name" rowspan="2" style="vertical-align:middle">
                 <div style="display:flex;align-items:center;gap:8px">
                     <span class="td-rank">${i+1}</span>
-                    <span>${p.name}</span>
+                    <a class="pl" href="jugador.html?nom=${encodeURIComponent(p.name)}">${p.name}</a>
                 </div>
             </td>
             <td class="td-n" rowspan="2" style="vertical-align:middle">${p.N}</td>
@@ -640,7 +642,7 @@ function buildAwards(data) {
         row.appendChild(photo);
         const infoDiv = document.createElement('div');
         infoDiv.className = 'award-info';
-        infoDiv.innerHTML = `<div class="award-name">${info.name}</div><div class="award-team">${info.team || '—'}</div>`;
+        infoDiv.innerHTML = `<div class="award-name"><a class="pl" href="jugador.html?nom=${encodeURIComponent(info.name)}">${info.name}</a></div><div class="award-team">${info.team || '—'}</div>`;
         row.appendChild(infoDiv);
         const nDiv = document.createElement('div');
         nDiv.className = 'award-pts';
