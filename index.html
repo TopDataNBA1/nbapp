@@ -151,6 +151,8 @@
         .move-text{font-size:1.01em;line-height:1.52;color:#e0e0e0;text-align:center;}
         .move-text strong{color:#ffaa00;font-weight:700;}
         .move-time{color:#888;font-size:0.85em;font-style:italic;}
+        .pl{color:inherit;text-decoration:none;border-bottom:1px dotted rgba(255,255,255,.45);}
+        .pl:hover{color:#ffaa00;border-bottom-color:#ffaa00;}
 
         /* EMOJIS + SHARE EN UNA LÍNEA */
         .move-footer{display:inline-flex;align-items:center;gap:4px;vertical-align:middle;}
@@ -425,24 +427,6 @@
         color:white;
         box-shadow:0 0 10px #ff4655;
     }
-    .push-btn:active{
-        background:rgba(85,255,85,0.4);
-    }
-    .push-btn{
-        all:unset;
-        display:block;
-        width:100%;
-        box-sizing:border-box;
-        padding:10px 12px;
-        border-radius:10px;
-        border:1px solid #55ff55;
-        background:rgba(85,255,85,0.15);
-        color:#e0e0e0;
-        font-family:'Orbitron',sans-serif;
-        font-size:0.85em;
-        text-align:center;
-        cursor:pointer;
-    }
     .hidden{
         display:none !important;
     } 
@@ -451,9 +435,10 @@
     <script>
     window.OneSignalDeferred = window.OneSignalDeferred || [];
     OneSignalDeferred.push(async function(OneSignal) {
-        // Typical Site: la ruta del service worker es configura al panell de OneSignal, no ací
         await OneSignal.init({
-            appId: "7d1985a1-b7ee-42b0-b0c6-089032fd8124"
+            appId: "7d1985a1-b7ee-42b0-b0c6-089032fd8124",
+            serviceWorkerPath: "/OneSignalSDKWorker.js",
+            serviceWorkerParam: { scope: "/" }
         });
     });
     </script>
@@ -995,7 +980,7 @@
                             const tr = document.createElement('tr');
                             tr.innerHTML = `
                                 <td class="rank">${row.Rank}</td>
-                                <td class="player">${row.Nombre}</td>
+                                <td class="player">${playerLink(row.Nombre)}</td>
                                 <td class="team">${row.Team}</td>
                                 <td class="today" style="${todayStyle}">${hoy}</td>
                                 <td class="number"><strong>${Number(row.Total).toLocaleString()}</strong></td>
@@ -1012,6 +997,24 @@
         }
 
         // Función para convertir timestamp → "5m ago", "2h ago", "now", etc.
+        // === ENLLAÇ A LA FITXA DE JUGADOR ===
+        const _PFX_RE = /^(?:[\u{1F000}-\u{1FFFF}\u2600-\u27FF\uFE0F\u20E3\u200D\s]|[0-9#*](?=\uFE0F?\u20E3)|HOF(?=[\s\u{1F000}-\u{1FFFF}]))+/u;
+        function playerLink(nombre) {
+            const n = String(nombre == null ? '' : nombre).replace(/<[^>]*>/g, '').replace(/\*/g, '').trim();
+            if (!n) return nombre;
+            return `<a class="pl" href="jugador.html?nom=${encodeURIComponent(n)}">${nombre}</a>`;
+        }
+        function linkifyNotif(texto) {
+            const t = String(texto || '');
+            const m0 = t.match(_PFX_RE);
+            const pre = m0 ? m0[0] : '';
+            const rest = t.slice(pre.length);
+            const m = rest.match(/^(.+?)(?=\s+\(\d|\s+today\b)/);
+            if (!m || m[1].length > 40 || /[<>]/.test(m[1])) return t;
+            const nombre = m[1];
+            return pre + playerLink(nombre) + rest.slice(rest.indexOf(nombre) + nombre.length);
+        }
+
         function timeAgo(ts) {
             const now = Date.now() / 1000;
             const diff = Math.floor(now - ts);
@@ -1187,7 +1190,7 @@
                         if (fotos.length === 0) {
                             return `
                                 <div class="move-item">
-                                    <div class="move-text">${texto} <span class="move-time">(${cuando})</span> ${makeFooter(texto, cuando, n.timestamp)}</div>
+                                    <div class="move-text">${linkifyNotif(texto)} <span class="move-time">(${cuando})</span> ${makeFooter(texto, cuando, n.timestamp)}</div>
                                 </div>`;
                         }
 
@@ -1198,7 +1201,7 @@
                                     <div class="collage c1">
                                         <img src="${fotos[0]}" />
                                     </div>
-                                    <div class="move-text">${texto} <span class="move-time">(${cuando})</span> ${makeFooter(texto, cuando, n.timestamp)}</div>
+                                    <div class="move-text">${linkifyNotif(texto)} <span class="move-time">(${cuando})</span> ${makeFooter(texto, cuando, n.timestamp)}</div>
                                 </div>`;
                         }
 
@@ -1210,7 +1213,7 @@
                                         <img src="${fotos[0]}" />
                                         <img src="${fotos[1]}" />
                                     </div>
-                                    <div class="move-text">${texto} <span class="move-time">(${cuando})</span> ${makeFooter(texto, cuando, n.timestamp)}</div>
+                                    <div class="move-text">${linkifyNotif(texto)} <span class="move-time">(${cuando})</span> ${makeFooter(texto, cuando, n.timestamp)}</div>
                                 </div>`;
                         }
 
@@ -1225,7 +1228,7 @@
                                             <img src="${fotos[2]}" />
                                         </div>
                                     </div>
-                                    <div class="move-text">${texto} <span class="move-time">(${cuando})</span> ${makeFooter(texto, cuando, n.timestamp)}</div>
+                                    <div class="move-text">${linkifyNotif(texto)} <span class="move-time">(${cuando})</span> ${makeFooter(texto, cuando, n.timestamp)}</div>
                                 </div>`;
                         }
 
@@ -1235,7 +1238,7 @@
                                 <div class="collage c4">
                                     ${fotos.slice(0,4).map(f=>`<img src="${f}" />`).join("")}
                                 </div>
-                                <div class="move-text">${texto} <span class="move-time">(${cuando})</span> ${makeFooter(texto, cuando, n.timestamp)}</div>
+                                <div class="move-text">${linkifyNotif(texto)} <span class="move-time">(${cuando})</span> ${makeFooter(texto, cuando, n.timestamp)}</div>
                             </div>`;
                     }).join('');
                     
@@ -1296,7 +1299,7 @@
                         return `
                             <div class="move-item">
                                 ${collageHtml}
-                                <div class="move-text">${texto} <span class="move-time">(${cuando})</span> ${makeFooterTeams(texto, cuando, n.timestamp, team)}</div>
+                                <div class="move-text">${linkifyNotif(texto)} <span class="move-time">(${cuando})</span> ${makeFooterTeams(texto, cuando, n.timestamp, team)}</div>
                             </div>`;
                     }).join('');
                     
@@ -1465,7 +1468,7 @@
                             }
                             tr.innerHTML = `
                                 <td class="rank">${row.Rank}</td>
-                                <td class="player">${row.Nombre}</td>
+                                <td class="player">${playerLink(row.Nombre)}</td>
                                 <td class="stat-col">${statAbbr}</td>
                                 <td class="today" style="${todayStyle}">${hoy}</td>
                                 <td class="number"><strong>${Number(row.Total).toLocaleString()}</strong></td>
@@ -1520,26 +1523,19 @@
     <script>
     // lastTimestamp declarat globalment a dalt
 
-    // Timestamp més recent d'una llista de notificacions (0 si està buida)
-    function maxTimestamp(llista) {
-        return (llista || []).reduce((m, n) => Math.max(m, n.timestamp || 0), 0);
-    }
-
     async function checkLatestMoves() {
         console.log("CHECK ejecutado");
         try {
             const response = await fetchFileContent(currentDataFile);
             const data = await response.json();
 
-            // Mirar global i franchise: sona si qualsevol de les dues té una notificació nova
-            const currentTimestamp = Math.max(
-                maxTimestamp(data.notificaciones),
-                maxTimestamp(data.notificaciones_franchise)
-            );
-            if (!currentTimestamp) return;
+            const notis = data.notificaciones;
+            if (!notis || notis.length === 0) return;
 
-            if (lastTimestamp !== null && currentTimestamp > lastTimestamp) {
-                document.getElementById("notifSound").play().catch(() => {});
+            const currentTimestamp = notis[0].timestamp;
+
+            if (lastTimestamp !== null && currentTimestamp !== lastTimestamp) {
+                document.getElementById("notifSound").play();
             }
 
             lastTimestamp = currentTimestamp;
@@ -1742,13 +1738,6 @@
       </div>
     </div>
 
-    <!-- ESTAT PUSH + ACTIVAR -->
-    <div class="filter-group">
-      <div class="filter-title">Push status</div>
-      <div id="push-status" style="font-size:0.78em;line-height:1.6;color:#e0e0e0;word-break:break-all;margin-bottom:8px;">Loading...</div>
-      <button class="push-btn" onclick="enablePush()">Enable notifications on this device</button>
-    </div>
-
     <!-- DISABLE (común) -->
     <div class="filter-group">
       <button class="disable-btn" onclick="disableNotifications()">
@@ -1774,15 +1763,10 @@ function switchNotifScope(scope) {
 async function openFilters(){
     const overlay = document.getElementById('notif-overlay');
     overlay.classList.remove('hidden');
-    showPushStatus();
 
     // ✅ CARGAR TAGS DESDE ONESIGNAL
     OneSignalDeferred.push(async function(OneSignal){
         try {
-            // Demanar permís en clicar la campaneta (cal un clic de l'usuari en iPhone/Safari)
-            if (!OneSignal.Notifications.permission) {
-                await OneSignal.Notifications.requestPermission();
-            }
             const tags = await OneSignal.User.getTags();
             console.log("📊 Tags cargados desde OneSignal:", tags);
             
@@ -1845,67 +1829,6 @@ async function openFilters(){
                 });
             });
         }
-    });
-}
-
-// === ESTAT REAL DE LES NOTIFICACIONS PUSH EN AQUEST DISPOSITIU ===
-function showPushStatus(extra){
-    const box = document.getElementById('push-status');
-    OneSignalDeferred.push(async function(OneSignal){
-        try {
-            const nativePerm = ('Notification' in window) ? Notification.permission : 'not available';
-            const supported = OneSignal.Notifications.isPushSupported();
-            const subId = OneSignal.User.PushSubscription.id;
-            const optedIn = OneSignal.User.PushSubscription.optedIn;
-            let swScopes = 'none';
-            if ('serviceWorker' in navigator) {
-                const regs = await navigator.serviceWorker.getRegistrations();
-                if (regs.length) swScopes = regs.map(r => r.scope).join(', ');
-            }
-            const ok = (nativePerm === 'granted' && optedIn && subId);
-            box.innerHTML =
-                `Browser permission: <b>${nativePerm}</b><br>` +
-                `Push supported: <b>${supported}</b><br>` +
-                `Subscribed (OneSignal): <b>${optedIn}</b><br>` +
-                `Subscription ID: <b>${subId || 'none'}</b><br>` +
-                `Service worker: <b>${swScopes}</b><br>` +
-                (ok ? '<span style="color:#55ff55">✔ This device can receive push notifications</span>'
-                    : '<span style="color:#ffaa00">⚠ This device is NOT subscribed</span>') +
-                (extra ? '<br><span style="color:#ff5555">' + extra + '</span>' : '');
-        } catch (e) {
-            box.textContent = 'Error reading status: ' + e;
-        }
-    });
-}
-
-function enablePush(){
-    const box = document.getElementById('push-status');
-    if ('Notification' in window && Notification.permission === 'denied') {
-        box.innerHTML = '<span style="color:#ff5555">Notifications are blocked for this site in the browser. They must be allowed in the browser settings.</span>';
-        return;
-    }
-    box.innerHTML = '<span style="color:#ffaa00">Working...</span>';
-    OneSignalDeferred.push(async function(OneSignal){
-        let msg = '';
-        try {
-            // Si OneSignal no respon en 8 segons, continuem igualment
-            const timeout = new Promise(resolve => setTimeout(() => resolve('timeout'), 8000));
-            const r = await Promise.race([OneSignal.User.PushSubscription.optIn().then(() => 'ok'), timeout]);
-            if (r === 'timeout') msg += 'OneSignal optIn: no response after 8 s<br>';
-        } catch (e) {
-            msg += 'OneSignal optIn error: ' + (e && e.message ? e.message : e) + '<br>';
-        }
-        // Diagnòstic: si no hi ha service worker, provar de registrar-lo per veure l'error exacte
-        try {
-            const regs = await navigator.serviceWorker.getRegistrations();
-            if (!regs.length) {
-                await navigator.serviceWorker.register('/nbapp/OneSignalSDKWorker.js', { scope: '/nbapp/' });
-                msg += 'Service worker registered manually: OK<br>';
-            }
-        } catch (e) {
-            msg += 'Service worker register error: ' + (e && e.message ? e.message : e) + '<br>';
-        }
-        setTimeout(() => showPushStatus(msg), 2000);
     });
 }
 
@@ -2272,7 +2195,7 @@ async function updateTopMoves() {
                 <div style="position:absolute;top:10px;right:10px;font-size:1.2em;">${statEmoji}</div>
                 ${photoHtml}
                 <div class="move-text" style="margin-top:${fotosTop.length > 0 ? '0' : '25px'};">
-                    ${n.texto.replace(/<b>/g, '<strong>').replace(/<\/b>/g, '</strong>')}
+                    ${linkifyNotif(n.texto).replace(/<b>/g, '<strong>').replace(/<\/b>/g, '</strong>')}
                 </div>
                 <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
                     <div>${teamLabel} ${sourceLabel}</div>
@@ -2306,11 +2229,6 @@ OneSignalDeferred.push(async function(OneSignal) {
     const permission = await OneSignal.Notifications.permission;
     console.log("🔐 Permisos de notificaciones:", permission);
     
-    if(!permission){
+    if(permission === 'default'){
         console.log("⚠️ Pidiendo permisos...");
-        await OneSignal.Notifications.requestPermission();
-    }
-});
-</script>
-</body>
-</html>
+ 
