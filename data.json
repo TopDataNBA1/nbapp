@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:29:06",
+    "ultima_actualizacion": "04:30:20",
     "jornada_inici": 1798261204,
     "tablas": {
         "pts": [
@@ -442,9 +442,9 @@
                 "Rank": 60,
                 "Nombre": "Duncan Robinson",
                 "Team": "DET",
-                "Hoy": 3,
-                "Total": 1501,
-                "Diff": "10",
+                "Hoy": 4,
+                "Total": 1502,
+                "Diff": "9",
                 "Antece": "Bojan Bogdanović",
                 "Nota": "",
                 "game_status": "playing"
@@ -1244,10 +1244,10 @@
                 "Rank": 23,
                 "Nombre": "Duncan Robinson",
                 "Stat": "3PM",
-                "Hoy": 3,
-                "Total": 299,
-                "Diff": "1",
-                "Antece": "300",
+                "Hoy": 4,
+                "Total": 300,
+                "Diff": "2",
+                "Antece": "Blake Griffin",
                 "game_status": "playing"
             }
         ],
@@ -3300,15 +3300,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "Alex Sarr (2 blocks today) has passed Phil Chenier and is now ranked 22nd in Wizards history with 229.",
-            "foto": [
-                "collages/1797300259943735_collage_1797300259814447.png"
-            ],
-            "timestamp": 1797300259,
-            "team": "WAS",
-            "type": "franchise"
-        },
-        {
             "texto": "Collin Gillespie (3 three-pointers today) has passed Rex Chapman and is now ranked 18th in Suns history with 325.",
             "foto": [
                 "collages/1797303070963815_collage_1797303070855596.png"
@@ -4198,9 +4189,18 @@
             "timestamp": 1798336490,
             "team": "ORL",
             "type": "franchise"
+        },
+        {
+            "texto": "Duncan Robinson (4 three-pointers today) becomes the 23rd player to reach 300 three-pointers with Pistons.",
+            "foto": [
+                "collages/1798342220689554_collage_1798342220627043.png"
+            ],
+            "timestamp": 1798342220,
+            "team": "DET",
+            "type": "franchise_milestone"
         }
     ],
     "total_notificaciones_historicas": 3975,
-    "total_franchise_historicas": 1114,
-    "cache_buster": 1798342146
+    "total_franchise_historicas": 1115,
+    "cache_buster": 1798342220
 }
