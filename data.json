@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:30:20",
+    "ultima_actualizacion": "04:32:06",
     "jornada_inici": 1798261204,
     "tablas": {
         "pts": [
@@ -2006,7 +2006,7 @@
                 "Stat": "PTS",
                 "Hoy": 28,
                 "Total": 3450,
-                "Diff": "32",
+                "Diff": "34",
                 "Antece": "Norman Powell",
                 "game_status": "finished"
             },
@@ -2337,13 +2337,13 @@
         ],
         "CHI": [
             {
-                "Rank": 21,
+                "Rank": 20,
                 "Nombre": "Josh Giddey",
                 "Stat": "AST",
-                "Hoy": 9,
-                "Total": 1254,
-                "Diff": "0",
-                "Antece": "Jimmy Butler",
+                "Hoy": 10,
+                "Total": 1255,
+                "Diff": "43",
+                "Antece": "Nikola Vučević",
                 "game_status": "playing"
             },
             {
@@ -3300,15 +3300,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "Collin Gillespie (3 three-pointers today) has passed Rex Chapman and is now ranked 18th in Suns history with 325.",
-            "foto": [
-                "collages/1797303070963815_collage_1797303070855596.png"
-            ],
-            "timestamp": 1797303070,
-            "team": "PHO",
-            "type": "franchise"
-        },
-        {
             "texto": "Jaden McDaniels (4 rebounds today) becomes the 11th player to reach 2,000 rebounds with Timberwolves.",
             "foto": [
                 "collages/1797303228437831_collage_1797303228378419.png"
@@ -4198,9 +4189,18 @@
             "timestamp": 1798342220,
             "team": "DET",
             "type": "franchise_milestone"
+        },
+        {
+            "texto": "Josh Giddey (10 assists today) has passed Jimmy Butler and is now ranked 20th in Bulls history with 1,255.",
+            "foto": [
+                "collages/1798342325829289_collage_1798342325719916.png"
+            ],
+            "timestamp": 1798342325,
+            "team": "CHI",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3975,
-    "total_franchise_historicas": 1115,
-    "cache_buster": 1798342220
+    "total_franchise_historicas": 1116,
+    "cache_buster": 1798342326
 }
