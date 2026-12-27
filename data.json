@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:53:35",
+    "ultima_actualizacion": "02:54:50",
     "jornada_inici": 1798261204,
     "tablas": {
         "pts": [
@@ -1346,9 +1346,9 @@
                 "Rank": 22,
                 "Nombre": "Jalen Suggs",
                 "Stat": "PTS",
-                "Hoy": 5,
-                "Total": 3671,
-                "Diff": "129",
+                "Hoy": 8,
+                "Total": 3674,
+                "Diff": "126",
                 "Antece": "Pat Garrity",
                 "game_status": "playing"
             },
@@ -1484,22 +1484,22 @@
             },
             {
                 "Rank": 22,
-                "Nombre": "Wendell Carter Jr.",
+                "Nombre": "Anthony Black",
                 "Stat": "STL",
-                "Hoy": 0,
-                "Total": 253,
-                "Diff": "27",
+                "Hoy": 3,
+                "Total": 254,
+                "Diff": "26",
                 "Antece": "Rashard Lewis",
                 "game_status": "playing"
             },
             {
                 "Rank": 23,
-                "Nombre": "Anthony Black",
+                "Nombre": "Wendell Carter Jr.",
                 "Stat": "STL",
-                "Hoy": 2,
+                "Hoy": 0,
                 "Total": 253,
-                "Diff": "0",
-                "Antece": "Wendell Carter Jr.",
+                "Diff": "1",
+                "Antece": "Anthony Black",
                 "game_status": "playing"
             },
             {
@@ -1564,23 +1564,23 @@
             },
             {
                 "Rank": 12,
+                "Nombre": "Jalen Suggs",
+                "Stat": "3PM",
+                "Hoy": 1,
+                "Total": 498,
+                "Diff": "2",
+                "Antece": "500",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 13,
                 "Nombre": "Franz Wagner",
                 "Stat": "3PM",
                 "Hoy": 0,
                 "Total": 497,
-                "Diff": "3",
-                "Antece": "500",
+                "Diff": "1",
+                "Antece": "Jalen Suggs",
                 "game_status": "inactive"
-            },
-            {
-                "Rank": 13,
-                "Nombre": "Jalen Suggs",
-                "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 497,
-                "Diff": "0",
-                "Antece": "Franz Wagner",
-                "game_status": "playing"
             },
             {
                 "Rank": 17,
@@ -3126,24 +3126,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "Brandon Miller (12 points today) has passed Rex Chapman and is now ranked 21st in Hornets history with 3,577.",
-            "foto": [
-                "collages/1797296774131946_collage_1797296774004329.png"
-            ],
-            "timestamp": 1797296774,
-            "team": "CHA",
-            "type": "franchise"
-        },
-        {
-            "texto": "Jalen Suggs (26 points today) has passed Victor Oladipo and is now ranked 23rd in Magic history with 3,552.",
-            "foto": [
-                "collages/1797299129975698_collage_1797299129876887.png"
-            ],
-            "timestamp": 1797299129,
-            "team": "ORL",
-            "type": "franchise"
-        },
-        {
             "texto": "Alex Sarr (2 blocks today) has passed Phil Chenier and is now ranked 22nd in Wizards history with 229.",
             "foto": [
                 "collages/1797300259943735_collage_1797300259814447.png"
@@ -4024,9 +4006,27 @@
             "timestamp": 1798335535,
             "team": "ORL",
             "type": "franchise"
+        },
+        {
+            "texto": "Anthony Black (3 steals today) has passed Wendell Carter Jr. and is now ranked 22nd in Magic history with 254.",
+            "foto": [
+                "collages/1798336489896511_collage_1798336489802766.png"
+            ],
+            "timestamp": 1798336489,
+            "team": "ORL",
+            "type": "franchise"
+        },
+        {
+            "texto": "Jalen Suggs (1 three-pointer today) has passed Franz Wagner and is now ranked 12th in Magic history with 498.",
+            "foto": [
+                "collages/1798336490052757_collage_1798336489959011.png"
+            ],
+            "timestamp": 1798336490,
+            "team": "ORL",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 3973,
-    "total_franchise_historicas": 1112,
-    "cache_buster": 1798336415
+    "total_franchise_historicas": 1114,
+    "cache_buster": 1798336490
 }
