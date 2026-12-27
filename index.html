@@ -985,7 +985,7 @@
                                 <td class="today" style="${todayStyle}">${hoy}</td>
                                 <td class="number"><strong>${Number(row.Total).toLocaleString()}</strong></td>
                                 <td class="diff number${mustBlink?' diff-blink':''}">${diff}</td>
-                                <td>${row.Antece||'-'}</td>`;
+                                <td>${anteceLink(row.Antece)}</td>`;
                             tbody.appendChild(tr);
                         });
                         tablesDiv.appendChild(card);
@@ -1012,7 +1012,24 @@
             const m = rest.match(/^(.+?)(?=\s+\(\d|\s+today\b)/);
             if (!m || m[1].length > 40 || /[<>]/.test(m[1])) return t;
             const nombre = m[1];
-            return pre + playerLink(nombre) + rest.slice(rest.indexOf(nombre) + nombre.length);
+            let tail = rest.slice(rest.indexOf(nombre) + nombre.length);
+            // Rivals: "has passed A, B and C and is now ranked" / "surpasses A and B and now ranked"
+            tail = tail.replace(/(\b(?:has passed|surpasses)\s+)(.+?)(\s+and\s+(?:is\s+)?now ranked)/, (all, a, lista, c) => {
+                if (lista.length > 120 || /[<>]/.test(lista)) return all;
+                return a + linkNames(lista) + c;
+            });
+            return pre + playerLink(nombre) + tail;
+        }
+        // "A, B and C" -> enllaços individuals
+        function linkNames(lista) {
+            return String(lista).split(/(,\s+|\s+and\s+)/).map((p, i) => i % 2 ? p : playerLink(p)).join('');
+        }
+        // Columna "Antece": nom de rival (enllaç) o número de fita (text)
+        function anteceLink(v) {
+            const a = String(v == null ? '' : v).trim();
+            if (!a || a === '-') return '-';
+            if (/^[\d.,\s]+$/.test(a)) return a;
+            return linkNames(a);
         }
 
         function timeAgo(ts) {
@@ -1473,7 +1490,7 @@
                                 <td class="today" style="${todayStyle}">${hoy}</td>
                                 <td class="number"><strong>${Number(row.Total).toLocaleString()}</strong></td>
                                 <td class="diff number${mustBlink?' diff-blink':''}">${diff}</td>
-                                <td>${row.Antece||'-'}</td>`;
+                                <td>${anteceLink(row.Antece)}</td>`;
                             tbody.appendChild(tr);
                         });
                         
