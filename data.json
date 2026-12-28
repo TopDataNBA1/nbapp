@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:03:35",
+    "ultima_actualizacion": "04:05:03",
     "jornada_inici": 1798347626,
     "tablas": {
         "pts": [
@@ -1665,11 +1665,11 @@
                 "Rank": 27,
                 "Nombre": "Stephen Curry",
                 "Team": "GSW",
-                "Hoy": 1,
-                "Total": 6815,
-                "Diff": "1",
+                "Hoy": 2,
+                "Total": 6816,
+                "Diff": "",
                 "Antece": "Mike Conley",
-                "Nota": "A tiro de 1",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -2794,9 +2794,9 @@
                 "Rank": 13,
                 "Nombre": "Draymond Green",
                 "Stat": "PTS",
-                "Hoy": 5,
-                "Total": 8334,
-                "Diff": "3",
+                "Hoy": 8,
+                "Total": 8337,
+                "Diff": "0",
                 "Antece": "Tim Hardaway",
                 "game_status": "playing"
             },
@@ -2824,9 +2824,9 @@
                 "Rank": 1,
                 "Nombre": "Stephen Curry",
                 "Stat": "AST",
-                "Hoy": 1,
-                "Total": 6815,
-                "Diff": "185",
+                "Hoy": 2,
+                "Total": 6816,
+                "Diff": "184",
                 "Antece": "7000",
                 "game_status": "playing"
             },
@@ -2894,9 +2894,9 @@
                 "Rank": 3,
                 "Nombre": "Draymond Green",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 856,
-                "Diff": "44",
+                "Hoy": 1,
+                "Total": 857,
+                "Diff": "43",
                 "Antece": "900",
                 "game_status": "playing"
             },
@@ -3210,9 +3210,9 @@
                 "Rank": 17,
                 "Nombre": "Rudy Gobert",
                 "Stat": "PTS",
-                "Hoy": 13,
-                "Total": 3992,
-                "Diff": "8",
+                "Hoy": 15,
+                "Total": 3994,
+                "Diff": "6",
                 "Antece": "4000",
                 "game_status": "playing"
             },
@@ -3257,13 +3257,13 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 24,
+                "Rank": 23,
                 "Nombre": "Jaden McDaniels",
                 "Stat": "AST",
-                "Hoy": 2,
-                "Total": 879,
-                "Diff": "0",
-                "Antece": "Tom Gugliotta",
+                "Hoy": 3,
+                "Total": 880,
+                "Diff": "7",
+                "Antece": "Sam Mitchell",
                 "game_status": "playing"
             },
             {
@@ -4724,9 +4724,9 @@
                 "Rank": 21,
                 "Nombre": "Cam Spencer",
                 "Stat": "AST",
-                "Hoy": 2,
-                "Total": 642,
-                "Diff": "51",
+                "Hoy": 3,
+                "Total": 643,
+                "Diff": "50",
                 "Antece": "Jaren Jackson Jr.",
                 "game_status": "playing"
             },
@@ -5541,15 +5541,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "📢🔝🔟 Jaden McDaniels (1 steal today) has passed Karl-Anthony Towns and is now ranked 5th in Timberwolves history with 453.",
-            "foto": [
-                "collages/1797478319597773_collage_1797478319498050.png"
-            ],
-            "timestamp": 1797478319,
-            "team": "MIN",
-            "type": "franchise"
-        },
         {
             "texto": "Joel Embiid (1 steal today) has passed Tyrese Maxey and is now ranked 17th in 76ers history with 453.",
             "foto": [
@@ -6440,9 +6431,18 @@
             "timestamp": 1798426613,
             "team": "IND",
             "type": "franchise_milestone"
+        },
+        {
+            "texto": "Jaden McDaniels (3 assists today) has passed Tom Gugliotta and is now ranked 23rd in Timberwolves history with 880.",
+            "foto": [
+                "collages/1798427103471900_collage_1798427103378174.png"
+            ],
+            "timestamp": 1798427103,
+            "team": "MIN",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 4031,
-    "total_franchise_historicas": 1135,
-    "cache_buster": 1798427015
+    "total_franchise_historicas": 1136,
+    "cache_buster": 1798427103
 }
