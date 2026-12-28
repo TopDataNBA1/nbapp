@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "03:54:02",
+    "ultima_actualizacion": "03:56:53",
     "jornada_inici": 1798347626,
     "tablas": {
         "pts": [
@@ -1885,9 +1885,9 @@
                 "Rank": 215,
                 "Nombre": "Jamal Murray",
                 "Team": "DEN",
-                "Hoy": 1,
-                "Total": 3202,
-                "Diff": "10",
+                "Hoy": 2,
+                "Total": 3203,
+                "Diff": "9",
                 "Antece": "Vinnie Johnson",
                 "Nota": "",
                 "game_status": "playing"
@@ -2600,9 +2600,9 @@
                 "Rank": 4,
                 "Nombre": "Jamal Murray",
                 "Stat": "AST",
-                "Hoy": 1,
-                "Total": 3202,
-                "Diff": "298",
+                "Hoy": 2,
+                "Total": 3203,
+                "Diff": "297",
                 "Antece": "3500",
                 "game_status": "playing"
             },
@@ -4670,10 +4670,10 @@
                 "Rank": 22,
                 "Nombre": "Obi Toppin",
                 "Stat": "3PM",
-                "Hoy": 2,
-                "Total": 299,
-                "Diff": "1",
-                "Antece": "300",
+                "Hoy": 3,
+                "Total": 300,
+                "Diff": "19",
+                "Antece": "Bojan Bogdanović",
                 "game_status": "playing"
             },
             {
@@ -4839,13 +4839,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Paul George today surpasses Ricky Pierce and now ranked 194th all time with 970 games",
-            "foto": [
-                "collages/1798228233428538_collage_1798228233328830.png"
-            ],
-            "timestamp": 1798228233
-        },
         {
             "texto": "📢HOF🏛️ Klay Thompson today surpasses Bill Cartwright, Bill Russell and Fred Brown and now ranked 200th all time with 964 games",
             "foto": [
@@ -5538,18 +5531,16 @@
                 "collages/1798426251364043_collage_1798426251254659.png"
             ],
             "timestamp": 1798426251
+        },
+        {
+            "texto": "Jamal Murray (2 assists today) has passed Rafer Alston and is now ranked 215th all-time with 3,203.",
+            "foto": [
+                "collages/1798426612999818_collage_1798426612890451.png"
+            ],
+            "timestamp": 1798426613
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Karl-Anthony Towns (1 three-pointer today) becomes the 25th player to reach 300 three-pointers with Knicks.",
-            "foto": [
-                "collages/1797477223851793_collage_1797477223786416.png"
-            ],
-            "timestamp": 1797477223,
-            "team": "NYK",
-            "type": "franchise_milestone"
-        },
         {
             "texto": "📢🔝🔟 Jaden McDaniels (1 steal today) has passed Karl-Anthony Towns and is now ranked 5th in Timberwolves history with 453.",
             "foto": [
@@ -6440,9 +6431,18 @@
             "timestamp": 1798424328,
             "team": "PHI",
             "type": "franchise"
+        },
+        {
+            "texto": "Obi Toppin (3 three-pointers today) becomes the 22nd player to reach 300 three-pointers with Pacers.",
+            "foto": [
+                "collages/1798426613249809_collage_1798426613187309.png"
+            ],
+            "timestamp": 1798426613,
+            "team": "IND",
+            "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 4030,
-    "total_franchise_historicas": 1134,
-    "cache_buster": 1798426442
+    "total_notificaciones_historicas": 4031,
+    "total_franchise_historicas": 1135,
+    "cache_buster": 1798426613
 }
