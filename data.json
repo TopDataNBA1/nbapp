@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "05:03:27",
+    "ultima_actualizacion": "05:05:06",
     "jornada_inici": 1798347626,
     "tablas": {
         "pts": [
@@ -372,9 +372,9 @@
                 "Rank": 34,
                 "Nombre": "Rudy Gobert",
                 "Team": "MIN",
-                "Hoy": 15,
-                "Total": 10903,
-                "Diff": "3",
+                "Hoy": 14,
+                "Total": 10902,
+                "Diff": "4",
                 "Antece": "DeAndre Jordan",
                 "Nota": "",
                 "game_status": "finished"
@@ -385,7 +385,7 @@
                 "Team": "ORL",
                 "Hoy": 7,
                 "Total": 10841,
-                "Diff": "62",
+                "Diff": "61",
                 "Antece": "Rudy Gobert",
                 "Nota": "",
                 "game_status": "finished"
@@ -3220,9 +3220,9 @@
                 "Rank": 4,
                 "Nombre": "Rudy Gobert",
                 "Stat": "REB",
-                "Hoy": 15,
-                "Total": 3784,
-                "Diff": "216",
+                "Hoy": 14,
+                "Total": 3783,
+                "Diff": "217",
                 "Antece": "4000",
                 "game_status": "finished"
             },
@@ -4731,13 +4731,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 21,
+                "Rank": 20,
                 "Nombre": "Zach Edey",
                 "Stat": "BLK",
-                "Hoy": 1,
-                "Total": 137,
-                "Diff": "0",
-                "Antece": "John Konchar",
+                "Hoy": 2,
+                "Total": 138,
+                "Diff": "16",
+                "Antece": "Zach Randolph",
                 "game_status": "playing"
             },
             {
@@ -5541,15 +5541,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "Onyeka Okongwu (3 three-pointers today) has passed Josh Smith and is now ranked 22nd in Hawks history with 268.",
-            "foto": [
-                "collages/1797562453385311_collage_1797562453286334.png"
-            ],
-            "timestamp": 1797562453,
-            "team": "ATL",
-            "type": "franchise"
-        },
         {
             "texto": "Dyson Daniels (2 steals today) has passed Dan Roundfield and is now ranked 19th in Hawks history with 450.",
             "foto": [
@@ -6440,9 +6431,18 @@
             "timestamp": 1798428796,
             "team": "MEM",
             "type": "franchise"
+        },
+        {
+            "texto": "Zach Edey (2 blocks today) has passed John Konchar and is now ranked 20th in Grizzlies history with 138.",
+            "foto": [
+                "collages/1798430706576740_collage_1798430706482993.png"
+            ],
+            "timestamp": 1798430706,
+            "team": "MEM",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 4035,
-    "total_franchise_historicas": 1137,
-    "cache_buster": 1798430607
+    "total_franchise_historicas": 1138,
+    "cache_buster": 1798430706
 }
