@@ -340,11 +340,15 @@ function parseNotif(texto) {
     return { name, cat };
 }
 
-function photoUrl(name) {
+function photoSlug(name) {
     // Format igual que download_photos.py: strip non-alpha, Title Case, spaces→guions, lowercase
-    const norm = name.replace(/[^a-zA-Z ]/g, '').trim()
+    return name.replace(/[^a-zA-Z ]/g, '').trim()
         .replace(/\s+/g, '-').toLowerCase();
-    return PHOTOS_BASE + norm + '.png';
+}
+function photoUrl(name) {
+    // Primer sense accents (Jokić → nikola-jokic.png); si no existeix, el format antic (lletres amb accent eliminades)
+    const plain = name.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    return PHOTOS_BASE + photoSlug(plain) + '.png';
 }
 
 function photoEl(name, cls) {
@@ -353,6 +357,8 @@ function photoEl(name, cls) {
     img.alt = name;
     img.className = cls;
     img.onerror = function() {
+        const old = PHOTOS_BASE + photoSlug(name) + '.png';
+        if (!this.dataset.retry && this.src !== old) { this.dataset.retry = '1'; this.src = old; return; }
         const div = document.createElement('div');
         div.className = cls.replace('player-photo','no-photo').replace('award-player-photo','award-no-photo');
         div.textContent = name.split(' ').map(w=>w[0]).join('').slice(0,2).toUpperCase();
