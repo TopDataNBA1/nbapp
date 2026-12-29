@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:48:31",
+    "ultima_actualizacion": "04:49:32",
     "jornada_inici": 1798505003,
     "tablas": {
         "pts": [
@@ -130,9 +130,9 @@
                 "Rank": 34,
                 "Nombre": "Rudy Gobert",
                 "Team": "MIN",
-                "Hoy": 1,
-                "Total": 10903,
-                "Diff": "9",
+                "Hoy": 2,
+                "Total": 10904,
+                "Diff": "8",
                 "Antece": "DeAndre Jordan",
                 "Nota": "",
                 "game_status": "playing"
@@ -1276,13 +1276,13 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 23,
+                "Rank": 22,
                 "Nombre": "Jamal Murray",
                 "Stat": "BLK",
-                "Hoy": 0,
-                "Total": 253,
-                "Diff": "0",
-                "Antece": "Peyton Watson",
+                "Hoy": 1,
+                "Total": 254,
+                "Diff": "6",
+                "Antece": "Carmelo Anthony",
                 "game_status": "playing"
             },
             {
@@ -1533,9 +1533,9 @@
                 "Rank": 4,
                 "Nombre": "Rudy Gobert",
                 "Stat": "REB",
-                "Hoy": 1,
-                "Total": 3784,
-                "Diff": "216",
+                "Hoy": 2,
+                "Total": 3785,
+                "Diff": "215",
                 "Antece": "4000",
                 "game_status": "playing"
             },
@@ -2881,15 +2881,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "Jaylin Williams (1 three-pointer today) has passed Thabo Sefolosha and is now ranked 24th in Thunder history with 266.",
-            "foto": [
-                "collages/1797641649996042_collage_1797641649885094.png"
-            ],
-            "timestamp": 1797641650,
-            "team": "OKC",
-            "type": "franchise"
-        },
-        {
             "texto": "Alperen Şengün today surpasses Trevor Ariza and is now ranked 23rd in Rockets history with 383 games.",
             "foto": [
                 "collages/1797642683910985_collage_1797642683810033.png"
@@ -3779,9 +3770,18 @@
             "timestamp": 1798512754,
             "team": "CLE",
             "type": "franchise_milestone"
+        },
+        {
+            "texto": "Jamal Murray (1 block today) has passed Peyton Watson and is now ranked 22nd in Nuggets history with 254.",
+            "foto": [
+                "collages/1798516172205544_collage_1798516172096171.png"
+            ],
+            "timestamp": 1798516172,
+            "team": "DEN",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 4055,
-    "total_franchise_historicas": 1145,
-    "cache_buster": 1798516111
+    "total_franchise_historicas": 1146,
+    "cache_buster": 1798516172
 }
