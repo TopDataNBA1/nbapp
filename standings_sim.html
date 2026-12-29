@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NBA Standings Simulator</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #2d3f5c;
@@ -27,7 +28,7 @@
     border-bottom: 1px solid var(--border);
     display: flex; align-items: center; gap: 16px;
   }
-  header h1 { font-size: 1.1rem; font-weight: 700; letter-spacing: .03em; }
+  header h1 { font-family: 'Orbitron', sans-serif; font-size: clamp(0.9em, 3.5vw, 1.5em); font-weight: 700; color: #ff4655; text-shadow: 0 0 10px #ff4655; }
   header .sub { font-size: .8rem; color: var(--text2); }
   .dot-live { width:8px; height:8px; border-radius:50%; background:var(--win); animation: pulse 1.5s infinite; }
   @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.3} }
