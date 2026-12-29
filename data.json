@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "04:09:46",
+    "ultima_actualizacion": "04:10:47",
     "jornada_inici": 1798505003,
     "tablas": {
         "pts": [
@@ -84,9 +84,9 @@
                 "Rank": 131,
                 "Nombre": "Donovan Mitchell",
                 "Team": "CLE",
-                "Hoy": 17,
-                "Total": 16072,
-                "Diff": "87",
+                "Hoy": 19,
+                "Total": 16074,
+                "Diff": "85",
                 "Antece": "Juwan Howard",
                 "Nota": "",
                 "game_status": "playing"
@@ -428,14 +428,14 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 116,
+                "Rank": 115,
                 "Nombre": "Derrick White",
                 "Team": "BOS",
-                "Hoy": 1,
-                "Total": 1213,
-                "Diff": "1",
-                "Antece": "Wayne Ellington",
-                "Nota": "A tiro de 1",
+                "Hoy": 2,
+                "Total": 1214,
+                "Diff": "",
+                "Antece": "Dennis Scott",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -538,14 +538,14 @@
                 "game_status": "not_started"
             },
             {
-                "Rank": 216,
+                "Rank": 215,
                 "Nombre": "Payton Pritchard",
                 "Team": "BOS",
-                "Hoy": 5,
-                "Total": 941,
-                "Diff": "",
-                "Antece": "Damon Jones",
-                "Nota": "Mismo total",
+                "Hoy": 6,
+                "Total": 942,
+                "Diff": "6",
+                "Antece": "Dorian Finney-Smith",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -1005,9 +1005,9 @@
                 "Rank": 4,
                 "Nombre": "Payton Pritchard",
                 "Stat": "3PM",
-                "Hoy": 5,
-                "Total": 941,
-                "Diff": "59",
+                "Hoy": 6,
+                "Total": 942,
+                "Diff": "58",
                 "Antece": "1000",
                 "game_status": "playing"
             },
@@ -1015,9 +1015,9 @@
                 "Rank": 6,
                 "Nombre": "Derrick White",
                 "Stat": "3PM",
-                "Hoy": 1,
-                "Total": 913,
-                "Diff": "24",
+                "Hoy": 2,
+                "Total": 914,
+                "Diff": "23",
                 "Antece": "Antoine Walker",
                 "game_status": "playing"
             },
@@ -1047,9 +1047,9 @@
                 "Rank": 9,
                 "Nombre": "Donovan Mitchell",
                 "Stat": "PTS",
-                "Hoy": 17,
-                "Total": 7838,
-                "Diff": "162",
+                "Hoy": 19,
+                "Total": 7840,
+                "Diff": "160",
                 "Antece": "8000",
                 "game_status": "playing"
             },
@@ -2179,20 +2179,6 @@
     },
     "notificaciones": [
         {
-            "texto": "📢🔝💯 Jamal Murray (1 three-pointer today) has passed Jordan Clarkson and is now ranked 64th all-time with 1,479.",
-            "foto": [
-                "collages/1798257200658224_collage_1798257200539697.png"
-            ],
-            "timestamp": 1798257200
-        },
-        {
-            "texto": "📢🔝💯 Nikola Jokić (4 rebounds today) has passed Al Horford and is now ranked 55th all-time with 9,260.",
-            "foto": [
-                "collages/1798257672817482_collage_1798257672716396.png"
-            ],
-            "timestamp": 1798257672
-        },
-        {
             "texto": "Al Horford (1 three-pointer today) has passed Dillon Brooks and is now ranked 163rd all-time with 1,075.",
             "foto": [
                 "collages/1798259849850486_collage_1798259849727550.png"
@@ -2877,6 +2863,20 @@
                 "collages/1798513433065692_collage_1798513432956319.png"
             ],
             "timestamp": 1798513433
+        },
+        {
+            "texto": "Derrick White (2 three-pointers today) has passed Jeff Green and is now ranked 115th all-time with 1,214.",
+            "foto": [
+                "collages/1798513846827743_collage_1798513846733996.png"
+            ],
+            "timestamp": 1798513846
+        },
+        {
+            "texto": "Payton Pritchard (6 three-pointers today) has passed Damon Jones and is now ranked 215th all-time with 942.",
+            "foto": [
+                "collages/1798513847015242_collage_1798513846921497.png"
+            ],
+            "timestamp": 1798513847
         }
     ],
     "notificaciones_franchise": [
@@ -3781,7 +3781,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 4050,
+    "total_notificaciones_historicas": 4052,
     "total_franchise_historicas": 1145,
-    "cache_buster": 1798513786
+    "cache_buster": 1798513847
 }
