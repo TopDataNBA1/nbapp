@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "02:32:49",
+    "ultima_actualizacion": "02:34:01",
     "jornada_inici": 1798505003,
     "tablas": {
         "pts": [
@@ -362,14 +362,14 @@
                 "game_status": "playing"
             },
             {
-                "Rank": 148,
+                "Rank": 147,
                 "Nombre": "Michael Porter Jr.",
                 "Team": "NOP",
-                "Hoy": 1,
-                "Total": 1111,
-                "Diff": "",
-                "Antece": "Gordon Hayward",
-                "Nota": "Mismo total",
+                "Hoy": 2,
+                "Total": 1112,
+                "Diff": "6",
+                "Antece": "Kelly Oubre Jr.",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -1215,9 +1215,9 @@
                 "Rank": 17,
                 "Nombre": "Yves Missi",
                 "Stat": "REB",
-                "Hoy": 1,
-                "Total": 1145,
-                "Diff": "42",
+                "Hoy": 2,
+                "Total": 1146,
+                "Diff": "41",
                 "Antece": "Herbert Jones",
                 "game_status": "playing"
             },
@@ -1469,9 +1469,9 @@
                 "Rank": 25,
                 "Nombre": "Immanuel Quickley",
                 "Stat": "PTS",
-                "Hoy": 3,
-                "Total": 2921,
-                "Diff": "79",
+                "Hoy": 7,
+                "Total": 2925,
+                "Diff": "75",
                 "Antece": "3000",
                 "game_status": "playing"
             },
@@ -1648,13 +1648,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Tyrese Maxey (2 three-pointers today) has passed Alec Burks and is now ranked 200th all-time with 976.",
-            "foto": [
-                "collages/1798242103993550_collage_1798242103798614.png"
-            ],
-            "timestamp": 1798242104
-        },
         {
             "texto": "Donte DiVincenzo (2 three-pointers today) has passed Royce O'Neale and is now ranked 128th all-time with 1,163.",
             "foto": [
@@ -2347,6 +2340,13 @@
                 "collages/1798507750396582_collage_1798507750302835.png"
             ],
             "timestamp": 1798507750
+        },
+        {
+            "texto": "Michael Porter Jr. (2 three-pointers today) has passed Gordon Hayward and is now ranked 147th all-time with 1,112.",
+            "foto": [
+                "collages/1798508041701367_collage_1798508041607636.png"
+            ],
+            "timestamp": 1798508041
         }
     ],
     "notificaciones_franchise": [
@@ -3251,7 +3251,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 4041,
+    "total_notificaciones_historicas": 4042,
     "total_franchise_historicas": 1141,
-    "cache_buster": 1798507969
+    "cache_buster": 1798508041
 }
