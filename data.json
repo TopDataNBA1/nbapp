@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "06:02:25",
+    "ultima_actualizacion": "06:03:39",
     "jornada_inici": 1798520453,
     "tablas": {
         "pts": [
@@ -483,14 +483,14 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 169,
+                "Rank": 168,
                 "Nombre": "LaMelo Ball",
                 "Team": "MIN",
-                "Hoy": 0,
-                "Total": 1066,
-                "Diff": "",
-                "Antece": "George Hill",
-                "Nota": "Mismo total",
+                "Hoy": 1,
+                "Total": 1067,
+                "Diff": "3",
+                "Antece": "Derek Harper",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -2179,13 +2179,6 @@
     },
     "notificaciones": [
         {
-            "texto": "📢🔝💯 Trae Young (5 assists today) has passed José Calderón and is now ranked 72nd all-time with 5,149.",
-            "foto": [
-                "collages/1798310290398676_collage_1798310290304931.png"
-            ],
-            "timestamp": 1798310290
-        },
-        {
             "texto": "📢🔝💯 Jrue Holiday (3 steals today) has passed Doc Rivers and is now ranked 42nd all-time with 1,564.",
             "foto": [
                 "collages/1798316939855403_collage_1798316939746179.png"
@@ -2877,6 +2870,13 @@
                 "collages/1798519156877570_collage_1798519156766605.png"
             ],
             "timestamp": 1798519156
+        },
+        {
+            "texto": "LaMelo Ball (1 three-pointer today) has passed George Hill and is now ranked 168th all-time with 1,067.",
+            "foto": [
+                "collages/1798520619354312_collage_1798520619243589.png"
+            ],
+            "timestamp": 1798520619
         }
     ],
     "notificaciones_franchise": [
@@ -3781,7 +3781,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 4057,
+    "total_notificaciones_historicas": 4058,
     "total_franchise_historicas": 1147,
-    "cache_buster": 1798520545
+    "cache_buster": 1798520619
 }
