@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "03:41:13",
+    "ultima_actualizacion": "03:43:30",
     "jornada_inici": 1798505003,
     "tablas": {
         "pts": [
@@ -173,14 +173,14 @@
         ],
         "blk": [
             {
-                "Rank": 37,
+                "Rank": 36,
                 "Nombre": "DeAndre Jordan",
                 "Team": "NOP",
-                "Hoy": 0,
-                "Total": 1581,
-                "Diff": "",
-                "Antece": "Benoit Benjamin",
-                "Nota": "Mismo total",
+                "Hoy": 1,
+                "Total": 1582,
+                "Diff": "18",
+                "Antece": "1600",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -1489,9 +1489,9 @@
                 "Rank": 9,
                 "Nombre": "Jakob Poeltl",
                 "Stat": "REB",
-                "Hoy": 10,
-                "Total": 2294,
-                "Diff": "206",
+                "Hoy": 9,
+                "Total": 2293,
+                "Diff": "207",
                 "Antece": "2500",
                 "game_status": "playing"
             },
@@ -1648,13 +1648,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "📢HOF🏛️ Draymond Green today surpasses Dick Barnett, Kevin McHale and Raymond Felton and now ranked 189th all time with 972 games",
-            "foto": [
-                "collages/1798256849606532_collage_1798256849537865.png"
-            ],
-            "timestamp": 1798256849
-        },
         {
             "texto": "📢🔝💯 Al Horford today surpasses Brook Lopez and Dale Ellis and now ranked 49th all time with 1,210 games",
             "foto": [
@@ -2347,6 +2340,13 @@
                 "collages/1798510179976956_collage_1798510179867591.png"
             ],
             "timestamp": 1798510179
+        },
+        {
+            "texto": "📢🔝💯 DeAndre Jordan (1 block today) has passed Benoit Benjamin and is now ranked 36th all-time with 1,582.",
+            "foto": [
+                "collages/1798512209975324_collage_1798512209880140.png"
+            ],
+            "timestamp": 1798512210
         }
     ],
     "notificaciones_franchise": [
@@ -3251,7 +3251,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 4046,
+    "total_notificaciones_historicas": 4047,
     "total_franchise_historicas": 1144,
-    "cache_buster": 1798512073
+    "cache_buster": 1798512210
 }
