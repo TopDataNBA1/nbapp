@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:17:59",
+    "ultima_actualizacion": "01:19:54",
     "jornada_inici": 1798520453,
     "tablas": {
         "pts": [
@@ -75,9 +75,9 @@
                 "Rank": 115,
                 "Nombre": "Brook Lopez",
                 "Team": "LAC",
-                "Hoy": 0,
-                "Total": 7165,
-                "Diff": "4",
+                "Hoy": 1,
+                "Total": 7166,
+                "Diff": "3",
                 "Antece": "Dominique Wilkins",
                 "Nota": "",
                 "game_status": "playing"
@@ -334,9 +334,9 @@
                 "Rank": 95,
                 "Nombre": "Dennis Schröder",
                 "Team": "CHA",
-                "Hoy": 2,
-                "Total": 4524,
-                "Diff": "12",
+                "Hoy": 3,
+                "Total": 4525,
+                "Diff": "11",
                 "Antece": "Sherman Douglas",
                 "Nota": "",
                 "game_status": "playing"
@@ -423,14 +423,14 @@
         ],
         "g": [
             {
-                "Rank": 50,
+                "Rank": 49,
                 "Nombre": "Brook Lopez",
                 "Team": "LAC",
-                "Hoy": 0,
-                "Total": 1211,
-                "Diff": "",
-                "Antece": "Al Horford",
-                "Nota": "Mismo total",
+                "Hoy": 1,
+                "Total": 1212,
+                "Diff": "5",
+                "Antece": "Steve Nash",
+                "Nota": "",
                 "game_status": "playing"
             },
             {
@@ -1110,13 +1110,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "📢HOF🏛️ Pascal Siakam (3 points today) has passed Baron Davis and Cliff Hagan and is now ranked 222nd all-time with 13,449.",
-            "foto": [
-                "collages/1798323342838394_collage_1798323342751677.png"
-            ],
-            "timestamp": 1798323342
-        },
         {
             "texto": "Royce O'Neale (2 three-pointers today) has passed Antawn Jamison and Kevin Huerter and is now ranked 128th all-time with 1,164.",
             "foto": [
@@ -1809,6 +1802,13 @@
                 "collages/1798589879164573_collage_1798589879041274.png"
             ],
             "timestamp": 1798589879
+        },
+        {
+            "texto": "📢🔝💯 Brook Lopez today surpasses Al Horford and now ranked 49th all time with 1,212 games",
+            "foto": [
+                "collages/1798589993847213_collage_1798589993737859.png"
+            ],
+            "timestamp": 1798589993
         }
     ],
     "notificaciones_franchise": [
@@ -2713,7 +2713,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 4063,
+    "total_notificaciones_historicas": 4064,
     "total_franchise_historicas": 1149,
-    "cache_buster": 1798589879
+    "cache_buster": 1798589994
 }
