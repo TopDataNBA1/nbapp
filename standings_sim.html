@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NBA Standings Simulator</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #2d3f5c;
@@ -27,7 +28,7 @@
     border-bottom: 1px solid var(--border);
     display: flex; align-items: center; gap: 16px;
   }
-  header h1 { font-size: 1.1rem; font-weight: 700; letter-spacing: .03em; }
+  header h1 { font-family: 'Orbitron', sans-serif; font-size: clamp(0.9em, 3.5vw, 1.5em); font-weight: 700; color: #ff4655; text-shadow: 0 0 10px #ff4655; }
   header .sub { font-size: .8rem; color: var(--text2); }
   .dot-live { width:8px; height:8px; border-radius:50%; background:var(--win); animation: pulse 1.5s infinite; }
   @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.3} }
@@ -201,7 +202,13 @@
 
 <script>
 const SERVER = 'http://localhost:8765';
-let _standings = null;
+// Online (github.io) la pàgina llegeix el JSON que el monitor publica al repositori.
+// En local (localhost / fitxer) prova primer el servidor i, si no respon, usa el JSON.
+const REMOTE_URL = 'https://raw.githubusercontent.com/TopDataNBA1/nbapp/main/standings_data.json';
+const IS_LOCAL = location.protocol === 'file:' || ['localhost','127.0.0.1','[::1]',''].includes(location.hostname);
+let _standings = null;      // classificació en directe (pestanya Standings)
+let _baseStandings = null;  // classificació d'abans dels partits del dia (base del simulador)
+let _baseOk = true;         // false si no hi ha foto del dia fiable
 let _games = null;
 let _h2h = {}; // matriu H2H: _h2h[abbrA][abbrB] = victòries d'A contra B
 
@@ -300,21 +307,47 @@ function getMockData() {
 }
 
 // ── LOAD ──────────────────────────────────────────────────────────────────
+async function fetchData() {
+  if (IS_LOCAL) {
+    try {
+      const r = await fetch(`${SERVER}/all`);
+      if (r.ok) return {data: await r.json(), local: true};
+    } catch(e) { /* sense servidor local: usem el JSON publicat */ }
+  }
+  const r = await fetch(`${REMOTE_URL}?t=${Date.now()}`, {cache: 'no-store'});
+  if (!r.ok) throw new Error(`HTTP ${r.status} (${REMOTE_URL})`);
+  return {data: await r.json(), local: false};
+}
+
 async function loadAll() {
   try {
-    const r = await fetch(`${SERVER}/all`);
-    if (!r.ok) throw new Error(`HTTP ${r.status}`);
-    const data = await r.json();
-    _standings = data.standings;
+    const {data, local} = await fetchData();
     _games = data.games;
-    _h2h = data.h2h || {};
-    // Re-ordenar standings amb els nostres criteris de desempat (el servidor usa l'ordre NBA)
+    const liveH2h = data.h2h || {};
+    // Classificació en directe: reordenada amb els nostres criteris de desempat
+    _standings = data.standings;
     ['East','West'].forEach(conf => {
-      _standings[conf] = sortStandings(_standings[conf], _h2h).map((t, i) => ({...t, rank: i+1}));
+      _standings[conf] = sortStandings(_standings[conf], liveH2h).map((t, i) => ({...t, rank: i+1}));
     });
+    // Base del simulador: classificació d'abans dels partits del dia (no canvia fins demà)
+    const b = data.baseline;
+    if (b && b.standings) {
+      _h2h = b.h2h || {};
+      _baseStandings = {};
+      ['East','West'].forEach(conf => {
+        _baseStandings[conf] = sortStandings(b.standings[conf], _h2h).map((t, i) => ({...t, rank: i+1}));
+      });
+      _baseOk = b.ok !== false;
+    } else {
+      _h2h = liveH2h;
+      _baseStandings = _standings;
+      _baseOk = false;
+    }
     document.getElementById('liveDot').style.background = 'var(--win)';
-    document.getElementById('lastUpdate').textContent =
-      `Updated ${new Date().toLocaleTimeString('en')}`;
+    const when = (!local && data.generated_at)
+      ? 'Data from ' + new Date(data.generated_at).toLocaleString('en', {hour:'2-digit', minute:'2-digit', day:'2-digit', month:'short'})
+      : 'Updated ' + new Date().toLocaleTimeString('en');
+    document.getElementById('lastUpdate').textContent = when + (local ? '' : ' (published data, refreshed every ~5 min)');
     renderSim();
     renderStandings();
   } catch(e) {
@@ -326,9 +359,9 @@ function showError(e) {
   document.getElementById('liveDot').style.background = 'var(--lose)';
   document.getElementById('simContent').innerHTML = `
     <div class="error-box">
-      <strong>Cannot connect to local server.</strong><br>
+      <strong>Cannot load standings data.</strong><br>
       ${e.message}
-      <div class="server-hint">Run: python standings_server.py</div>
+      <div class="server-hint">${IS_LOCAL ? 'Run: python standings_server.py' : 'The published data file is not available yet.'}</div>
       <button class="btn-retry" onclick="loadAll()">Retry</button>
     </div>`;
 }
@@ -589,27 +622,11 @@ function detectGroups(standings, games) {
 function renderSim() {
   if (!_standings || !_games) return;
 
-  // Partits finalitzats: resultat fix
-  // Partits no iniciats (status=1) o en curs (status=2): simulem
-  const finishedGames = _games.filter(g => g.status === 3);
-  const activeGames   = _games.filter(g => g.status < 3);
-
-  // Aplicar finalitzats per obtenir la classificació base real
-  const finishedScGlobal = {};
-  finishedGames.forEach((g, fi) => {
-    finishedScGlobal[fi] = g.home_score > g.away_score ? 'home' : 'away';
-  });
-  const standingsWithFinished = finishedGames.length > 0
-    ? applyScenario(_standings, finishedGames, finishedScGlobal)
-    : _standings;
-
-  // detectGroups: usem TOTS els partits sobre _standings originals per calcular rankRange correcte
-  // Això ens dona els grups amb el rang que tenien quan els partits encara no havien acabat
-  const allTodayGames = [...finishedGames, ...activeGames];
-  const groupsAll  = detectGroups(_standings, allTodayGames.length > 0 ? allTodayGames : []);
-  // Per al render dels partits actius (arbre binari) seguim usant standingsWithFinished + activeGames
-  const groups = detectGroups(standingsWithFinished, activeGames.length > 0 ? activeGames : []);
-
+  // La base és la classificació d'abans dels partits del dia. Els grups i els rangs es calculen
+  // una sola vegada amb TOTS els partits del dia, així no canvien quan acaba un partit.
+  // Un partit acabat queda fixat amb el seu resultat real (només s'hi mostra la columna que li correspon).
+  const B = _baseStandings || _standings;
+  const groups = detectGroups(B, _games);
 
   let html = '';
 
@@ -625,7 +642,9 @@ function renderSim() {
     <div class="llegenda-item"><div class="llegenda-sq" style="background:rgba(0,210,180,.40)"></div> Move up</div>
     <div class="llegenda-item"><div class="llegenda-sq" style="background:rgba(230,30,30,.48)"></div> Move down</div>
     <div class="llegenda-item"><div class="llegenda-sq" style="background:var(--bg2);border:1px solid var(--border)"></div> No change</div>
-  </div>`;
+  </div>
+  <div class="refresh-info" style="margin:-8px 0 14px">Base: standings before today's games. Finished games stay fixed until tomorrow.</div>
+  ${_baseOk ? '' : `<div class="error-box" style="margin:0 0 14px">Day baseline not available (the server started after today's games had begun): results already counted in the standings may be counted twice.</div>`}`;
 
   ['East','West'].forEach(conf => {
     const grps = groups[conf];
@@ -639,12 +658,13 @@ function renderSim() {
 
     grps.forEach((grp, gi) => {
       const {teams, games: grpGames, minRank, maxRank} = grp;
-      const nGames = grpGames.length;
+      const nGames = grpGames.filter(g => g.status < 3).length;
       const nScenarios = Math.pow(2, nGames);
 
       // Ordenar partits per hora (status_text conté hora ET)
       // Ordenar per hora programada; dins la mateixa hora, local primer (home) per convenció
-      const sortedGames = [...grpGames].sort((a, b) => parseGameTime(a) - parseGameTime(b));
+      const grpFin = grpGames.filter(g => g.status === 3).sort((a, b) => parseGameTime(a) - parseGameTime(b));
+      const sortedGames = grpGames.filter(g => g.status < 3).sort((a, b) => parseGameTime(a) - parseGameTime(b));
       // Generar tots els escenaris — l'ordre de columnes deriva DIRECTAMENT del header.
       // El header construeix la columna col (0-indexed) com:
       //   per cada joc idx (0=primer/més antic), W = nScenarios / 2^(idx+1)
@@ -652,12 +672,14 @@ function renderSim() {
       // Usem exactament aquesta fórmula per garantir coherència header↔dades.
       const scenarios = [];
       for (let col = 0; col < nScenarios; col++) {
+        // Partits acabats: resultat real fix. Partits per jugar o en curs: es combinen.
         const sc = {};
+        grpFin.forEach((g, fi) => { sc[fi] = g.home_score > g.away_score ? 'home' : 'away'; });
         sortedGames.forEach((g, idx) => {
           const W = nScenarios / Math.pow(2, idx + 1);
-          sc[idx] = Math.floor(col / W) % 2 === 0 ? 'away' : 'home';
+          sc[grpFin.length + idx] = Math.floor(col / W) % 2 === 0 ? 'away' : 'home';
         });
-        const sim = applyScenario(standingsWithFinished, sortedGames, sc);
+        const sim = applyScenario(B, [...grpFin, ...sortedGames], sc);
         scenarios.push({col, sc, sim});
       }
 
@@ -666,7 +688,7 @@ function renderSim() {
       const rankRange = Array.from({length: maxR - minR + 1}, (_, i) => minR + i);
 
       // colActual = standings base real (amb finalitzats ja aplicats)
-      const colActual = rankRange.map(rank => standingsWithFinished[conf].find(t => t.rank === rank) || null);
+      const colActual = rankRange.map(rank => B[conf].find(t => t.rank === rank) || null);
       const cols = scenarios.map(({sim}) =>
         rankRange.map(rank => sim[conf].find(t => t.rank === rank) || null)
       );
@@ -775,11 +797,7 @@ function renderSim() {
       html += `<thead>`;
 
       // Partits finalitzats rellevants per a aquest grup
-      const grpTeamAbbrs = new Set(teams.map(t => t.abbr));
-      const grpFinished = finishedGames.filter(g =>
-        grpTeamAbbrs.has(g.home_abbr) || grpTeamAbbrs.has(g.away_abbr)
-      );
-      grpFinished.forEach(g => {
+      grpFin.forEach(g => {
         const timeLabel = g.scheduled_time || g.status_text || 'Final';
         html += `<tr>`;
         html += `<th class="rank-col col-current" style="text-align:center;padding:4px 6px;white-space:nowrap;font-size:.72rem;font-weight:700;color:var(--text2);">${timeLabel}</th>`;
@@ -888,7 +906,7 @@ function renderSim() {
             if (t.abbr !== baseT.abbr) {
               // t ocupa ara aquesta posició però no era aquí a la base
               // Busquem el rang original de t per saber si ha pujat o baixat
-              const tBase = standingsWithFinished[conf].find(e => e.abbr === t.abbr);
+              const tBase = B[conf].find(e => e.abbr === t.abbr);
               const origRank = tBase ? tBase.rank : t.rank;
               cellClass = t.rank < origRank ? 'cell-up' : 'cell-down';
             }
@@ -904,95 +922,6 @@ function renderSim() {
           html += `</td>`;
           si += span;
         }
-        html += `</tr>`;
-      });
-
-      html += `</tbody></table></div></div>`;
-    });
-  });
-
-  // ── GRUPS AMB TOTS ELS PARTITS FINALITZATS ───────────────────────────────
-  // Usem groupsAll (calculat sobre _standings + allTodayGames) per obtenir el rankRange correcte.
-  // Només mostrem els grups on TOTS els partits del grup han finalitzat i NO s'han mostrat ja.
-  ['East','West'].forEach(conf => {
-    (groupsAll[conf]||[]).forEach(grp => {
-      // Comprovem si aquest grup ja s'ha mostrat a dalt (té partits actius)
-      const grpAbbrs = new Set(grp.teams.map(t => t.abbr));
-      const hasActive = (groups[conf]||[]).some(ag =>
-        ag.teams.some(t => grpAbbrs.has(t.abbr))
-      );
-      if (hasActive) return; // ja renderitzat com a arbre binari
-
-      // Partits d'aquest grup
-      const grpFinished = finishedGames.filter(g =>
-        grpAbbrs.has(g.home_abbr) || grpAbbrs.has(g.away_abbr)
-      );
-      if (grpFinished.length === 0) return; // cap partit finalitzat
-
-      const before = _standings[conf] || [];
-      const after  = standingsWithFinished[conf] || [];
-      // grp.teams inclou tots els equips mòbils del grup (NYK, CLE, TOR, MIA, ATL...)
-      // grp.minRank[abbr] i grp.maxRank[abbr] = rang mínim/màxim possible de cada equip
-      const minRposs = Math.min(...grp.teams.map(t => grp.minRank[t.abbr]));
-      const maxRposs = Math.max(...grp.teams.map(t => grp.maxRank[t.abbr]));
-      const rankRange = Array.from({length: maxRposs - minRposs + 1}, (_, i) => minRposs + i);
-
-      html += `<div class="grup-wrap">`;
-      html += `<div class="grup-title">Positions ${minRposs}–${maxRposs}</div>`;
-      html += `<div class="sim-table-wrap"><table class="sim-table"><thead>`;
-
-      // Fila de cada partit finalitzat — 2 cel·les: rank-col + 1 cel·la amb tots dos equips
-      grpFinished.forEach(g => {
-        const timeLabel = g.status_text || 'Final';
-        html += `<tr>`;
-        html += `<th class="rank-col col-current" style="text-align:center;padding:3px 2px;white-space:nowrap;font-size:.72rem;font-weight:700;color:var(--text2);">${timeLabel}</th>`;
-        html += `<th style="padding:3px 2px;text-align:center;background:var(--bg3);">`;
-        html += `<div style="display:flex;align-items:center;justify-content:center;gap:8px;">`;
-        html += `<img src="${g.away_logo}" style="width:26px;height:26px;object-fit:contain;" onerror="this.style.opacity='.3'" title="${g.away_abbr}">`;
-        html += `<span style="font-size:.8rem;font-weight:700;color:var(--text2);">${g.away_score}–${g.home_score}</span>`;
-        html += `<img src="${g.home_logo}" style="width:26px;height:26px;object-fit:contain;" onerror="this.style.opacity='.3'" title="${g.home_abbr}">`;
-        html += `</div>`;
-        html += `</th>`;
-        html += `</tr>`;
-      });
-      html += `</thead><tbody>`;
-
-      // FILES — 2 cel·les: columna actual + 1 columna resultat real
-      rankRange.forEach(rank => {
-        const tBefore = before.find(t => t.rank === rank) || null;
-        const tAfter  = after.find(t => t.rank === rank) || null;
-
-        let rowClass = '';
-        if (rank === 7) rowClass = 'sim-row-playin-border';
-        if (rank === 11) rowClass = 'sim-row-out-border';
-
-        html += `<tr class="${rowClass}">`;
-
-        // Columna esquerra: rang + logo + W-L en groc
-        html += `<td class="rank-col col-current">`;
-        if (tBefore) {
-          html += `<div class="rank-col-inner">`;
-          html += `<span class="rank-num">${rank}</span>`;
-          html += `<img class="rank-logo" src="${tBefore.logo}" onerror="this.style.opacity='.3'">`;
-          html += `<span style="font-size:.95rem;color:var(--gold);font-weight:700;">${tBefore.w}-${tBefore.l}</span>`;
-          html += `</div>`;
-        }
-        html += `</td>`;
-
-        // Columna resultat real: logo + W-L amb fletxa si ha canviat de posició
-        const changed = tAfter && tBefore && tAfter.abbr !== tBefore.abbr;
-        const cellCls = changed ? (() => {
-          const origRank = before.find(t => t.abbr === tAfter.abbr)?.rank ?? rank;
-          return rank < origRank ? 'cell-up' : 'cell-down';
-        })() : 'cell-same';
-        html += `<td class="${cellCls}">`;
-        if (tAfter) {
-          html += `<div class="team-cell">`;
-          html += `<img src="${tAfter.logo}" onerror="this.style.opacity='.3'">`;
-          html += `<span class="tc-rec">${tAfter.w}-${tAfter.l}</span>`;
-          html += `</div>`;
-        }
-        html += `</td>`;
         html += `</tr>`;
       });
 
