@@ -1002,7 +1002,8 @@
         function playerLink(nombre) {
             const n = String(nombre == null ? '' : nombre).replace(/<[^>]*>/g, '').replace(/\*/g, '').trim();
             if (!n) return nombre;
-            return `<a class="pl" href="jugador.html?nom=${encodeURIComponent(n)}">${nombre}</a>`;
+            const temp = currentSeason !== 'regular' ? '&temp=' + currentSeason : '';
+            return `<a class="pl" href="jugador.html?nom=${encodeURIComponent(n)}${temp}">${nombre}</a>`;
         }
         function linkifyNotif(texto) {
             const t = String(texto || '');
