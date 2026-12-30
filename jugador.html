@@ -24,6 +24,9 @@ h2{font-family:'Orbitron',sans-serif;font-size:1.05em;color:#ffaa00;margin:26px 
 .card .tot{font-size:.75em;color:#e0e0e0;}
 .team{margin-bottom:16px;}
 .team .tn{font-weight:700;color:#fff;margin:0 0 6px 2px;}
+.tabs{display:flex;justify-content:center;gap:8px;margin:0 0 6px;}
+.tabs a{font-family:'Orbitron',sans-serif;font-size:.72em;color:#ccc;text-decoration:none;padding:6px 12px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);}
+.tabs a.on{background:#ff4655;color:#fff;border-color:#ff4655;}
 .msg{text-align:center;color:#888;padding:40px 10px;}
 </style>
 </head>
@@ -34,6 +37,11 @@ h2{font-family:'Orbitron',sans-serif;font-size:1.05em;color:#ffaa00;margin:26px 
 const RAW_BASE = 'https://raw.githubusercontent.com/TopDataNBA1/nbapp/main/';
 const STAT_LABEL = {pts:'Points', trb:'Rebounds', ast:'Assists', stl:'Steals', blk:'Blocks', fg3:'3-Pointers', g:'Games'};
 const STAT_ORDER = ['pts','trb','ast','stl','blk','fg3','g'];
+const TEMPS = {
+    regular:  {file:'jugadors.json',          label:'Regular Season', global:'ALL-TIME (GLOBAL)',        franchise:true},
+    playoffs: {file:'jugadors_playoffs.json', label:'Playoffs',       global:'ALL-TIME PLAYOFFS (GLOBAL)', franchise:true},
+    finals:   {file:'jugadors_finals.json',   label:'NBA Finals',     global:'ALL-TIME NBA FINALS',       franchise:false}
+};
 
 function cleanName(t){
     return String(t||'').replace(/^(?:[\u{1F000}-\u{1FFFF}\u2600-\u27FF\uFE0F\u20E3\u200D\s]|[0-9#*](?=\uFE0F?\u20E3)|HOF(?=[\s\u{1F000}-\u{1FFFF}]))+/u,'').replace(/\*/g,'').trim();
@@ -49,13 +57,18 @@ async function main(){
     const nom = cleanName(new URLSearchParams(location.search).get('nom'));
     if(!nom){ app.innerHTML = '<div class="msg">No player selected.</div>'; return; }
     document.title = nom + ' · Top Data NBA';
+    let temp = new URLSearchParams(location.search).get('temp') || 'regular';
+    if(!TEMPS[temp]) temp = 'regular';
+    const T = TEMPS[temp];
+    const tabs = '<div class="tabs">' + Object.keys(TEMPS).map(k =>
+        `<a class="${k===temp?'on':''}" href="jugador.html?nom=${encodeURIComponent(nom)}${k==='regular'?'':'&temp='+k}">${TEMPS[k].label}</a>`).join('') + '</div>';
     let data;
     try{
-        const r = await fetch(RAW_BASE + 'jugadors.json?t=' + Date.now());
+        const r = await fetch(RAW_BASE + T.file + '?t=' + Date.now());
         if(!r.ok) throw new Error(r.status);
         data = await r.json();
     }catch(e){
-        app.innerHTML = '<div class="msg">Could not load player data. Try again in a moment.</div>';
+        app.innerHTML = tabs + '<div class="msg">' + (temp==='regular' ? 'Could not load player data. Try again in a moment.' : 'No ' + T.label + ' data available yet.') + '</div>';
         return;
     }
     const p = data[normKey(nom)];
@@ -65,15 +78,15 @@ async function main(){
     html += (p && p.foto)
         ? `<img class="photo" src="${RAW_BASE}photos/${encodeURIComponent(p.foto)}" alt="${esc(shown)}" onerror="this.outerHTML='<div class=&quot;nophoto&quot;>${esc(initials)}</div>'">`
         : `<div class="nophoto">${esc(initials)}</div>`;
-    html += `<h1>${esc(shown)}</h1></div>`;
+    html += `<h1>${esc(shown)}</h1>` + tabs + `</div>`;
 
     if(!p){
-        html += '<div class="msg">This player is not in any ranking yet.</div>';
+        html += '<div class="msg">This player is not in any ' + (temp==='regular' ? '' : T.label + ' ') + 'ranking yet.</div>';
         app.innerHTML = html; return;
     }
 
     const g = STAT_ORDER.filter(s=>p.global[s]);
-    html += '<h2>ALL-TIME (GLOBAL)</h2>';
+    html += '<h2>' + T.global + '</h2>';
     html += g.length
         ? '<div class="grid">' + g.map(s=>`<div class="card"><div class="lab">${STAT_LABEL[s]}</div><div class="rk">${ordinal(p.global[s].rank)}</div><div class="tot">${p.global[s].total.toLocaleString('en-US')}</div></div>`).join('') + '</div>'
         : '<div class="msg">Not in any global top 250.</div>';
@@ -81,7 +94,8 @@ async function main(){
     const byTeam = {};
     (p.franchise||[]).forEach(f=>{ (byTeam[f.team]=byTeam[f.team]||{name:f.name,rows:[]}).rows.push(f); });
     const teams = Object.keys(byTeam).sort((a,b)=>byTeam[a].name.localeCompare(byTeam[b].name));
-    html += '<h2>FRANCHISE</h2>';
+    if(!T.franchise){ app.innerHTML = html; return; }
+    html += '<h2>FRANCHISE' + (temp==='regular' ? '' : ' (' + T.label.toUpperCase() + ')') + '</h2>';
     html += teams.length ? teams.map(t=>{
         const rows = byTeam[t].rows.sort((a,b)=>STAT_ORDER.indexOf(a.stat)-STAT_ORDER.indexOf(b.stat));
         return `<div class="team"><div class="tn">${esc(byTeam[t].name)}</div><div class="grid">` +
