@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "05:55:13",
+    "ultima_actualizacion": "05:56:26",
     "jornada_inici": 1798520453,
     "tablas": {
         "pts": [
@@ -205,10 +205,10 @@
                 "Rank": 205,
                 "Nombre": "Joel Embiid",
                 "Team": "PHI",
-                "Hoy": 16,
-                "Total": 13998,
-                "Diff": "2",
-                "Antece": "14000",
+                "Hoy": 18,
+                "Total": 14000,
+                "Diff": "18",
+                "Antece": "Fred Brown",
                 "Nota": "",
                 "game_status": "playing"
             },
@@ -2350,10 +2350,10 @@
                 "Rank": 6,
                 "Nombre": "Joel Embiid",
                 "Stat": "PTS",
-                "Hoy": 16,
-                "Total": 13998,
-                "Diff": "2",
-                "Antece": "14000",
+                "Hoy": 18,
+                "Total": 14000,
+                "Diff": "184",
+                "Antece": "Charles Barkley",
                 "game_status": "playing"
             },
             {
@@ -3150,13 +3150,6 @@
     },
     "notificaciones": [
         {
-            "texto": "📢🔝💯 📢HOF🏛️ Karl-Anthony Towns (2 rebounds today) has passed Willis Reed and is now ranked 72nd all-time with 8,415.",
-            "foto": [
-                "collages/1798414547070005_collage_1798414546986310.png"
-            ],
-            "timestamp": 1798414547
-        },
-        {
             "texto": "Donovan Mitchell (1 assist today) has passed John Starks and is now ranked 232nd all-time with 3,086.",
             "foto": [
                 "collages/1798414636292410_collage_1798414636183040.png"
@@ -3848,18 +3841,16 @@
                 "collages/1798605253770613_collage_1798605253652964.png"
             ],
             "timestamp": 1798605253
+        },
+        {
+            "texto": "Joel Embiid (18 points today) becomes the 205th player to reach 14,000",
+            "foto": [
+                "collages/1798606585708168_collage_1798606585602575.png"
+            ],
+            "timestamp": 1798606585
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "📢🔝🔟 Toumani Camara (6 three-pointers today) has passed Clifford Robinson and Steve Blake and is now ranked 9th in Trail Blazers history with 493.",
-            "foto": [
-                "collages/1797730079713963_collage_1797730079640307.png"
-            ],
-            "timestamp": 1797730079,
-            "team": "POR",
-            "type": "franchise"
-        },
         {
             "texto": "Lauri Markkanen (13 points today) has passed Mark Eaton and is now ranked 21st in Jazz history with 5,217.",
             "foto": [
@@ -4750,9 +4741,18 @@
             "timestamp": 1798602368,
             "team": "HOU",
             "type": "franchise"
+        },
+        {
+            "texto": "📢🔝🔟 Joel Embiid (18 points today) becomes the 6th player to reach 14,000 points with 76ers.",
+            "foto": [
+                "collages/1798606586037002_collage_1798606585915011.png"
+            ],
+            "timestamp": 1798606586,
+            "team": "PHI",
+            "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 4091,
-    "total_franchise_historicas": 1156,
-    "cache_buster": 1798606513
+    "total_notificaciones_historicas": 4092,
+    "total_franchise_historicas": 1157,
+    "cache_buster": 1798606586
 }
