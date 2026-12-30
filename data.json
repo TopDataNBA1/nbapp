@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "01:12:49",
+    "ultima_actualizacion": "01:14:44",
     "jornada_inici": 1798520453,
     "tablas": {
         "pts": [
@@ -18,9 +18,9 @@
                 "Rank": 89,
                 "Nombre": "Nikola Vučević",
                 "Team": "ORL",
-                "Hoy": 0,
-                "Total": 17829,
-                "Diff": "82",
+                "Hoy": 2,
+                "Total": 17831,
+                "Diff": "80",
                 "Antece": "Chris Mullin",
                 "Nota": "",
                 "game_status": "playing"
@@ -64,9 +64,9 @@
                 "Rank": 35,
                 "Nombre": "Nikola Vučević",
                 "Team": "ORL",
-                "Hoy": 1,
-                "Total": 10842,
-                "Diff": "70",
+                "Hoy": 2,
+                "Total": 10843,
+                "Diff": "69",
                 "Antece": "DeAndre Jordan",
                 "Nota": "",
                 "game_status": "playing"
@@ -334,9 +334,9 @@
                 "Rank": 95,
                 "Nombre": "Dennis Schröder",
                 "Team": "CHA",
-                "Hoy": 0,
-                "Total": 4522,
-                "Diff": "14",
+                "Hoy": 1,
+                "Total": 4523,
+                "Diff": "13",
                 "Antece": "Sherman Douglas",
                 "Nota": "",
                 "game_status": "playing"
@@ -460,13 +460,13 @@
     "tablas_teams": {
         "CHA": [
             {
-                "Rank": 20,
+                "Rank": 19,
                 "Nombre": "Brandon Miller",
                 "Stat": "PTS",
-                "Hoy": 0,
-                "Total": 3737,
-                "Diff": "1",
-                "Antece": "Michael Kidd-Gilchrist",
+                "Hoy": 2,
+                "Total": 3739,
+                "Diff": "207",
+                "Antece": "P.J. Washington",
                 "game_status": "playing"
             },
             {
@@ -505,9 +505,9 @@
                 "Rank": 3,
                 "Nombre": "Nikola Vučević",
                 "Stat": "PTS",
-                "Hoy": 0,
-                "Total": 10568,
-                "Diff": "82",
+                "Hoy": 2,
+                "Total": 10570,
+                "Diff": "80",
                 "Antece": "Nick Anderson",
                 "game_status": "playing"
             },
@@ -545,9 +545,9 @@
                 "Rank": 22,
                 "Nombre": "Jalen Suggs",
                 "Stat": "PTS",
-                "Hoy": 0,
-                "Total": 3683,
-                "Diff": "117",
+                "Hoy": 2,
+                "Total": 3685,
+                "Diff": "115",
                 "Antece": "Pat Garrity",
                 "game_status": "playing"
             },
@@ -555,9 +555,9 @@
                 "Rank": 2,
                 "Nombre": "Nikola Vučević",
                 "Stat": "REB",
-                "Hoy": 1,
-                "Total": 6516,
-                "Diff": "484",
+                "Hoy": 2,
+                "Total": 6517,
+                "Diff": "483",
                 "Antece": "7000",
                 "game_status": "playing"
             },
@@ -877,9 +877,9 @@
                 "Rank": 23,
                 "Nombre": "Onyeka Okongwu",
                 "Stat": "REB",
-                "Hoy": 0,
-                "Total": 2865,
-                "Diff": "38",
+                "Hoy": 1,
+                "Total": 2866,
+                "Diff": "37",
                 "Antece": "John Collins",
                 "game_status": "playing"
             },
@@ -949,9 +949,9 @@
                 "Rank": 20,
                 "Nombre": "Josh Giddey",
                 "Stat": "AST",
-                "Hoy": 1,
-                "Total": 1255,
-                "Diff": "39",
+                "Hoy": 2,
+                "Total": 1256,
+                "Diff": "38",
                 "Antece": "Nikola Vučević",
                 "game_status": "playing"
             },
@@ -1031,9 +1031,9 @@
                 "Rank": 15,
                 "Nombre": "Andrew Nembhard",
                 "Stat": "AST",
-                "Hoy": 0,
-                "Total": 1595,
-                "Diff": "35",
+                "Hoy": 1,
+                "Total": 1596,
+                "Diff": "34",
                 "Antece": "George McGinnis",
                 "game_status": "playing"
             },
@@ -1812,15 +1812,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "📢🔝3️⃣ Devin Booker (1 three-pointer today) becomes the 1st player to reach 1,600 three-pointers with Suns.",
-            "foto": [
-                "collages/1797645318891847_collage_1797645318824866.png"
-            ],
-            "timestamp": 1797645318,
-            "team": "PHO",
-            "type": "franchise_milestone"
-        },
         {
             "texto": "Jayson Tatum (9 assists today) becomes the 13th player to reach 2,500 assists with Celtics.",
             "foto": [
@@ -2711,9 +2702,18 @@
             "timestamp": 1798589568,
             "team": "CHI",
             "type": "franchise"
+        },
+        {
+            "texto": "Brandon Miller (2 points today) has passed Michael Kidd-Gilchrist and is now ranked 19th in Hornets history with 3,739.",
+            "foto": [
+                "collages/1798589684231786_collage_1798589684136008.png"
+            ],
+            "timestamp": 1798589684,
+            "team": "CHA",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 4062,
-    "total_franchise_historicas": 1148,
-    "cache_buster": 1798589569
+    "total_franchise_historicas": 1149,
+    "cache_buster": 1798589684
 }
