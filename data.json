@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "23:11:15",
+    "ultima_actualizacion": "23:13:15",
     "jornada_inici": 1798693300,
     "tablas": {
         "pts": [
@@ -7,9 +7,9 @@
                 "Rank": 9,
                 "Nombre": "James Harden",
                 "Team": "CLE",
-                "Hoy": 13,
-                "Total": 29963,
-                "Diff": "37",
+                "Hoy": 16,
+                "Total": 29966,
+                "Diff": "34",
                 "Antece": "30000",
                 "Nota": "",
                 "game_status": "playing"
@@ -321,9 +321,9 @@
                 "Rank": 2,
                 "Nombre": "James Harden",
                 "Team": "CLE",
-                "Hoy": 1,
-                "Total": 3481,
-                "Diff": "19",
+                "Hoy": 2,
+                "Total": 3482,
+                "Diff": "18",
                 "Antece": "3500",
                 "Nota": "",
                 "game_status": "playing"
@@ -604,7 +604,18 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 232,
+                "Rank": 231,
+                "Nombre": "Nickeil Alexander-Walker",
+                "Team": "ATL",
+                "Hoy": 6,
+                "Total": 915,
+                "Diff": "1",
+                "Antece": "Bobby Portis",
+                "Nota": "A tiro de 1",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 233,
                 "Nombre": "Luguentz Dort",
                 "Team": "ATL",
                 "Hoy": 1,
@@ -612,17 +623,6 @@
                 "Diff": "1",
                 "Antece": "Brandon Jennings",
                 "Nota": "A tiro de 1",
-                "game_status": "playing"
-            },
-            {
-                "Rank": 233,
-                "Nombre": "Nickeil Alexander-Walker",
-                "Team": "ATL",
-                "Hoy": 4,
-                "Total": 913,
-                "Diff": "",
-                "Antece": "Luguentz Dort",
-                "Nota": "Mismo total",
                 "game_status": "playing"
             },
             {
@@ -1118,9 +1118,9 @@
                 "Rank": 5,
                 "Nombre": "Jamal Murray",
                 "Stat": "PTS",
-                "Hoy": 13,
-                "Total": 12330,
-                "Diff": "170",
+                "Hoy": 14,
+                "Total": 12331,
+                "Diff": "169",
                 "Antece": "12500",
                 "game_status": "playing"
             },
@@ -1492,9 +1492,9 @@
                 "Rank": 17,
                 "Nombre": "Wendell Carter Jr.",
                 "Stat": "PTS",
-                "Hoy": 13,
-                "Total": 4574,
-                "Diff": "64",
+                "Hoy": 16,
+                "Total": 4577,
+                "Diff": "61",
                 "Antece": "Horace Grant",
                 "game_status": "playing"
             },
@@ -1782,9 +1782,9 @@
                 "Rank": 22,
                 "Nombre": "Wendell Carter Jr.",
                 "Stat": "3PM",
-                "Hoy": 2,
-                "Total": 361,
-                "Diff": "5",
+                "Hoy": 3,
+                "Total": 362,
+                "Diff": "4",
                 "Antece": "Anfernee Hardaway",
                 "game_status": "playing"
             },
@@ -2036,9 +2036,9 @@
                 "Rank": 14,
                 "Nombre": "Nickeil Alexander-Walker",
                 "Stat": "3PM",
-                "Hoy": 4,
-                "Total": 353,
-                "Diff": "47",
+                "Hoy": 6,
+                "Total": 355,
+                "Diff": "45",
                 "Antece": "400",
                 "game_status": "playing"
             },
@@ -2179,13 +2179,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Payton Pritchard (1 three-pointer today) has passed Voshon Lenard and is now ranked 218th all-time with 937.",
-            "foto": [
-                "collages/1798507678040940_collage_1798507677934142.png"
-            ],
-            "timestamp": 1798507678
-        },
         {
             "texto": "Jarrett Allen (3 rebounds today) has passed Elmore Smith and is now ranked 201st all-time with 5,963.",
             "foto": [
@@ -2878,6 +2871,13 @@
                 "collages/1798755028888436_collage_1798755028772412.png"
             ],
             "timestamp": 1798755028
+        },
+        {
+            "texto": "Nickeil Alexander-Walker (6 three-pointers today) has passed Brandon Jennings and Luguentz Dort and is now ranked 231st all-time with 915.",
+            "foto": [
+                "collages/1798755195409513_collage_1798755195292758.png"
+            ],
+            "timestamp": 1798755195
         }
     ],
     "notificaciones_franchise": [
@@ -3782,7 +3782,7 @@
             "type": "franchise"
         }
     ],
-    "total_notificaciones_historicas": 4139,
+    "total_notificaciones_historicas": 4140,
     "total_franchise_historicas": 1175,
-    "cache_buster": 1798755075
+    "cache_buster": 1798755195
 }
