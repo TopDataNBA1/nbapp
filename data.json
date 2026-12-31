@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "05:39:40",
+    "ultima_actualizacion": "05:40:45",
     "jornada_inici": 1798606820,
     "tablas": {
         "pts": [
@@ -327,14 +327,14 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 37,
+                "Rank": 36,
                 "Nombre": "DeAndre Jordan",
                 "Team": "NOP",
-                "Hoy": 0,
-                "Total": 1581,
-                "Diff": "",
-                "Antece": "Benoit Benjamin",
-                "Nota": "Mismo total",
+                "Hoy": 1,
+                "Total": 1582,
+                "Diff": "18",
+                "Antece": "1600",
+                "Nota": "",
                 "game_status": "finished"
             },
             {
@@ -673,9 +673,9 @@
                 "Rank": 84,
                 "Nombre": "Lauri Markkanen",
                 "Team": "UTA",
-                "Hoy": 4,
-                "Total": 1322,
-                "Diff": "3",
+                "Hoy": 5,
+                "Total": 1323,
+                "Diff": "2",
                 "Antece": "Ryan Anderson",
                 "Nota": "",
                 "game_status": "playing"
@@ -739,9 +739,9 @@
                 "Rank": 118,
                 "Nombre": "Mikal Bridges",
                 "Team": "NYK",
-                "Hoy": 1,
-                "Total": 1191,
-                "Diff": "9",
+                "Hoy": 2,
+                "Total": 1192,
+                "Diff": "8",
                 "Antece": "1200",
                 "Nota": "",
                 "game_status": "playing"
@@ -752,7 +752,7 @@
                 "Team": "PHI",
                 "Hoy": 3,
                 "Total": 1187,
-                "Diff": "4",
+                "Diff": "5",
                 "Antece": "Mikal Bridges",
                 "Nota": "",
                 "game_status": "finished"
@@ -1202,13 +1202,13 @@
                 "game_status": "finished"
             },
             {
-                "Rank": 136,
+                "Rank": 137,
                 "Nombre": "Marcus Smart",
                 "Team": "HOU",
-                "Hoy": 3,
-                "Total": 1104,
+                "Hoy": 2,
+                "Total": 1103,
                 "Diff": "1",
-                "Antece": "Sam Perkins",
+                "Antece": "Rick Barry",
                 "Nota": "A tiro de 1",
                 "game_status": "playing"
             },
@@ -2155,9 +2155,9 @@
                 "Rank": 17,
                 "Nombre": "Mikal Bridges",
                 "Stat": "3PM",
-                "Hoy": 1,
-                "Total": 378,
-                "Diff": "7",
+                "Hoy": 2,
+                "Total": 379,
+                "Diff": "6",
                 "Antece": "Latrell Sprewell",
                 "game_status": "playing"
             },
@@ -2593,9 +2593,9 @@
                 "Rank": 21,
                 "Nombre": "Lauri Markkanen",
                 "Stat": "PTS",
-                "Hoy": 21,
-                "Total": 5319,
-                "Diff": "181",
+                "Hoy": 24,
+                "Total": 5322,
+                "Diff": "178",
                 "Antece": "5500",
                 "game_status": "playing"
             },
@@ -2603,9 +2603,9 @@
                 "Rank": 14,
                 "Nombre": "Keyonte George",
                 "Stat": "AST",
-                "Hoy": 10,
-                "Total": 1284,
-                "Diff": "188",
+                "Hoy": 11,
+                "Total": 1285,
+                "Diff": "187",
                 "Antece": "Howard Eisley",
                 "game_status": "playing"
             },
@@ -2623,9 +2623,9 @@
                 "Rank": 5,
                 "Nombre": "Lauri Markkanen",
                 "Stat": "3PM",
-                "Hoy": 4,
-                "Total": 693,
-                "Diff": "7",
+                "Hoy": 5,
+                "Total": 694,
+                "Diff": "6",
                 "Antece": "700",
                 "game_status": "playing"
             },
@@ -2697,7 +2697,7 @@
                 "Stat": "3PM",
                 "Hoy": 1,
                 "Total": 465,
-                "Diff": "32",
+                "Diff": "33",
                 "Antece": "Lauri Markkanen",
                 "game_status": "finished"
             },
@@ -2756,13 +2756,6 @@
         ]
     },
     "notificaciones": [
-        {
-            "texto": "Kevin Huerter (4 three-pointers today) has passed Quentin Richardson and is now ranked 126th all-time with 1,168.",
-            "foto": [
-                "collages/1798423665307953_collage_1798423665198608.png"
-            ],
-            "timestamp": 1798423665
-        },
         {
             "texto": "Tobias Harris (7 rebounds today) has passed Jerome Kersey and is now ranked 171st all-time with 6,340.",
             "foto": [
@@ -3455,6 +3448,13 @@
                 "collages/1798691573536417_collage_1798691573431797.png"
             ],
             "timestamp": 1798691573
+        },
+        {
+            "texto": "📢🔝💯 DeAndre Jordan (1 block today) has passed Benoit Benjamin and is now ranked 36th all-time with 1,582.",
+            "foto": [
+                "collages/1798692044804034_collage_1798692044692676.png"
+            ],
+            "timestamp": 1798692044
         }
     ],
     "notificaciones_franchise": [
@@ -4359,7 +4359,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 4120,
+    "total_notificaciones_historicas": 4121,
     "total_franchise_historicas": 1167,
-    "cache_buster": 1798691980
+    "cache_buster": 1798692045
 }
