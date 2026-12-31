@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "21:12:33",
+    "ultima_actualizacion": "21:15:11",
     "jornada_inici": 1798693300,
     "tablas": {
         "pts": [
@@ -7,9 +7,9 @@
                 "Rank": 9,
                 "Nombre": "James Harden",
                 "Team": "CLE",
-                "Hoy": 0,
-                "Total": 29950,
-                "Diff": "50",
+                "Hoy": 3,
+                "Total": 29953,
+                "Diff": "47",
                 "Antece": "30000",
                 "Nota": "",
                 "game_status": "playing"
@@ -119,9 +119,9 @@
                 "Rank": 35,
                 "Nombre": "Nikola Vučević",
                 "Team": "ORL",
-                "Hoy": 1,
-                "Total": 10849,
-                "Diff": "68",
+                "Hoy": 2,
+                "Total": 10850,
+                "Diff": "67",
                 "Antece": "DeAndre Jordan",
                 "Nota": "",
                 "game_status": "playing"
@@ -587,9 +587,9 @@
                 "Rank": 231,
                 "Nombre": "Donovan Mitchell",
                 "Team": "CLE",
-                "Hoy": 0,
-                "Total": 3095,
-                "Diff": "16",
+                "Hoy": 1,
+                "Total": 3096,
+                "Diff": "15",
                 "Antece": "Foots Walker",
                 "Nota": "",
                 "game_status": "playing"
@@ -840,9 +840,9 @@
                 "Rank": 14,
                 "Nombre": "Donovan Mitchell",
                 "Stat": "AST",
-                "Hoy": 0,
-                "Total": 1553,
-                "Diff": "13",
+                "Hoy": 1,
+                "Total": 1554,
+                "Diff": "12",
                 "Antece": "Bingo Smith",
                 "game_status": "playing"
             },
@@ -962,9 +962,9 @@
                 "Rank": 17,
                 "Nombre": "Wendell Carter Jr.",
                 "Stat": "PTS",
-                "Hoy": 0,
-                "Total": 4561,
-                "Diff": "77",
+                "Hoy": 2,
+                "Total": 4563,
+                "Diff": "75",
                 "Antece": "Horace Grant",
                 "game_status": "playing"
             },
@@ -972,9 +972,9 @@
                 "Rank": 22,
                 "Nombre": "Jalen Suggs",
                 "Stat": "PTS",
-                "Hoy": 0,
-                "Total": 3693,
-                "Diff": "107",
+                "Hoy": 3,
+                "Total": 3696,
+                "Diff": "104",
                 "Antece": "Pat Garrity",
                 "game_status": "playing"
             },
@@ -982,9 +982,9 @@
                 "Rank": 2,
                 "Nombre": "Nikola Vučević",
                 "Stat": "REB",
-                "Hoy": 1,
-                "Total": 6523,
-                "Diff": "477",
+                "Hoy": 2,
+                "Total": 6524,
+                "Diff": "476",
                 "Antece": "7000",
                 "game_status": "playing"
             },
@@ -992,9 +992,9 @@
                 "Rank": 6,
                 "Nombre": "Wendell Carter Jr.",
                 "Stat": "REB",
-                "Hoy": 1,
-                "Total": 3054,
-                "Diff": "299",
+                "Hoy": 2,
+                "Total": 3055,
+                "Diff": "298",
                 "Antece": "Horace Grant",
                 "game_status": "playing"
             },
@@ -1062,9 +1062,9 @@
                 "Rank": 15,
                 "Nombre": "Jalen Suggs",
                 "Stat": "AST",
-                "Hoy": 0,
-                "Total": 1129,
-                "Diff": "55",
+                "Hoy": 1,
+                "Total": 1130,
+                "Diff": "54",
                 "Antece": "D.J. Augustin",
                 "game_status": "playing"
             },
@@ -1212,10 +1212,10 @@
                 "Rank": 12,
                 "Nombre": "Jalen Suggs",
                 "Stat": "3PM",
-                "Hoy": 0,
-                "Total": 499,
-                "Diff": "1",
-                "Antece": "500",
+                "Hoy": 1,
+                "Total": 500,
+                "Diff": "9",
+                "Antece": "Tracy McGrady",
                 "game_status": "playing"
             },
             {
@@ -1224,7 +1224,7 @@
                 "Stat": "3PM",
                 "Hoy": 0,
                 "Total": 497,
-                "Diff": "2",
+                "Diff": "3",
                 "Antece": "Jalen Suggs",
                 "game_status": "inactive"
             },
@@ -2352,15 +2352,6 @@
     ],
     "notificaciones_franchise": [
         {
-            "texto": "📢🔝🔟 Aaron Nesmith (2 three-pointers today) has passed George Hill and is now ranked 8th in Pacers history with 488.",
-            "foto": [
-                "collages/1797827361110503_collage_1797827360954563.png"
-            ],
-            "timestamp": 1797827361,
-            "team": "IND",
-            "type": "franchise"
-        },
-        {
             "texto": "Pascal Siakam (2 three-pointers today) has passed Bojan Bogdanović and is now ranked 20th in Pacers history with 320.",
             "foto": [
                 "collages/1797829694940594_collage_1797829694758659.png"
@@ -3250,9 +3241,18 @@
             "timestamp": 1798747129,
             "team": "SAS",
             "type": "franchise"
+        },
+        {
+            "texto": "Jalen Suggs (1 three-pointer today) becomes the 12th player to reach 500 three-pointers with Magic.",
+            "foto": [
+                "collages/1798748040586494_collage_1798748040482529.png"
+            ],
+            "timestamp": 1798748040,
+            "team": "ORL",
+            "type": "franchise_milestone"
         }
     ],
     "total_notificaciones_historicas": 4124,
-    "total_franchise_historicas": 1169,
-    "cache_buster": 1798747953
+    "total_franchise_historicas": 1170,
+    "cache_buster": 1798748111
 }
