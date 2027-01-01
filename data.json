@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "05:20:58",
+    "ultima_actualizacion": "05:22:08",
     "jornada_inici": 1798693300,
     "tablas": {
         "pts": [
@@ -93,25 +93,25 @@
             },
             {
                 "Rank": 111,
+                "Nombre": "Karl-Anthony Towns",
+                "Team": "NYK",
+                "Hoy": 16,
+                "Total": 17057,
+                "Diff": "80",
+                "Antece": "Grant Hill",
+                "Nota": "",
+                "game_status": "playing"
+            },
+            {
+                "Rank": 112,
                 "Nombre": "CJ McCollum",
                 "Team": "ATL",
                 "Hoy": 13,
                 "Total": 17056,
-                "Diff": "81",
-                "Antece": "Grant Hill",
-                "Nota": "",
-                "game_status": "finished"
-            },
-            {
-                "Rank": 112,
-                "Nombre": "Karl-Anthony Towns",
-                "Team": "NYK",
-                "Hoy": 14,
-                "Total": 17055,
                 "Diff": "1",
-                "Antece": "CJ McCollum",
+                "Antece": "Karl-Anthony Towns",
                 "Nota": "A tiro de 1",
-                "game_status": "playing"
+                "game_status": "finished"
             },
             {
                 "Rank": 120,
@@ -3501,13 +3501,6 @@
     },
     "notificaciones": [
         {
-            "texto": "Marcus Smart (1 steal today) becomes the 137th player to reach 1,100",
-            "foto": [
-                "collages/1798603784601145_collage_1798603784522498.png"
-            ],
-            "timestamp": 1798603784
-        },
-        {
             "texto": "📢HOF🏛️ Marcus Smart (2 three-pointers today) has passed Gary Payton and is now ranked 142nd all-time with 1,133.",
             "foto": [
                 "collages/1798604535080081_collage_1798604534975703.png"
@@ -4199,6 +4192,13 @@
                 "collages/1798776160976435_collage_1798776160868471.png"
             ],
             "timestamp": 1798776161
+        },
+        {
+            "texto": "Karl-Anthony Towns (16 points today) has passed CJ McCollum and is now ranked 111th all-time with 17,057.",
+            "foto": [
+                "collages/1798777327933738_collage_1798777327822777.png"
+            ],
+            "timestamp": 1798777327
         }
     ],
     "notificaciones_franchise": [
@@ -5103,7 +5103,7 @@
             "type": "franchise_milestone"
         }
     ],
-    "total_notificaciones_historicas": 4186,
+    "total_notificaciones_historicas": 4187,
     "total_franchise_historicas": 1186,
-    "cache_buster": 1798777258
+    "cache_buster": 1798777328
 }
