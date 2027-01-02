@@ -1,5 +1,5 @@
 {
-    "ultima_actualizacion": "00:53:41",
+    "ultima_actualizacion": "01:00:20",
     "jornada_inici": 1798841446,
     "tablas": {
         "pts": [
@@ -110,11 +110,11 @@
                 "Rank": 178,
                 "Nombre": "Victor Wembanyama",
                 "Team": "SAS",
-                "Hoy": 1,
-                "Total": 748,
-                "Diff": "1",
+                "Hoy": 2,
+                "Total": 749,
+                "Diff": "",
                 "Antece": "Rich Kelley",
-                "Nota": "A tiro de 1",
+                "Nota": "Mismo total",
                 "game_status": "playing"
             }
         ],
@@ -305,22 +305,22 @@
                 "game_status": "inactive"
             },
             {
-                "Rank": 21,
+                "Rank": 20,
                 "Nombre": "Devin Vassell",
                 "Stat": "PTS",
-                "Hoy": 16,
-                "Total": 5626,
-                "Diff": "0",
-                "Antece": "Mark Olberding",
+                "Hoy": 19,
+                "Total": 5629,
+                "Diff": "317",
+                "Antece": "Willie Anderson",
                 "game_status": "playing"
             },
             {
                 "Rank": 23,
                 "Nombre": "Victor Wembanyama",
                 "Stat": "PTS",
-                "Hoy": 21,
-                "Total": 5273,
-                "Diff": "24",
+                "Hoy": 22,
+                "Total": 5274,
+                "Diff": "23",
                 "Antece": "Billy Paultz",
                 "game_status": "playing"
             },
@@ -338,9 +338,9 @@
                 "Rank": 20,
                 "Nombre": "Victor Wembanyama",
                 "Stat": "REB",
-                "Hoy": 9,
-                "Total": 2408,
-                "Diff": "52",
+                "Hoy": 10,
+                "Total": 2409,
+                "Diff": "51",
                 "Antece": "Malik Rose",
                 "game_status": "playing"
             },
@@ -378,9 +378,9 @@
                 "Rank": 5,
                 "Nombre": "Victor Wembanyama",
                 "Stat": "BLK",
-                "Hoy": 1,
-                "Total": 748,
-                "Diff": "48",
+                "Hoy": 2,
+                "Total": 749,
+                "Diff": "47",
                 "Antece": "Billy Paultz",
                 "game_status": "playing"
             },
@@ -388,9 +388,9 @@
                 "Rank": 4,
                 "Nombre": "Devin Vassell",
                 "Stat": "3PM",
-                "Hoy": 2,
-                "Total": 843,
-                "Diff": "57",
+                "Hoy": 3,
+                "Total": 844,
+                "Diff": "56",
                 "Antece": "900",
                 "game_status": "playing"
             },
@@ -1201,15 +1201,6 @@
         }
     ],
     "notificaciones_franchise": [
-        {
-            "texto": "📢🔝🔟 Toumani Camara (3 three-pointers today) becomes the 8th player to reach 500 three-pointers with Trail Blazers.",
-            "foto": [
-                "collages/1798076015803571_collage_1798076015734917.png"
-            ],
-            "timestamp": 1798076015,
-            "team": "POR",
-            "type": "franchise_milestone"
-        },
         {
             "texto": "Cam Spencer (6 assists today) has passed Bryant Reeves and is now ranked 22nd in Grizzlies history with 624.",
             "foto": [
@@ -2100,9 +2091,18 @@
             "timestamp": 1798845691,
             "team": "WAS",
             "type": "franchise"
+        },
+        {
+            "texto": "Devin Vassell (19 points today) has passed Mark Olberding and is now ranked 20th in Spurs history with 5,629.",
+            "foto": [
+                "collages/1798848020333506_collage_1798848020213543.png"
+            ],
+            "timestamp": 1798848020,
+            "team": "SAS",
+            "type": "franchise"
         }
     ],
     "total_notificaciones_historicas": 4189,
-    "total_franchise_historicas": 1188,
-    "cache_buster": 1798847621
+    "total_franchise_historicas": 1189,
+    "cache_buster": 1798848020
 }
